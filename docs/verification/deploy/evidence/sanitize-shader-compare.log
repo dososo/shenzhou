@@ -1,0 +1,5 @@
+# 网站 src/three/stage.ts 的 SanitizeShader 与 v1.0.1 片子（git show d5a8384:film/src/scene.ts）里那一段逐字比对
+
+name: v1.0.1 film sha256 e2e989e3b92d01a2  site stage.ts sha256 e2e989e3b92d01a2  identical=True
+vertexShader: v1.0.1 film sha256 d3fc8c440760a1c9  site stage.ts sha256 d3fc8c440760a1c9  identical=True
+fragmentShader: v1.0.1 film sha256 117ad3eef50fdc71  site stage.ts sha256 117ad3eef50fdc71  identical=True

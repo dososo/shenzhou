@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
-  "checked_at": "2026-11-27T11:43:05.181Z",
+  "checked_at": "2026-11-27T22:02:51.800Z",
   "base": "https://shenzhou.win/",
   "build": {
-    "sha256": "5f0d20a2bfd8c98b1e96feccca2bdbcbd0d87cfcfec97aac0a463970bb8639dd",
-    "served_sha256": "5f0d20a2bfd8c98b1e96feccca2bdbcbd0d87cfcfec97aac0a463970bb8639dd",
+    "sha256": "5920bc697cbb1b1fd9318029ee37b662e9b04ad7f834f53f82b4628af3b9fa24",
+    "served_sha256": "5920bc697cbb1b1fd9318029ee37b662e9b04ad7f834f53f82b4628af3b9fa24",
     "same": true
   },
   "files": [
@@ -27,12 +27,12 @@
       "same": true
     },
     {
-      "path": "dist/_astro/index.astro_astro_type_script_index_0_lang.DoOHDAna.js",
-      "url": "https://shenzhou.win/_astro/index.astro_astro_type_script_index_0_lang.DoOHDAna.js",
+      "path": "dist/_astro/index.astro_astro_type_script_index_0_lang.DP5eWzhr.js",
+      "url": "https://shenzhou.win/_astro/index.astro_astro_type_script_index_0_lang.DP5eWzhr.js",
       "status": 200,
       "type": "application/javascript; charset=utf-8",
       "cache": "public, max-age=31536000, immutable",
-      "sha256": "d735d4f536e5254d90ef1115c0205e464d2c8c632ad5dbc1b541b47c4fc5c93f",
+      "sha256": "6eaf0e6ae081422fa3a986af3a20e4aad090705283a1260503efa6378780bbea",
       "same": true
     },
     {
@@ -158,7 +158,7 @@
       "status": 200,
       "type": "text/html; charset=utf-8",
       "cache": "public, max-age=0, must-revalidate",
-      "sha256": "48fa350ca9bd8e7f2fcb03f93dadb2c920d2bcf5d9d2522979bf6e290664b4b6",
+      "sha256": "b340a12f50f0c32ace3ee2b703d80af0d5c88c72cbdcf8dcc6858b2f2b09592c",
       "same": true
     },
     {

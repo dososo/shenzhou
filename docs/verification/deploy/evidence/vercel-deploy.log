@@ -1,35 +1,34 @@
-# 第 3 次部署：维护者页脚（门禁第 9 轮，构建 5f0d20a2）
-deploy start 2026-11-27 19:42:47 北京时间
-
+# 第 4 次部署：渲染三处修正和出处第 4 轮复读（门禁第 10 轮，构建 5920bc69）
+deploy start 2026-11-28 06:02:33 北京时间
 <claude-code-hint v="1" type="plugin" value="vercel@claude-plugins-official" />
 Vercel CLI 54.14.0 (Node.js 24.18.0)
 Retrieving project…
 Deploying <scope>/shenzhou
-Uploading [--------------------] (0.0B/526.1KB)
-Uploading [=====---------------] (146.6KB/526.1KB)
-Uploading [==========----------] (274.6KB/526.1KB)
-Uploading [===============-----] (402.6KB/526.1KB)
-Uploading [====================] (526.1KB/526.1KB)
-  Inspect     https://vercel.com/<scope>/shenzhou/Dw7a7X1sSMKLCaDmvGUsmcXqM8su
-▲ Production  https://shenzhou-557bp68ns-<scope><deployment>.vercel.app
+Uploading [--------------------] (0.0B/979.5KB)
+Uploading [=====---------------] (250.3KB/979.5KB)
+Uploading [==========----------] (490.3KB/979.5KB)
+Uploading [===============-----] (746.3KB/979.5KB)
+Uploading [====================] (979.5KB/979.5KB)
+  Inspect     https://vercel.com/<scope>/shenzhou/<id>
+▲ Production  https://<deployment>.vercel.app
 Building…
-[2K[1A[2K[G▲ Production  https://shenzhou-557bp68ns-<scope><deployment>.vercel.app
+▲ Production  https://<deployment>.vercel.app
 Completing…
 ▲ Aliased     https://shenzhou.win
 {
   "status": "ok",
   "deployment": {
     "id": "dpl_<id>",
-    "url": "https://shenzhou-557bp68ns-<scope><deployment>.vercel.app",
-    "inspectorUrl": "https://vercel.com/<scope>/shenzhou/Dw7a7X1sSMKLCaDmvGUsmcXqM8su",
+    "url": "https://<deployment>.vercel.app",
+    "inspectorUrl": "https://vercel.com/<scope>/shenzhou/<id>",
     "readyState": "READY",
     "target": "production",
     "deploymentApiUrl": "https://api.vercel.com/v13/deployments/dpl_<id>"
   },
-  "message": "Deployment shenzhou-557bp68ns-<scope><deployment>.vercel.app ready.",
+  "message": "Deployment <deployment>.vercel.app ready.",
   "next": [
     {
-      "command": "vercel inspect shenzhou-557bp68ns-<scope><deployment>.vercel.app -A <scratch>/vercel.prebuilt.json",
+      "command": "vercel inspect <deployment>.vercel.app -A <scratch>/vercel.prebuilt.json",
       "when": "Inspect deployment"
     },
     {
@@ -38,4 +37,4 @@ Completing…
     }
   ]
 }
-deploy end 2026-11-27 19:42:53 北京时间
+deploy end 2026-11-28 06:02:41 北京时间

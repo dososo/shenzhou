@@ -588,17 +588,24 @@ export function buildShenzhou(opts: { variant?: 'modern' | 'early'; ghostColor?:
     omOverlays.push(decalMat);
   }
 
-  // early variant: small solar wings on the orbital module
+  // early variant: the orbital module's own pair of solar wings (it stayed in orbit after the landing; Shenzhou-7
+  // dropped them). Sized to the official numbers for the crewed configuration (Shenzhou-4, whose technical state
+  // matched the crewed craft; docs/verification/film/CRAFT.md, item 2): 12.24 m² for the two wings, about 10.4 m
+  // tip to tip. Two panels of 1.6 × 1.9 m per wing give 12.16 m² and 10.42 m, as the film's Shenzhou-5 insert
+  // draws them (film/src/scene.ts). Two panels per wing is schematic: no source says how a wing is divided.
   if (variant === 'early') {
-    const small = new THREE.BoxGeometry(1.6, T, 1.3);
-    small.translate(0, 0, 0.65);
+    const CHORD = 1.6; // along the craft
+    const SPAN = 1.9; // outward, per panel
+    const small = new THREE.BoxGeometry(CHORD, T, SPAN);
+    small.translate(0, 0, SPAN / 2);
     for (const side of [1, -1]) {
       const g = new THREE.Group();
+      g.name = side > 0 ? 'SolarArray_OM_L' : 'SolarArray_OM_R';
       g.position.set(3.4, 0, 1.12 * side);
       if (side < 0) g.rotation.y = Math.PI;
       for (let k = 0; k < 2; k++) {
         const m = new THREE.Mesh(small, panelMats);
-        m.position.z = 0.25 + k * 1.34;
+        m.position.z = 0.25 + k * (SPAN + 0.04); // tip at 1.12 + 0.25 + 2 × 1.9 + 0.04 = 5.21 m from the axis
         g.add(m);
       }
       omGroup.add(g);

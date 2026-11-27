@@ -1,0 +1,411 @@
+{
+  "schema_version": 1,
+  "date": "2026-11-27",
+  "why": "sources.json 里还有 88 条记录（81 个网址）写着「主线程未复读」：调研时由分项人员打开，主线程没有复读，其中 25 条的引文还是依据压缩前的摘要。第四轮由主线程逐页打开原文核对（curl 23 页，web-reader 58 页），逐条比对标题、日期、发布方和它支撑的 189 对「事实—出处」。改 2 处日期、1 处标题；撤下 3 处不支持该条事实的出处（剩下的出处在同一轮读过，逐字写有那句话），其中 sz12.S8 因此不再被任何事实引用，删掉；88 条的备注改成已核对。只支持部分内容的出处，和需要拍板的出入，记在 VERIFICATION_REPORT.md，不在这里改",
+  "suffix": "(?!)",
+  "titles": [
+    {
+      "url": "https://www.cmse.gov.cn/art/2013/6/26/art_21_963.html",
+      "from": "神舟十号载人飞行任务第二场新闻发布会（王兆耀通报任务情况）",
+      "to": "神舟十号载人飞行任务第二场新闻发布会",
+      "how": "标题 2026-11-27 打开原文逐字核对（web-reader）"
+    }
+  ],
+  "dates": [
+    {
+      "url": "https://news.cctv.com/2018/01/30/ARTIwmdQ5Ndt4NtGyz7nJQlr180130.shtml",
+      "from": "2018-01-30",
+      "to": "2018-01-31",
+      "how": "2026-11-27 打开原文核对（curl）：页面显示「2018-1-31」，publishDate 20180131144306；原记录取的是网址路径里的日期"
+    },
+    {
+      "url": "https://www.news.cn/politics/2023-05/30/c_1129655041.htm",
+      "from": "2023-05-29",
+      "to": "2023-05-30",
+      "how": "2026-11-27 打开原文核对（curl）：网页发布时间 2023-05-30 00:22:01，原记录取的是电头「新华社酒泉5月29日电」；新华网的其他记录都按网页发布时间记，同一篇文章的另一个网址 sz11.S11 也记 2023-05-30"
+    }
+  ],
+  "labels": [],
+  "uncite": [
+    {
+      "mission": "sz12",
+      "fact": "docking",
+      "source": "sz12.S7",
+      "keeps": [
+        {
+          "source": "sz12.S3",
+          "quote": "「于北京时间2021年6月17日15时54分，采用自主快速交会对接模式成功对接于天和核心舱前向端口」"
+        },
+        {
+          "source": "sz12.S4",
+          "quote": "「采用自主快速交会对接模式成功对接于天和核心舱前向端口」"
+        }
+      ],
+      "why": "该页是神舟十二号撤离空间站组合体的报道，只写「与空间站天和核心舱成功实施分离」，没有对接端口，也没有对接方式；这条事实的 S3、S4 原文都写有「采用自主快速交会对接模式成功对接于天和核心舱前向端口」"
+    },
+    {
+      "mission": "sz12",
+      "fact": "docking",
+      "source": "sz12.S8",
+      "keeps": [
+        {
+          "source": "sz12.S3",
+          "quote": "「于北京时间2021年6月17日15时54分，采用自主快速交会对接模式成功对接于天和核心舱前向端口」"
+        },
+        {
+          "source": "sz12.S4",
+          "quote": "「采用自主快速交会对接模式成功对接于天和核心舱前向端口」"
+        }
+      ],
+      "why": "该页报道的是撤离以后的「绕飞及径向交会试验」，不是 6 月 17 日在前向端口的自主快速交会对接；S3、S4 原文都写有「采用自主快速交会对接模式成功对接于天和核心舱前向端口」"
+    },
+    {
+      "mission": "sz13",
+      "fact": "headline",
+      "source": "sz13.S2",
+      "keeps": [
+        {
+          "source": "sz13.S13",
+          "quote": "「创造了中国航天员连续在轨飞行时间的最长纪录」"
+        }
+      ],
+      "why": "该页是发射前的新闻发布会，只有计划「三是航天员将首次在轨驻留6个月」，没有「创造了中国航天员连续在轨飞行时间的最长纪录」；这句出自 S13，原文逐字写有"
+    }
+  ],
+  "reread": [
+    {
+      "url": "https://big5.cctv.com/gate/big5/news.cntv.cn/20120629/113674.shtml",
+      "how": "2026-11-27 打开原文核对（web-reader）；央视网的繁体转码页，标题与记录的简体标题逐字对应"
+    },
+    {
+      "url": "https://cpc.people.com.cn/n1/2016/1119/c64094-28880679.html",
+      "how": "2026-11-27 打开原文核对（curl）"
+    },
+    {
+      "url": "https://cpc.people.com.cn/n1/2021/0618/c64387-32133712.html",
+      "how": "2026-11-27 打开原文核对（curl）"
+    },
+    {
+      "url": "https://cpc.people.com.cn/n1/2021/0624/c64094-32139072.html",
+      "how": "2026-11-27 打开原文核对（curl）"
+    },
+    {
+      "url": "https://epaper.gmw.cn/wzb/html/2013-06/22/nw.D110000wzb_20130622_2-06.htm",
+      "how": "2026-11-27 打开原文核对（web-reader）"
+    },
+    {
+      "url": "https://news.cctv.com/2018/01/30/ARTIwmdQ5Ndt4NtGyz7nJQlr180130.shtml",
+      "how": "2026-11-27 打开原文核对（curl）；页面显示「2018-1-31」，publishDate 20180131144306；日期由网址路径的 2018-01-30 改为 2018-01-31"
+    },
+    {
+      "url": "https://paper.people.com.cn/rmrb/html/2023-02/10/nw.D110000renmrb_20230210_1-12.htm",
+      "how": "2026-11-27 打开原文核对（curl）"
+    },
+    {
+      "url": "https://www.chinanews.com.cn/gn/2023/03-02/9963714.shtml",
+      "how": "2026-11-27 打开原文核对（curl）"
+    },
+    {
+      "url": "https://www.cmse.gov.cn/art/2013/6/26/art_21_962.html",
+      "how": "2026-11-27 打开原文核对（web-reader）"
+    },
+    {
+      "url": "https://www.cmse.gov.cn/art/2013/6/26/art_21_963.html",
+      "how": "2026-11-27 打开原文核对（web-reader）；原标题是「神舟十号载人飞行任务第二场新闻发布会」，括号里的「王兆耀通报任务情况」是调研加的说明，已去掉"
+    },
+    {
+      "url": "https://www.cmse.gov.cn/art/2016/10/17/art_18_31190.html",
+      "how": "2026-11-27 打开原文核对（web-reader）"
+    },
+    {
+      "url": "https://www.cmse.gov.cn/art/2016/11/18/art_18_31353.html",
+      "how": "2026-11-27 打开原文核对（web-reader）"
+    },
+    {
+      "url": "https://www.cmse.gov.cn/art/2016/11/18/art_21_31355.html",
+      "how": "2026-11-27 打开原文核对（web-reader）"
+    },
+    {
+      "url": "https://www.cmse.gov.cn/art/2017/9/25/art_19_32003.html",
+      "how": "2026-11-27 打开原文核对（web-reader）；正文不显示发布日期，metadata pubDate 是 2017-12-08；日期仍按网址路径记 2017-09-25，待确认"
+    },
+    {
+      "url": "https://www.cmse.gov.cn/art/2018/3/28/art_1821_32403.html",
+      "how": "2026-11-27 打开原文核对（web-reader）；正文不显示发布日期，metadata pubDate 是 2018-03-30；日期仍按网址路径记 2018-03-28，待确认"
+    },
+    {
+      "url": "https://www.cmse.gov.cn/fxrw/kjzthhxcrw/rwdt/202104/t20210429_47773.html",
+      "how": "2026-11-27 打开原文核对（web-reader）"
+    },
+    {
+      "url": "https://www.cmse.gov.cn/fxrw/sz12/mtjj/202106/t20210620_48204.html",
+      "how": "2026-11-27 打开原文核对（web-reader）"
+    },
+    {
+      "url": "https://www.cmse.gov.cn/fxrw/sz12/rwdt/202108/t20210821_48593.html",
+      "how": "2026-11-27 打开原文核对（web-reader）"
+    },
+    {
+      "url": "https://www.cmse.gov.cn/fxrw/tgyhyszjh/dtyw_621/201206/t20120615_23088.html",
+      "how": "2026-11-27 打开原文核对（web-reader）"
+    },
+    {
+      "url": "https://www.cmse.gov.cn/fxrw/tgyhyszjh/rwjx/201206/t20120615_23206.html",
+      "how": "2026-11-27 打开原文核对（web-reader）"
+    },
+    {
+      "url": "https://www.cmse.gov.cn/fxrw/tgyhyszsh/dtyw_630/201306/t20130613_42903.html",
+      "how": "2026-11-27 打开原文核对（web-reader）"
+    },
+    {
+      "url": "https://www.cmse.gov.cn/xwzx/202206/t20220604_49962.html",
+      "how": "2026-11-27 打开原文核对（web-reader）"
+    },
+    {
+      "url": "https://www.cmse.gov.cn/xwzx/202206/t20220605_50064.html",
+      "how": "2026-11-27 打开原文核对（web-reader）"
+    },
+    {
+      "url": "https://www.cmse.gov.cn/xwzx/202207/t20220724_50391.html",
+      "how": "2026-11-27 打开原文核对（web-reader）"
+    },
+    {
+      "url": "https://www.cmse.gov.cn/xwzx/202209/t20220921_50802.html",
+      "how": "2026-11-27 打开原文核对（web-reader）"
+    },
+    {
+      "url": "https://www.cmse.gov.cn/xwzx/202210/t20221031_51175.html",
+      "how": "2026-11-27 打开原文核对（web-reader）"
+    },
+    {
+      "url": "https://www.cmse.gov.cn/xwzx/202211/t20221103_51224.html",
+      "how": "2026-11-27 打开原文核对（web-reader）"
+    },
+    {
+      "url": "https://www.cmse.gov.cn/xwzx/202211/t20221117_51540.html",
+      "how": "2026-11-27 打开原文核对（web-reader）"
+    },
+    {
+      "url": "https://www.cmse.gov.cn/xwzx/202211/t20221129_51628.html",
+      "how": "2026-11-27 打开原文核对（web-reader）"
+    },
+    {
+      "url": "https://www.cmse.gov.cn/xwzx/202211/t20221129_51683.html",
+      "how": "2026-11-27 打开原文核对（web-reader）"
+    },
+    {
+      "url": "https://www.cmse.gov.cn/xwzx/202211/t20221130_51694.html",
+      "how": "2026-11-27 打开原文核对（web-reader）"
+    },
+    {
+      "url": "https://www.cmse.gov.cn/xwzx/202212/t20221204_51788.html",
+      "how": "2026-11-27 打开原文核对（web-reader）"
+    },
+    {
+      "url": "https://www.cmse.gov.cn/xwzx/202302/t20230210_52500.html",
+      "how": "2026-11-27 打开原文核对（web-reader）"
+    },
+    {
+      "url": "https://www.cmse.gov.cn/xwzx/202303/t20230302_52986.html",
+      "how": "2026-11-27 打开原文核对（web-reader）"
+    },
+    {
+      "url": "https://www.cmse.gov.cn/xwzx/202303/t20230331_53188.html",
+      "how": "2026-11-27 打开原文核对（web-reader）"
+    },
+    {
+      "url": "https://www.cmse.gov.cn/xwzx/202304/t20230416_53287.html",
+      "how": "2026-11-27 打开原文核对（web-reader）"
+    },
+    {
+      "url": "https://www.cmse.gov.cn/xwzx/202305/t20230529_53634.html",
+      "how": "2026-11-27 打开原文核对（web-reader）"
+    },
+    {
+      "url": "https://www.cmse.gov.cn/xwzx/202305/t20230530_53647.html",
+      "how": "2026-11-27 打开原文核对（web-reader）"
+    },
+    {
+      "url": "https://www.cmse.gov.cn/xwzx/202305/t20230530_53657.html",
+      "how": "2026-11-27 打开原文核对（web-reader）"
+    },
+    {
+      "url": "https://www.cmse.gov.cn/xwzx/202306/t20230604_53686.html",
+      "how": "2026-11-27 打开原文核对（web-reader）"
+    },
+    {
+      "url": "https://www.cmse.gov.cn/xwzx/202307/t20230720_54086.html",
+      "how": "2026-11-27 打开原文核对（web-reader）"
+    },
+    {
+      "url": "https://www.cmse.gov.cn/xwzx/202310/t20231015_54387.html",
+      "how": "2026-11-27 打开原文核对（web-reader）"
+    },
+    {
+      "url": "https://www.cmse.gov.cn/xwzx/202310/t20231031_54549.html",
+      "how": "2026-11-27 打开原文核对（web-reader）"
+    },
+    {
+      "url": "https://www.cmse.gov.cn/xwzx/yzjz/202106/t20210616_48135.html",
+      "how": "2026-11-27 打开原文核对（web-reader）"
+    },
+    {
+      "url": "https://www.cmse.gov.cn/xwzx/yzjz/202107/t20210704_48349.html",
+      "how": "2026-11-27 打开原文核对（web-reader）"
+    },
+    {
+      "url": "https://www.cmse.gov.cn/xwzx/yzjz/202109/t20210916_48690.html",
+      "how": "2026-11-27 打开原文核对（web-reader）；这页只写撤离，不支持 sz12.docking，已从那一条撤下；仍支持 sz12.duration（「90天」）"
+    },
+    {
+      "url": "https://www.cmse.gov.cn/xwzx/yzjz/202109/t20210916_48696.html",
+      "how": "2026-11-27 打开原文核对（web-reader）；这页讲撤离后的绕飞及径向交会试验，不支持 sz12.docking，已从那一条撤下"
+    },
+    {
+      "url": "https://www.cmse.gov.cn/xwzx/yzjz/202109/t20210917_48699.html",
+      "how": "2026-11-27 打开原文核对（web-reader）"
+    },
+    {
+      "url": "https://www.cmse.gov.cn/xwzx/zhxw/201907/t20190719_22594.html",
+      "how": "2026-11-27 打开原文核对（web-reader）"
+    },
+    {
+      "url": "https://www.cmse.gov.cn/xwzx/zhxw/202110/t20211014_48851.html",
+      "how": "2026-11-27 打开原文核对（web-reader）"
+    },
+    {
+      "url": "https://www.cmse.gov.cn/xwzx/zhxw/202110/t20211014_48856.html",
+      "how": "2026-11-27 打开原文核对（web-reader）；发射前的发布会，不支持 sz13.headline（只有计划「航天员将首次在轨驻留6个月」），已从那一条撤下"
+    },
+    {
+      "url": "https://www.cmse.gov.cn/xwzx/zhxw/202110/t20211016_48891.html",
+      "how": "2026-11-27 打开原文核对（web-reader）"
+    },
+    {
+      "url": "https://www.cmse.gov.cn/xwzx/zhxw/202111/t20211108_49033.html",
+      "how": "2026-11-27 打开原文核对（web-reader）"
+    },
+    {
+      "url": "https://www.cmse.gov.cn/ztbd/xwfbh/201206/t20120615_43187.html",
+      "how": "2026-11-27 打开原文核对（web-reader）"
+    },
+    {
+      "url": "https://www.cmse.gov.cn/ztbd/xwfbh/201610/t20161016_43211.html",
+      "how": "2026-11-27 打开原文核对（web-reader）"
+    },
+    {
+      "url": "https://www.cmse.gov.cn/ztbd/xwfbh/202003/t20200320_44428.html",
+      "how": "2026-11-27 打开原文核对（web-reader）"
+    },
+    {
+      "url": "https://www.cmse.gov.cn/ztbd/xwzt/htqwkzrdqc/kpjd/201801/t20180110_38507.html",
+      "how": "2026-11-27 打开原文核对（web-reader）"
+    },
+    {
+      "url": "https://www.cnsa.gov.cn/n6758823/n6758838/c6770868/content.html",
+      "how": "2026-11-27 打开原文核对（web-reader）"
+    },
+    {
+      "url": "https://www.cnsa.gov.cn/n6758823/n6758838/c6771217/content.html",
+      "how": "2026-11-27 打开原文核对（web-reader）"
+    },
+    {
+      "url": "https://www.cnsa.gov.cn/n6758823/n6758838/c6812146/content.html",
+      "how": "2026-11-27 打开原文核对（web-reader）"
+    },
+    {
+      "url": "https://www.cnsa.gov.cn/n6758823/n6758838/c6812163/content.html",
+      "how": "2026-11-27 打开原文核对（web-reader）"
+    },
+    {
+      "url": "https://www.cnsa.gov.cn/n6758824/n6759009/n6759042/n6759070/c6796096/content.html",
+      "how": "2026-11-27 打开原文核对（web-reader）"
+    },
+    {
+      "url": "https://www.gov.cn/xinwen/2021-12/27/content_5664720.htm",
+      "how": "2026-11-27 打开原文核对（web-reader）"
+    },
+    {
+      "url": "https://www.gov.cn/xinwen/2022-06/05/content_5694017.htm",
+      "how": "2026-11-27 打开原文核对（web-reader）"
+    },
+    {
+      "url": "https://www.news.cn/2021-09/17/c_1127874382.htm",
+      "how": "2026-11-27 打开原文核对（curl）"
+    },
+    {
+      "url": "https://www.news.cn/2022-04/16/c_1128565870.htm",
+      "how": "2026-11-27 打开原文核对（curl）"
+    },
+    {
+      "url": "https://www.news.cn/2022-09/02/c_1128969399.htm",
+      "how": "2026-11-27 打开原文核对（curl）"
+    },
+    {
+      "url": "https://www.news.cn/2023-05/29/c_1129653132.htm",
+      "how": "2026-11-27 打开原文核对（curl）"
+    },
+    {
+      "url": "https://www.news.cn/2023-06/03/c_1129667808.htm",
+      "how": "2026-11-27 打开原文核对（curl）"
+    },
+    {
+      "url": "https://www.news.cn/mil/2022-09/17/c_1211685369.htm",
+      "how": "2026-11-27 打开原文核对（curl）"
+    },
+    {
+      "url": "https://www.news.cn/politics/2021-10/16/c_1127963131.htm",
+      "how": "2026-11-27 打开原文核对（curl）"
+    },
+    {
+      "url": "https://www.news.cn/politics/2021-10/18/c_1127967373.htm",
+      "how": "2026-11-27 打开原文核对（curl）；页面来源栏写「新华每日电讯」"
+    },
+    {
+      "url": "https://www.news.cn/politics/2023-05/30/c_1129655041.htm",
+      "how": "2026-11-27 打开原文核对（curl）；网页发布时间 2023-05-30 00:22:01；日期由电头的 5 月 29 日改为 2023-05-30"
+    },
+    {
+      "url": "https://www.news.cn/tech/2021-11/08/c_1128041279.htm",
+      "how": "2026-11-27 打开原文核对（curl）"
+    },
+    {
+      "url": "https://www.news.cn/tech/2021-12/26/c_1128202796.htm",
+      "how": "2026-11-27 打开原文核对（curl）"
+    },
+    {
+      "url": "https://www.news.cn/tech/2022-12/05/c_1129183368.htm",
+      "how": "2026-11-27 打开原文核对（curl）"
+    },
+    {
+      "url": "https://www.news.cn/tech/2023-05/30/c_1129655041.htm",
+      "how": "2026-11-27 打开原文核对（curl）"
+    },
+    {
+      "url": "https://www.xinhuanet.com/2022-04/18/c_1128570747.htm",
+      "how": "2026-11-27 打开原文核对（curl）；页面来源栏写「中国载人航天」"
+    },
+    {
+      "url": "https://www.xinhuanet.com/politics/2016-10/19/c_1119743407.htm",
+      "how": "2026-11-27 打开原文核对（curl）"
+    },
+    {
+      "url": "https://www.xinhuanet.com/politics/2016-11/18/c_129369527.htm",
+      "how": "2026-11-27 打开原文核对（curl）"
+    },
+    {
+      "url": "https://www.xinhuanet.com/politics/2019-07/19/c_1124776228.htm",
+      "how": "2026-11-27 打开原文核对（curl）"
+    }
+  ],
+  "notes": [],
+  "expect": {
+    "reread_records": 88,
+    "dropped": [
+      "sz12.S8"
+    ],
+    "not_reread_left": 0,
+    "records_after": 263,
+    "pages_after": 195
+  }
+}

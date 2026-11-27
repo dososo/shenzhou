@@ -1,0 +1,12 @@
+# 页面用字和中文字体子集 2026-11-27 23:57:29 北京时间
+# scripts/subset-fonts.py 按 src/ 里所有文本文件（.astro .ts .json .css .md .mjs）出现过的字符生成子集。
+# 这一版没有重新生成字体，所以核对：构建出的首页和脚本包里的每个非 ASCII 字符，是否都在上一版（HEAD）的 src/ 里出现过。
+# 本机的 fontTools 缺 brotli，读不了 WOFF2 的字符表，所以用这个办法间接核对，没有逐字读字体。
+HEAD src/ 文本文件         31 个
+构建产物                   dist/index.html + _astro/index.astro_astro_type_script_index_0_lang.DP5eWzhr.js
+其中非 ASCII 字符          791 个
+不在 HEAD src/ 里的字符    0 个 
+字体 HEAD                  93510a192a7e550f2134a1be5cd45df517417d00d49aadade166eb87675bc1c2
+字体 public/ 现在          93510a192a7e550f2134a1be5cd45df517417d00d49aadade166eb87675bc1c2
+字体 dist/                 93510a192a7e550f2134a1be5cd45df517417d00d49aadade166eb87675bc1c2
+result ok: no new characters; the font file is unchanged

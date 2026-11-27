@@ -1,0 +1,71 @@
+# probe-fixes.js 中间一次：探针还是改前那一版（sha256 6c64e5b5…），代码已改
+# 有保护时只有 (64,64) 那个 Inf 像素变黑，(128,128) 的「NaN」没有变黑：本机上 uZero / uZero 不是 NaN。
+# 于是探针改用位模式生成 NaN，见 probe-fixes-after.log
+{
+  "probe_sha256": "6c64e5b584999133d91f87313940fe5501d16aa7aeaa92a57f9bb468bed0aae2",
+  "chars": 6377,
+  "stage_has_guard": true,
+  "result": {
+    "at": "2026-11-27T14:55:12.563Z",
+    "renderer": "ANGLE (Apple, ANGLE Metal Renderer: Apple M4 Pro, Unspecified Version)",
+    "sanitize": {
+      "passes": [
+        "RenderPass",
+        "ShaderPass(Sanitize)",
+        "UnrealBloomPass",
+        "OutputPass(OutputShader)",
+        "ShaderPass"
+      ],
+      "blackPixels": 1,
+      "blackBox": {
+        "x0": 64,
+        "y0": 64,
+        "x1": 64,
+        "y1": 64
+      },
+      "background": [
+        139,
+        162,
+        181,
+        255
+      ]
+    },
+    "chuteSite": {
+      "frames": 240,
+      "maxBack": 0.9113,
+      "maxGlowError": 0
+    },
+    "chuteFilm": {
+      "once": 0.38644781291525054,
+      "twice": 0.38644781291525054,
+      "diff": 0,
+      "cameraMoved": 0
+    },
+    "wings": {
+      "early_om": {
+        "panels": 4,
+        "panel_m": [
+          1.6,
+          1.9
+        ],
+        "area_m2": 12.16,
+        "tip_to_tip_m": 10.42
+      },
+      "modern_om": {
+        "panels": 0,
+        "panel_m": null,
+        "area_m2": 0,
+        "tip_to_tip_m": 0
+      },
+      "sm_for_scale": {
+        "panels": 8,
+        "panel_m": [
+          1.9,
+          1.6
+        ],
+        "area_m2": 24.32,
+        "tip_to_tip_m": 16.42
+      }
+    }
+  }
+}

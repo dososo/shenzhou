@@ -1649,9 +1649,7 @@
           "value": "与天和核心舱前向端口自主快速交会对接",
           "src": [
             "sz12.S3",
-            "sz12.S4",
-            "sz12.S7",
-            "sz12.S8"
+            "sz12.S4"
           ],
           "status": "verified",
           "note": "展示句，用词取自研究文件 docking 字段（target=天和核心舱 port=前向端口 mode=自主快速交会对接 time_bjt=2021-06-17 15:54）"
@@ -1794,8 +1792,7 @@
         "headline": {
           "value": "创造了中国航天员连续在轨飞行时间的最长纪录",
           "src": [
-            "sz13.S13",
-            "sz13.S2"
+            "sz13.S13"
           ],
           "status": "verified",
           "note": "研究文件 firsts[3].quote，只删字",

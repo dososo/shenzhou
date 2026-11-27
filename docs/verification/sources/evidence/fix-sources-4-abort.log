@@ -1,0 +1,11 @@
+# Negative test, 2026-11-27: fixes-4.json with dates[1].from changed to 2023-05-28 (the record holds 2023-05-29).
+$ python3 -I docs/verification/sources/evidence/fix-sources-4.py docs/verification/sources/abort-test-4.json
+ABORT date sz16.S11: expected '2023-05-28', found '2023-05-29'
+exit 1
+# sha256 of src/data/sources.json and src/data/missions.json before and after:
+1ce3386ff1ee0ecd5733eb5740f7063da8ec86d52684530e8d79f368a85adaa1  src/data/sources.json
+e41d9a0706069bd6bbba38d53700e1591f64ee29fbcd53394ed9face38949b4c  src/data/missions.json
+1ce3386ff1ee0ecd5733eb5740f7063da8ec86d52684530e8d79f368a85adaa1  src/data/sources.json
+e41d9a0706069bd6bbba38d53700e1591f64ee29fbcd53394ed9face38949b4c  src/data/missions.json
+# unchanged: nothing was written
+# temporary files left: 0

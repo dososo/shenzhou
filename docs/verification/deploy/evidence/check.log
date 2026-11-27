@@ -1,4 +1,3 @@
-# npm run check（门禁第 9 轮之前的构建），2026-11-27 19:04 北京时间；日志里的时刻是本机时间（UTC−8）
 
 > check
 > npm run test && node scripts/check-assets.mjs && npm run build && node scripts/validate.mjs --dist
@@ -13,8 +12,8 @@
 
  Test Files  13 passed (13)
       Tests  126 passed (126)
-   Start at  03:04:31
-   Duration  137ms (tests 33%, transform 30%, import 29%, worker 8%)
+   Start at  07:38:36
+   Duration  144ms (transform 49%, import 24%, tests 22%, worker 6%)
 
 tex   earth-day.webp  4096×2048  692.2 KB  sha256 14953e4cb2fffd8a23d250676ba57651144bcf6d11d10a86a262789b2be6db4b
 tex   earth-clouds.webp  2048×1024  429.9 KB  sha256 e21722ad56739c20b83bc081c3ff9aacb8a23f510aeecae3d40c511764ec7b77
@@ -31,28 +30,28 @@ check-assets: OK
 > build
 > astro build
 
-03:04:32 [types] Generated 26ms
-03:04:32 [build] output: "static"
-03:04:32 [build] mode: "static"
-03:04:32 [build] directory: <repo>/dist/
-03:04:32 [build] Collecting build info...
-03:04:32 [build] ✓ Completed in 34ms.
-03:04:32 [build] Building static entrypoints...
-03:04:32 [vite] ✓ built in 93ms
-03:04:32 [WARN] [vite] [plugin builtin:vite-reporter] 
+07:38:36 [types] Generated 27ms
+07:38:36 [build] output: "static"
+07:38:36 [build] mode: "static"
+07:38:36 [build] directory: <repo>/dist/
+07:38:36 [build] Collecting build info...
+07:38:36 [build] ✓ Completed in 35ms.
+07:38:36 [build] Building static entrypoints...
+07:38:36 [vite] ✓ built in 90ms
+07:38:36 [WARN] [vite] [plugin builtin:vite-reporter] 
 (!) Some chunks are larger than 500 kB after minification. Consider:
 - Using dynamic import() to code-split the application
 - Use build.rolldownOptions.output.codeSplitting to improve chunking: https://rolldown.rs/reference/OutputOptions.codeSplitting
 - Adjust chunk size limit for this warning via build.chunkSizeWarningLimit.
-03:04:32 [vite] ✓ built in 109ms
-03:04:32 [build] Rearranging server assets...
+07:38:36 [vite] ✓ built in 116ms
+07:38:36 [build] Rearranging server assets...
 
  generating static routes 
-03:04:32   ├─ /index.html (+16ms) 
-03:04:32 ✓ Completed in 21ms.
+07:38:36   ├─ /index.html (+16ms) 
+07:38:37 ✓ Completed in 22ms.
 
-03:04:32 [build] ✓ Completed in 242ms.
-03:04:32 [build] 1 page(s) built in 278ms
-03:04:32 [build] Complete!
-validate: OK (25 missions, 264 sources, 0 media)
+07:38:37 [build] ✓ Completed in 248ms.
+07:38:37 [build] 1 page(s) built in 285ms
+07:38:37 [build] Complete!
+validate: OK (25 missions, 263 sources, 0 media)
 exit 0

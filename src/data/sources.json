@@ -182,7 +182,7 @@
       "title": "三十年！载人航天工程飞行任务大事记一览",
       "date": "2022-09-21",
       "accessed": "2026-11-25",
-      "access": "分项人员称已打开原文，主线程未复读（研究文件 open_questions 第27条）"
+      "access": "2026-11-27 打开原文核对（web-reader）"
     },
     "ms0916.M10": {
       "url": "https://www.cmse.gov.cn/xwzx/202211/t20221103_51224.html",
@@ -190,7 +190,7 @@
       "title": "空间站梦天实验舱顺利完成转位 中国空间站“T”字基本构型在轨组装完成",
       "date": "2022-11-03",
       "accessed": "2026-11-25",
-      "access": "分项人员称已打开原文，主线程未复读（研究文件 open_questions 第27条）"
+      "access": "2026-11-27 打开原文核对（web-reader）"
     },
     "ms0916.M11": {
       "url": "https://www.cmse.gov.cn/gygc/gcjj/",
@@ -205,7 +205,7 @@
       "title": "梦圆“天宫”—— 中国载人航天工程三十年发展历程和建设成就综述（一）",
       "date": "2023-03-02",
       "accessed": "2026-11-25",
-      "access": "分项人员称已打开原文，主线程未复读（研究文件 open_questions 第27条）"
+      "access": "2026-11-27 打开原文核对（web-reader）"
     },
     "ms0916.M15": {
       "url": "https://www.cmse.gov.cn/xwzx/202211/t20221129_51683.html",
@@ -236,7 +236,7 @@
       "title": "那些年，我们追过的天宫一号",
       "date": "2018-01-10",
       "accessed": "2026-11-25",
-      "access": "分项人员称已打开原文，主线程未复读（研究文件 open_questions 第27条）"
+      "access": "2026-11-27 打开原文核对（web-reader）"
     },
     "ms0916.M4": {
       "url": "https://www.xinhuanet.com/politics/2019-07/19/c_1124776228.htm",
@@ -244,7 +244,7 @@
       "title": "天宫二号大事记",
       "date": "2019-07-19",
       "accessed": "2026-11-25",
-      "access": "分项人员称已打开原文，主线程未复读（研究文件 open_questions 第27条）"
+      "access": "2026-11-27 打开原文核对（curl）"
     },
     "ms0916.M5": {
       "url": "https://www.cmse.gov.cn/xwzx/zhxw/201907/t20190719_22594.html",
@@ -252,7 +252,7 @@
       "title": "天宫二号空间实验室受控再入大气层任务顺利完成",
       "date": "2019-07-19",
       "accessed": "2026-11-25",
-      "access": "分项人员称已打开原文，主线程未复读（研究文件 open_questions 第27条）"
+      "access": "2026-11-27 打开原文核对（web-reader）"
     },
     "ms0916.M6": {
       "url": "https://www.cmse.gov.cn/fxrw/index_3.html",
@@ -267,7 +267,7 @@
       "title": "空间站天和核心舱发射任务取得圆满成功",
       "date": "2021-04-29",
       "accessed": "2026-11-25",
-      "access": "分项人员称已打开原文，主线程未复读（研究文件 open_questions 第27条）"
+      "access": "2026-11-27 打开原文核对（web-reader）"
     },
     "ms0916.M8": {
       "url": "https://www.cmse.gov.cn/xwzx/202207/t20220724_50391.html",
@@ -275,7 +275,7 @@
       "title": "问天实验舱发射任务取得圆满成功",
       "date": "2022-07-24",
       "accessed": "2026-11-25",
-      "access": "分项人员称已打开原文，主线程未复读（研究文件 open_questions 第27条）"
+      "access": "2026-11-27 打开原文核对（web-reader）"
     },
     "ms0916.M9": {
       "url": "https://www.cmse.gov.cn/xwzx/202210/t20221031_51175.html",
@@ -283,7 +283,7 @@
       "title": "空间站梦天实验舱发射任务取得圆满成功",
       "date": "2022-10-31",
       "accessed": "2026-11-25",
-      "access": "分项人员称已打开原文，主线程未复读（研究文件 open_questions 第27条）"
+      "access": "2026-11-27 打开原文核对（web-reader）"
     },
     "sz1.S1": {
       "url": "https://www.cnsa.gov.cn/n6758824/n6759009/n6759042/n6759059/c6780594/content.html",
@@ -384,15 +384,15 @@
       "title": "天宫一号，航天员的“太空之家”",
       "date": "2018-03-28",
       "accessed": "2026-11-25",
-      "access": "分项人员称已打开原文，主线程未复读（研究文件 open_questions 第27条）"
+      "access": "2026-11-27 打开原文核对（web-reader）；正文不显示发布日期，metadata pubDate 是 2018-03-30；日期仍按网址路径记 2018-03-28，待确认"
     },
     "sz10.S11": {
       "url": "https://news.cctv.com/2018/01/30/ARTIwmdQ5Ndt4NtGyz7nJQlr180130.shtml",
       "publisher": "央视网",
       "title": "【飞天时代楷模】张晓光：“英雄”笔谱写飞天梦",
-      "date": "2018-01-30",
+      "date": "2018-01-31",
       "accessed": "2026-11-25",
-      "access": "分项人员称已打开原文，主线程未复读（研究文件 open_questions 第27条）"
+      "access": "2026-11-27 打开原文核对（curl）；页面显示「2018-1-31」，publishDate 20180131144306；日期由网址路径的 2018-01-30 改为 2018-01-31"
     },
     "sz10.S12": {
       "url": "https://epaper.gmw.cn/wzb/html/2013-06/22/nw.D110000wzb_20130622_2-06.htm",
@@ -400,7 +400,7 @@
       "title": "张晓光：等待十五年的飞天路",
       "date": "2013-06-22",
       "accessed": "2026-11-25",
-      "access": "分项人员称已打开原文，主线程未复读（研究文件 open_questions 第27条）"
+      "access": "2026-11-27 打开原文核对（web-reader）"
     },
     "sz10.S2": {
       "url": "https://www.cmse.gov.cn/ztbd/xwfbh/202003/t20200320_44428.html",
@@ -408,7 +408,7 @@
       "title": "神舟十号载人飞行任务第一场新闻发布会及实录",
       "date": "2013-06-10",
       "accessed": "2026-11-25",
-      "access": "分项人员称已打开原文，主线程未复读（研究文件 open_questions 第27条）"
+      "access": "2026-11-27 打开原文核对（web-reader）"
     },
     "sz10.S3": {
       "url": "https://www.cmse.gov.cn/fxrw/tgyhyszsh/dtyw_630/201306/t20130613_42903.html",
@@ -416,7 +416,7 @@
       "title": "天宫一号与神舟十号成功实现自动交会对接",
       "date": "2013-06-13",
       "accessed": "2026-11-25",
-      "access": "分项人员称已打开原文，主线程未复读（研究文件 open_questions 第27条）"
+      "access": "2026-11-27 打开原文核对（web-reader）"
     },
     "sz10.S4": {
       "url": "https://www.cnsa.gov.cn/n6758824/n6759009/n6759042/n6759070/c6796096/content.html",
@@ -424,15 +424,15 @@
       "title": "天宫一号与神舟十号成功实现手控交会对接",
       "date": "2013-06-24",
       "accessed": "2026-11-25",
-      "access": "分项人员称已打开原文，主线程未复读（研究文件 open_questions 第27条）"
+      "access": "2026-11-27 打开原文核对（web-reader）"
     },
     "sz10.S6": {
       "url": "https://www.cmse.gov.cn/art/2013/6/26/art_21_963.html",
       "publisher": "中国载人航天工程网",
-      "title": "神舟十号载人飞行任务第二场新闻发布会（王兆耀通报任务情况）",
+      "title": "神舟十号载人飞行任务第二场新闻发布会",
       "date": "2013-06-26",
       "accessed": "2026-11-25",
-      "access": "分项人员称已打开原文，主线程未复读（研究文件 open_questions 第27条）"
+      "access": "2026-11-27 打开原文核对（web-reader）；原标题是「神舟十号载人飞行任务第二场新闻发布会」，括号里的「王兆耀通报任务情况」是调研加的说明，已去掉"
     },
     "sz10.S7": {
       "url": "https://www.cmse.gov.cn/art/2013/6/26/art_21_962.html",
@@ -440,7 +440,7 @@
       "title": "神十任务第二场新闻发布会答记者问实录",
       "date": "2013-06-26",
       "accessed": "2026-11-25",
-      "access": "分项人员称已打开原文，主线程未复读（研究文件 open_questions 第27条）"
+      "access": "2026-11-27 打开原文核对（web-reader）"
     },
     "sz10.S8": {
       "url": "https://www.cnsa.gov.cn/n6758823/n6758838/c6770868/content.html",
@@ -448,7 +448,7 @@
       "title": "神舟十号飞船成功着陆 三名航天员平安返回",
       "date": "2013-06-26",
       "accessed": "2026-11-25",
-      "access": "分项人员称已打开原文，主线程未复读（研究文件 open_questions 第27条）"
+      "access": "2026-11-27 打开原文核对（web-reader）"
     },
     "sz10.S9": {
       "url": "https://www.cmse.gov.cn/xwzx/202209/t20220921_50802.html",
@@ -456,7 +456,7 @@
       "title": "三十年！载人航天工程飞行任务大事记一览",
       "date": "2022-09-21",
       "accessed": "2026-11-25",
-      "access": "分项人员称已打开原文，主线程未复读（研究文件 open_questions 第27条）"
+      "access": "2026-11-27 打开原文核对（web-reader）"
     },
     "sz11.S1": {
       "url": "https://www.cmse.gov.cn/art/2016/10/17/art_18_31190.html",
@@ -464,7 +464,7 @@
       "title": "神舟十一号载人飞船发射圆满成功",
       "date": "2016-10-17",
       "accessed": "2026-11-25",
-      "access": "分项人员称已打开原文，主线程未复读；引文依据压缩前摘要，未逐字比对（研究文件 open_questions 第27条）"
+      "access": "2026-11-27 打开原文核对（web-reader）"
     },
     "sz11.S10": {
       "url": "https://www.cmse.gov.cn/xwzx/202310/t20231015_54387.html",
@@ -472,7 +472,7 @@
       "title": "神五飞天20年｜从“飞天梦圆”到“圆梦天宫”",
       "date": "2023-10-15",
       "accessed": "2026-11-25",
-      "access": "分项人员称已打开原文，主线程未复读；引文依据压缩前摘要，未逐字比对（研究文件 open_questions 第27条）"
+      "access": "2026-11-27 打开原文核对（web-reader）"
     },
     "sz11.S11": {
       "url": "https://www.news.cn/tech/2023-05/30/c_1129655041.htm",
@@ -480,7 +480,7 @@
       "title": "英雄为国再出征——记神舟十六号航天员",
       "date": "2023-05-30",
       "accessed": "2026-11-25",
-      "access": "分项人员称已打开原文，主线程未复读；引文依据压缩前摘要，未逐字比对（研究文件 open_questions 第27条）"
+      "access": "2026-11-27 打开原文核对（curl）"
     },
     "sz11.S2": {
       "url": "https://www.cmse.gov.cn/ztbd/xwfbh/201610/t20161016_43211.html",
@@ -488,7 +488,7 @@
       "title": "神舟十一号载人飞行任务新闻发布会召开",
       "date": "2016-10-16",
       "accessed": "2026-11-25",
-      "access": "分项人员称已打开原文，主线程未复读；引文依据压缩前摘要，未逐字比对（研究文件 open_questions 第27条）"
+      "access": "2026-11-27 打开原文核对（web-reader）"
     },
     "sz11.S3": {
       "url": "https://www.xinhuanet.com/politics/2016-10/19/c_1119743407.htm",
@@ -496,7 +496,7 @@
       "title": "神舟十一号与天宫二号成功实现自动交会对接",
       "date": "2016-10-19",
       "accessed": "2026-11-25",
-      "access": "分项人员称已打开原文，主线程未复读；引文依据压缩前摘要，未逐字比对（研究文件 open_questions 第27条）"
+      "access": "2026-11-27 打开原文核对（curl）"
     },
     "sz11.S4": {
       "url": "https://www.cmse.gov.cn/art/2016/11/18/art_21_31355.html",
@@ -504,7 +504,7 @@
       "title": "天宫二号与神舟十一号载人飞行任务新闻发布会召开",
       "date": "2016-11-18",
       "accessed": "2026-11-25",
-      "access": "分项人员称已打开原文，主线程未复读；引文依据压缩前摘要，未逐字比对（研究文件 open_questions 第27条）"
+      "access": "2026-11-27 打开原文核对（web-reader）"
     },
     "sz11.S5": {
       "url": "https://www.cmse.gov.cn/art/2016/11/18/art_18_31353.html",
@@ -512,7 +512,7 @@
       "title": "神舟十一号飞船返回舱成功着陆",
       "date": "2016-11-18",
       "accessed": "2026-11-25",
-      "access": "分项人员称已打开原文，主线程未复读；引文依据压缩前摘要，未逐字比对（研究文件 open_questions 第27条）"
+      "access": "2026-11-27 打开原文核对（web-reader）"
     },
     "sz11.S6": {
       "url": "https://www.xinhuanet.com/politics/2016-11/18/c_129369527.htm",
@@ -520,7 +520,7 @@
       "title": "神舟十一号飞船返回舱成功着陆 2名航天员安全返回",
       "date": "2016-11-18",
       "accessed": "2026-11-25",
-      "access": "分项人员称已打开原文，主线程未复读；引文依据压缩前摘要，未逐字比对（研究文件 open_questions 第27条）"
+      "access": "2026-11-27 打开原文核对（curl）"
     },
     "sz11.S7": {
       "url": "https://cpc.people.com.cn/n1/2016/1119/c64094-28880679.html",
@@ -528,7 +528,7 @@
       "title": "天宫二号与神舟十一号载人飞行任务圆满成功",
       "date": "2016-11-19",
       "accessed": "2026-11-25",
-      "access": "分项人员称已打开原文，主线程未复读；引文依据压缩前摘要，未逐字比对（研究文件 open_questions 第27条）"
+      "access": "2026-11-27 打开原文核对（curl）"
     },
     "sz11.S8": {
       "url": "https://www.cmse.gov.cn/xwzx/202209/t20220921_50802.html",
@@ -536,7 +536,7 @@
       "title": "三十年！载人航天工程飞行任务大事记一览",
       "date": "2022-09-21",
       "accessed": "2026-11-25",
-      "access": "分项人员称已打开原文，主线程未复读；引文依据压缩前摘要，未逐字比对（研究文件 open_questions 第27条）"
+      "access": "2026-11-27 打开原文核对（web-reader）"
     },
     "sz11.S9": {
       "url": "https://www.cmse.gov.cn/art/2017/9/25/art_19_32003.html",
@@ -544,7 +544,7 @@
       "title": "强国雄心 逐梦天宫——记中国载人航天工程砥砺奋进的五年",
       "date": "2017-09-25",
       "accessed": "2026-11-25",
-      "access": "分项人员称已打开原文，主线程未复读；引文依据压缩前摘要，未逐字比对（研究文件 open_questions 第27条）"
+      "access": "2026-11-27 打开原文核对（web-reader）；正文不显示发布日期，metadata pubDate 是 2017-12-08；日期仍按网址路径记 2017-09-25，待确认"
     },
     "sz12.S1": {
       "url": "https://www.cmse.gov.cn/xwzx/yzjz/202106/t20210616_48135.html",
@@ -552,7 +552,7 @@
       "title": "神舟十二号载人飞船发射圆满成功",
       "date": "2021-06-17",
       "accessed": "2026-11-25",
-      "access": "分项人员称已打开原文，主线程未复读；引文依据压缩前摘要，未逐字比对（研究文件 open_questions 第27条）"
+      "access": "2026-11-27 打开原文核对（web-reader）"
     },
     "sz12.S10": {
       "url": "https://www.cmse.gov.cn/xwzx/202209/t20220921_50802.html",
@@ -560,7 +560,7 @@
       "title": "三十年！载人航天工程飞行任务大事记一览",
       "date": "2022-09-21",
       "accessed": "2026-11-25",
-      "access": "分项人员称已打开原文，主线程未复读；引文依据压缩前摘要，未逐字比对（研究文件 open_questions 第27条）"
+      "access": "2026-11-27 打开原文核对（web-reader）"
     },
     "sz12.S11": {
       "url": "https://www.cmse.gov.cn/fxrw/sz12/mtjj/202106/t20210620_48204.html",
@@ -568,7 +568,7 @@
       "title": "新华社：星空无垠，梦想更远——新华社记者对话神舟十二号航天员",
       "date": "2021-06-18",
       "accessed": "2026-11-25",
-      "access": "分项人员称已打开原文，主线程未复读；引文依据压缩前摘要，未逐字比对（研究文件 open_questions 第27条）"
+      "access": "2026-11-27 打开原文核对（web-reader）"
     },
     "sz12.S12": {
       "url": "https://www.news.cn/2021-09/17/c_1127874382.htm",
@@ -576,7 +576,7 @@
       "title": "神舟十二号载人飞船返回舱着陆场为何选择在东风着陆场",
       "date": "2021-09-17",
       "accessed": "2026-11-25",
-      "access": "分项人员称已打开原文，主线程未复读；引文依据压缩前摘要，未逐字比对（研究文件 open_questions 第27条）"
+      "access": "2026-11-27 打开原文核对（curl）"
     },
     "sz12.S14": {
       "url": "https://cpc.people.com.cn/n1/2021/0624/c64094-32139072.html",
@@ -584,7 +584,7 @@
       "title": "习近平同神舟十二号航天员亲切通话",
       "date": "2021-06-24",
       "accessed": "2026-11-25",
-      "access": "分项人员称已打开原文，主线程未复读；引文依据压缩前摘要，未逐字比对（研究文件 open_questions 第27条）"
+      "access": "2026-11-27 打开原文核对（curl）"
     },
     "sz12.S15": {
       "url": "https://www.cmse.gov.cn/xwzx/202310/t20231015_54387.html",
@@ -592,7 +592,7 @@
       "title": "神五飞天20年｜从“飞天梦圆”到“圆梦天宫”",
       "date": "2023-10-15",
       "accessed": "2026-11-25",
-      "access": "分项人员称已打开原文，主线程未复读；引文依据压缩前摘要，未逐字比对（研究文件 open_questions 第27条）"
+      "access": "2026-11-27 打开原文核对（web-reader）"
     },
     "sz12.S2": {
       "url": "https://www.cnsa.gov.cn/n6758823/n6758838/c6812146/content.html",
@@ -600,7 +600,7 @@
       "title": "神舟十二号载人飞船6月17日9时22分发射",
       "date": "2021-06-16",
       "accessed": "2026-11-25",
-      "access": "分项人员称已打开原文，主线程未复读；引文依据压缩前摘要，未逐字比对（研究文件 open_questions 第27条）"
+      "access": "2026-11-27 打开原文核对（web-reader）"
     },
     "sz12.S3": {
       "url": "https://www.cnsa.gov.cn/n6758823/n6758838/c6812163/content.html",
@@ -608,7 +608,7 @@
       "title": "神舟十二号载人飞船与天和核心舱完成自主快速交会对接",
       "date": "2021-06-17",
       "accessed": "2026-11-25",
-      "access": "分项人员称已打开原文，主线程未复读；引文依据压缩前摘要，未逐字比对（研究文件 open_questions 第27条）"
+      "access": "2026-11-27 打开原文核对（web-reader）"
     },
     "sz12.S4": {
       "url": "https://cpc.people.com.cn/n1/2021/0618/c64387-32133712.html",
@@ -616,7 +616,7 @@
       "title": "中国人首次进入自己的空间站",
       "date": "2021-06-18",
       "accessed": "2026-11-25",
-      "access": "分项人员称已打开原文，主线程未复读；引文依据压缩前摘要，未逐字比对（研究文件 open_questions 第27条）"
+      "access": "2026-11-27 打开原文核对（curl）"
     },
     "sz12.S5": {
       "url": "https://www.cmse.gov.cn/xwzx/yzjz/202107/t20210704_48349.html",
@@ -624,7 +624,7 @@
       "title": "神舟十二号航天员乘组圆满完成空间站阶段首次出舱活动全部既定任务",
       "date": "2021-07-04",
       "accessed": "2026-11-25",
-      "access": "分项人员称已打开原文，主线程未复读；引文依据压缩前摘要，未逐字比对（研究文件 open_questions 第27条）"
+      "access": "2026-11-27 打开原文核对（web-reader）"
     },
     "sz12.S6": {
       "url": "https://www.cmse.gov.cn/fxrw/sz12/rwdt/202108/t20210821_48593.html",
@@ -632,7 +632,7 @@
       "title": "神舟十二号航天员乘组圆满完成第二次出舱活动全部既定任务",
       "date": "2021-08-20",
       "accessed": "2026-11-25",
-      "access": "分项人员称已打开原文，主线程未复读；引文依据压缩前摘要，未逐字比对（研究文件 open_questions 第27条）"
+      "access": "2026-11-27 打开原文核对（web-reader）"
     },
     "sz12.S7": {
       "url": "https://www.cmse.gov.cn/xwzx/yzjz/202109/t20210916_48690.html",
@@ -640,15 +640,7 @@
       "title": "神舟十二号载人飞船撤离空间站组合体",
       "date": "2021-09-16",
       "accessed": "2026-11-25",
-      "access": "分项人员称已打开原文，主线程未复读；引文依据压缩前摘要，未逐字比对（研究文件 open_questions 第27条）"
-    },
-    "sz12.S8": {
-      "url": "https://www.cmse.gov.cn/xwzx/yzjz/202109/t20210916_48696.html",
-      "publisher": "中国载人航天工程网",
-      "title": "神舟十二号载人飞船完成绕飞及径向交会试验，3名航天员即将启程返回",
-      "date": "2021-09-16",
-      "accessed": "2026-11-25",
-      "access": "分项人员称已打开原文，主线程未复读；引文依据压缩前摘要，未逐字比对（研究文件 open_questions 第27条）"
+      "access": "2026-11-27 打开原文核对（web-reader）；这页只写撤离，不支持 sz12.docking，已从那一条撤下；仍支持 sz12.duration（「90天」）"
     },
     "sz12.S9": {
       "url": "https://www.cmse.gov.cn/xwzx/yzjz/202109/t20210917_48699.html",
@@ -656,7 +648,7 @@
       "title": "神舟十二号载人飞船返回舱成功着陆，3名航天员安全顺利出舱",
       "date": "2021-09-17",
       "accessed": "2026-11-25",
-      "access": "分项人员称已打开原文，主线程未复读；引文依据压缩前摘要，未逐字比对（研究文件 open_questions 第27条）"
+      "access": "2026-11-27 打开原文核对（web-reader）"
     },
     "sz13.S1": {
       "url": "https://www.cmse.gov.cn/xwzx/zhxw/202110/t20211016_48891.html",
@@ -664,7 +656,7 @@
       "title": "神舟十三号载人飞船发射取得圆满成功",
       "date": "2021-10-16",
       "accessed": "2026-11-25",
-      "access": "分项人员称已打开原文，主线程未复读（研究文件 open_questions 第27条）"
+      "access": "2026-11-27 打开原文核对（web-reader）"
     },
     "sz13.S11": {
       "url": "https://www.news.cn/2022-04/16/c_1128565870.htm",
@@ -672,7 +664,7 @@
       "title": "神舟十三号载人飞船返回舱成功着陆 飞行任务取得圆满成功",
       "date": "2022-04-16",
       "accessed": "2026-11-25",
-      "access": "分项人员称已打开原文，主线程未复读（研究文件 open_questions 第27条）"
+      "access": "2026-11-27 打开原文核对（curl）"
     },
     "sz13.S13": {
       "url": "https://www.xinhuanet.com/2022-04/18/c_1128570747.htm",
@@ -680,7 +672,7 @@
       "title": "183天！神舟十三号载人飞行任务解锁多个“首次”",
       "date": "2022-04-18",
       "accessed": "2026-11-25",
-      "access": "分项人员称已打开原文，主线程未复读（研究文件 open_questions 第27条）"
+      "access": "2026-11-27 打开原文核对（curl）；页面来源栏写「中国载人航天」"
     },
     "sz13.S14": {
       "url": "https://www.cmse.gov.cn/xwzx/zhxw/202110/t20211014_48851.html",
@@ -688,7 +680,7 @@
       "title": "官方发布！神舟十三号飞行乘组简介来了！翟志刚、王亚平、叶光富明天出征！",
       "date": "2021-10-14",
       "accessed": "2026-11-25",
-      "access": "分项人员称已打开原文，主线程未复读（研究文件 open_questions 第27条）"
+      "access": "2026-11-27 打开原文核对（web-reader）"
     },
     "sz13.S15": {
       "url": "https://www.cmse.gov.cn/xwzx/202209/t20220921_50802.html",
@@ -696,7 +688,7 @@
       "title": "三十年！载人航天工程飞行任务大事记一览",
       "date": "2022-09-21",
       "accessed": "2026-11-25",
-      "access": "分项人员称已打开原文，主线程未复读（研究文件 open_questions 第27条）"
+      "access": "2026-11-27 打开原文核对（web-reader）"
     },
     "sz13.S2": {
       "url": "https://www.cmse.gov.cn/xwzx/zhxw/202110/t20211014_48856.html",
@@ -704,7 +696,7 @@
       "title": "神舟十三号载人飞行任务新闻发布会召开",
       "date": "2021-10-14",
       "accessed": "2026-11-25",
-      "access": "分项人员称已打开原文，主线程未复读（研究文件 open_questions 第27条）"
+      "access": "2026-11-27 打开原文核对（web-reader）；发射前的发布会，不支持 sz13.headline（只有计划「航天员将首次在轨驻留6个月」），已从那一条撤下"
     },
     "sz13.S3": {
       "url": "https://www.news.cn/politics/2021-10/16/c_1127963131.htm",
@@ -712,7 +704,7 @@
       "title": "神舟十三号载人飞船与空间站组合体完成自主快速交会对接",
       "date": "2021-10-16",
       "accessed": "2026-11-25",
-      "access": "分项人员称已打开原文，主线程未复读（研究文件 open_questions 第27条）"
+      "access": "2026-11-27 打开原文核对（curl）"
     },
     "sz13.S4": {
       "url": "https://www.news.cn/politics/2021-10/18/c_1127967373.htm",
@@ -720,7 +712,7 @@
       "title": "首次实现径向交会对接 “太空之吻”背后的深情",
       "date": "2021-10-18",
       "accessed": "2026-11-25",
-      "access": "分项人员称已打开原文，主线程未复读（研究文件 open_questions 第27条）"
+      "access": "2026-11-27 打开原文核对（curl）；页面来源栏写「新华每日电讯」"
     },
     "sz13.S5": {
       "url": "https://www.cmse.gov.cn/xwzx/zhxw/202111/t20211108_49033.html",
@@ -728,7 +720,7 @@
       "title": "神舟十三号航天员乘组圆满完成首次出舱活动全部既定任务",
       "date": "2021-11-08",
       "accessed": "2026-11-25",
-      "access": "分项人员称已打开原文，主线程未复读（研究文件 open_questions 第27条）"
+      "access": "2026-11-27 打开原文核对（web-reader）"
     },
     "sz13.S6": {
       "url": "https://www.news.cn/tech/2021-11/08/c_1128041279.htm",
@@ -736,7 +728,7 @@
       "title": "神舟十三号航天员乘组圆满完成首次出舱活动全部既定任务",
       "date": "2021-11-08",
       "accessed": "2026-11-25",
-      "access": "分项人员称已打开原文，主线程未复读（研究文件 open_questions 第27条）"
+      "access": "2026-11-27 打开原文核对（curl）"
     },
     "sz13.S7": {
       "url": "https://www.news.cn/tech/2021-12/26/c_1128202796.htm",
@@ -744,7 +736,7 @@
       "title": "神舟十三号乘组两名航天员已成功出舱",
       "date": "2021-12-26",
       "accessed": "2026-11-25",
-      "access": "分项人员称已打开原文，主线程未复读（研究文件 open_questions 第27条）"
+      "access": "2026-11-27 打开原文核对（curl）"
     },
     "sz13.S8": {
       "url": "https://www.gov.cn/xinwen/2021-12/27/content_5664720.htm",
@@ -752,7 +744,7 @@
       "title": "神舟十三号航天员乘组圆满完成第二次出舱全部既定任务",
       "date": "2021-12-27",
       "accessed": "2026-11-25",
-      "access": "分项人员称已打开原文，主线程未复读（研究文件 open_questions 第27条）"
+      "access": "2026-11-27 打开原文核对（web-reader）"
     },
     "sz14.S1": {
       "url": "https://www.gov.cn/xinwen/2022-06/05/content_5694017.htm",
@@ -760,7 +752,7 @@
       "title": "神舟十四号载人飞船发射取得圆满成功",
       "date": "2022-06-05",
       "accessed": "2026-11-25",
-      "access": "分项人员称已打开原文，主线程未复读（研究文件 open_questions 第27条）"
+      "access": "2026-11-27 打开原文核对（web-reader）"
     },
     "sz14.S2": {
       "url": "https://www.cmse.gov.cn/xwzx/202206/t20220604_49962.html",
@@ -768,7 +760,7 @@
       "title": "神舟十四号载人飞行任务新闻发布会召开",
       "date": "2022-06-04",
       "accessed": "2026-11-25",
-      "access": "分项人员称已打开原文，主线程未复读（研究文件 open_questions 第27条）"
+      "access": "2026-11-27 打开原文核对（web-reader）"
     },
     "sz14.S3": {
       "url": "https://www.cmse.gov.cn/xwzx/202206/t20220605_50064.html",
@@ -776,7 +768,7 @@
       "title": "神舟十四号载人飞船与空间站组合体完成自主快速交会对接",
       "date": "2022-06-05",
       "accessed": "2026-11-25",
-      "access": "分项人员称已打开原文，主线程未复读（研究文件 open_questions 第27条）"
+      "access": "2026-11-27 打开原文核对（web-reader）"
     },
     "sz14.S4": {
       "url": "https://www.news.cn/2022-09/02/c_1128969399.htm",
@@ -784,7 +776,7 @@
       "title": "神舟十四号航天员乘组圆满完成首次出舱活动全部既定任务",
       "date": "2022-09-02",
       "accessed": "2026-11-25",
-      "access": "分项人员称已打开原文，主线程未复读（研究文件 open_questions 第27条）"
+      "access": "2026-11-27 打开原文核对（curl）"
     },
     "sz14.S5": {
       "url": "https://www.news.cn/mil/2022-09/17/c_1211685369.htm",
@@ -792,7 +784,7 @@
       "title": "神舟十四号航天员乘组圆满完成第二次出舱活动全部既定任务",
       "date": "2022-09-17",
       "accessed": "2026-11-25",
-      "access": "分项人员称已打开原文，主线程未复读（研究文件 open_questions 第27条）"
+      "access": "2026-11-27 打开原文核对（curl）"
     },
     "sz14.S6": {
       "url": "https://www.cmse.gov.cn/xwzx/202211/t20221117_51540.html",
@@ -800,7 +792,7 @@
       "title": "神舟十四号航天员乘组圆满完成第三次出舱活动全部既定任务",
       "date": "2022-11-17",
       "accessed": "2026-11-25",
-      "access": "分项人员称已打开原文，主线程未复读（研究文件 open_questions 第27条）"
+      "access": "2026-11-27 打开原文核对（web-reader）"
     },
     "sz14.S7": {
       "url": "https://www.cmse.gov.cn/xwzx/202212/t20221204_51788.html",
@@ -808,7 +800,7 @@
       "title": "神舟十四号载人飞船返回舱成功着陆 神舟十四号载人飞行任务取得圆满成功",
       "date": "2022-12-04",
       "accessed": "2026-11-25",
-      "access": "分项人员称已打开原文，主线程未复读（研究文件 open_questions 第27条）"
+      "access": "2026-11-27 打开原文核对（web-reader）"
     },
     "sz14.S8": {
       "url": "https://www.news.cn/tech/2022-12/05/c_1129183368.htm",
@@ -816,7 +808,7 @@
       "title": "“最忙乘组”载誉归——写在神舟十四号航天员太空凯旋之日",
       "date": "2022-12-05",
       "accessed": "2026-11-25",
-      "access": "分项人员称已打开原文，主线程未复读（研究文件 open_questions 第27条）"
+      "access": "2026-11-27 打开原文核对（curl）"
     },
     "sz15.S1": {
       "url": "https://www.cmse.gov.cn/xwzx/202211/t20221129_51628.html",
@@ -824,7 +816,7 @@
       "title": "神舟十五号载人飞行任务新闻发布会召开",
       "date": "2022-11-28",
       "accessed": "2026-11-25",
-      "access": "分项人员称已打开原文，主线程未复读（研究文件 open_questions 第27条）"
+      "access": "2026-11-27 打开原文核对（web-reader）"
     },
     "sz15.S10": {
       "url": "https://www.cmse.gov.cn/xwzx/202302/t20230210_52500.html",
@@ -832,7 +824,7 @@
       "title": "神舟十五号航天员乘组圆满完成第一次出舱活动全部既定任务 空间站货物出舱安装任务也于前期陆续展开",
       "date": "2023-02-10",
       "accessed": "2026-11-25",
-      "access": "分项人员称已打开原文，主线程未复读（研究文件 open_questions 第27条）"
+      "access": "2026-11-27 打开原文核对（web-reader）"
     },
     "sz15.S11": {
       "url": "https://paper.people.com.cn/rmrb/html/2023-02/10/nw.D110000renmrb_20230210_1-12.htm",
@@ -840,7 +832,7 @@
       "title": "中国空间站全面建成后航天员首次成功出舱（科技自立自强·逐梦深空）",
       "date": "2023-02-10",
       "accessed": "2026-11-25",
-      "access": "分项人员称已打开原文，主线程未复读（研究文件 open_questions 第27条）"
+      "access": "2026-11-27 打开原文核对（curl）"
     },
     "sz15.S12": {
       "url": "https://www.chinanews.com.cn/gn/2023/03-02/9963714.shtml",
@@ -848,7 +840,7 @@
       "title": "神舟十五号乘组近日完成第二次出舱 在轨三个月取得多项阶段性成果",
       "date": "2023-03-02",
       "accessed": "2026-11-25",
-      "access": "分项人员称已打开原文，主线程未复读（研究文件 open_questions 第27条）"
+      "access": "2026-11-27 打开原文核对（curl）"
     },
     "sz15.S13": {
       "url": "https://www.cmse.gov.cn/xwzx/202303/t20230331_53188.html",
@@ -856,7 +848,7 @@
       "title": "“圆梦乘组”在轨满四月 各项工作稳步推进",
       "date": "2023-03-31",
       "accessed": "2026-11-25",
-      "access": "分项人员称已打开原文，主线程未复读（研究文件 open_questions 第27条）"
+      "access": "2026-11-27 打开原文核对（web-reader）"
     },
     "sz15.S14": {
       "url": "https://www.cmse.gov.cn/xwzx/202304/t20230416_53287.html",
@@ -864,7 +856,7 @@
       "title": "神舟十五号乘组刷新中国航天员单个乘组出舱活动纪录 工程全线加紧备战空间站应用与发展阶段首次飞行任务",
       "date": "2023-04-16",
       "accessed": "2026-11-25",
-      "access": "分项人员称已打开原文，主线程未复读（研究文件 open_questions 第27条）"
+      "access": "2026-11-27 打开原文核对（web-reader）"
     },
     "sz15.S17": {
       "url": "https://www.cmse.gov.cn/xwzx/202303/t20230302_52986.html",
@@ -880,7 +872,7 @@
       "title": "神舟十五号载人飞船发射取得圆满成功 空间站关键技术验证和建造阶段12次发射任务全部完成",
       "date": "2022-11-29",
       "accessed": "2026-11-25",
-      "access": "分项人员称已打开原文，主线程未复读（研究文件 open_questions 第27条）"
+      "access": "2026-11-27 打开原文核对（web-reader）"
     },
     "sz15.S3": {
       "url": "https://www.cmse.gov.cn/xwzx/202211/t20221130_51694.html",
@@ -888,7 +880,7 @@
       "title": "神舟十五号载人飞船与空间站组合体完成自主快速交会对接 神舟十四号航天员乘组已做好迎接神舟十五号航天员乘组进驻准备",
       "date": "2022-11-30",
       "accessed": "2026-11-25",
-      "access": "分项人员称已打开原文，主线程未复读（研究文件 open_questions 第27条）"
+      "access": "2026-11-27 打开原文核对（web-reader）"
     },
     "sz15.S6": {
       "url": "https://www.cmse.gov.cn/xwzx/202306/t20230604_53686.html",
@@ -896,7 +888,7 @@
       "title": "神舟十五号载人飞船返回舱成功着陆 神舟十五号载人飞行任务取得圆满成功",
       "date": "2023-06-04",
       "accessed": "2026-11-25",
-      "access": "分项人员称已打开原文，主线程未复读（研究文件 open_questions 第27条）"
+      "access": "2026-11-27 打开原文核对（web-reader）"
     },
     "sz15.S7": {
       "url": "https://www.news.cn/2023-06/03/c_1129667808.htm",
@@ -904,7 +896,7 @@
       "title": "神舟十五号载人飞船顺利撤离空间站组合体",
       "date": "2023-06-03",
       "accessed": "2026-11-25",
-      "access": "分项人员称已打开原文，主线程未复读（研究文件 open_questions 第27条）"
+      "access": "2026-11-27 打开原文核对（curl）"
     },
     "sz15.S9": {
       "url": "https://www.cmse.gov.cn/fxrw/sz15/mtjj/202212/t20221208_51878.html",
@@ -920,7 +912,7 @@
       "title": "神舟十六号载人飞行任务新闻发布会召开",
       "date": "2023-05-29",
       "accessed": "2026-11-25",
-      "access": "分项人员称已打开原文，主线程未复读（研究文件 open_questions 第27条）"
+      "access": "2026-11-27 打开原文核对（web-reader）"
     },
     "sz16.S10": {
       "url": "https://www.news.cn/2023-05/29/c_1129653132.htm",
@@ -928,15 +920,15 @@
       "title": "神舟十六号航天员乘组确定 景海鹏四次飞天创纪录",
       "date": "2023-05-29",
       "accessed": "2026-11-25",
-      "access": "分项人员称已打开原文，主线程未复读（研究文件 open_questions 第27条）"
+      "access": "2026-11-27 打开原文核对（curl）"
     },
     "sz16.S11": {
       "url": "https://www.news.cn/politics/2023-05/30/c_1129655041.htm",
       "publisher": "新华社（新华网）",
       "title": "英雄为国再出征——记神舟十六号航天员",
-      "date": "2023-05-29",
+      "date": "2023-05-30",
       "accessed": "2026-11-25",
-      "access": "分项人员称已打开原文，主线程未复读（研究文件 open_questions 第27条）"
+      "access": "2026-11-27 打开原文核对（curl）；网页发布时间 2023-05-30 00:22:01；日期由电头的 5 月 29 日改为 2023-05-30"
     },
     "sz16.S2": {
       "url": "https://www.cmse.gov.cn/xwzx/202305/t20230530_53647.html",
@@ -944,7 +936,7 @@
       "title": "神舟十六号载人飞船发射取得圆满成功",
       "date": "2023-05-30",
       "accessed": "2026-11-25",
-      "access": "分项人员称已打开原文，主线程未复读（研究文件 open_questions 第27条）"
+      "access": "2026-11-27 打开原文核对（web-reader）"
     },
     "sz16.S3": {
       "url": "https://www.cmse.gov.cn/xwzx/202305/t20230530_53657.html",
@@ -952,7 +944,7 @@
       "title": "神舟十六号载人飞船与空间站组合体完成自主快速交会对接",
       "date": "2023-05-30",
       "accessed": "2026-11-25",
-      "access": "分项人员称已打开原文，主线程未复读（研究文件 open_questions 第27条）"
+      "access": "2026-11-27 打开原文核对（web-reader）"
     },
     "sz16.S5": {
       "url": "https://www.cmse.gov.cn/xwzx/202310/t20231031_54549.html",
@@ -960,7 +952,7 @@
       "title": "神舟十六号载人飞船返回舱成功着陆 空间站应用与发展阶段首次载人飞行任务取得圆满成功",
       "date": "2023-10-31",
       "accessed": "2026-11-25",
-      "access": "分项人员称已打开原文，主线程未复读（研究文件 open_questions 第27条）"
+      "access": "2026-11-27 打开原文核对（web-reader）"
     },
     "sz16.S6": {
       "url": "https://www.cmse.gov.cn/xwzx/202307/t20230720_54086.html",
@@ -968,7 +960,7 @@
       "title": "神舟十六号航天员乘组圆满完成出舱活动全部既定任务",
       "date": "2023-07-20",
       "accessed": "2026-11-25",
-      "access": "分项人员称已打开原文，主线程未复读（研究文件 open_questions 第27条）"
+      "access": "2026-11-27 打开原文核对（web-reader）"
     },
     "sz17.S1": {
       "url": "https://www.news.cn/politics/2023-10/26/c_1129939415.htm",
@@ -1950,7 +1942,7 @@
       "title": "天宫一号，航天员的“太空之家”",
       "date": "2018-03-28",
       "accessed": "2026-11-25",
-      "access": "分项人员称已打开原文，主线程未复读（研究文件 open_questions 第27条）"
+      "access": "2026-11-27 打开原文核对（web-reader）；正文不显示发布日期，metadata pubDate 是 2018-03-30；日期仍按网址路径记 2018-03-28，待确认"
     },
     "sz9.S2": {
       "url": "https://www.cmse.gov.cn/ztbd/xwfbh/201206/t20120615_43187.html",
@@ -1958,7 +1950,7 @@
       "title": "天宫一号与神舟九号载人交会对接任务第一场新闻发布会",
       "date": "2012-06-15",
       "accessed": "2026-11-25",
-      "access": "分项人员称已打开原文，主线程未复读（研究文件 open_questions 第27条）"
+      "access": "2026-11-27 打开原文核对（web-reader）"
     },
     "sz9.S3": {
       "url": "https://www.cmse.gov.cn/fxrw/tgyhyszjh/dtyw_621/201206/t20120615_23088.html",
@@ -1966,7 +1958,7 @@
       "title": "天宫一号与神舟九号载人交会对接任务航天员乘组与记者见面会文字实录",
       "date": "2012-06-15",
       "accessed": "2026-11-25",
-      "access": "分项人员称已打开原文，主线程未复读（研究文件 open_questions 第27条）"
+      "access": "2026-11-27 打开原文核对（web-reader）"
     },
     "sz9.S4": {
       "url": "https://www.cmse.gov.cn/fxrw/tgyhyszjh/rwjx/201206/t20120615_23206.html",
@@ -1974,7 +1966,7 @@
       "title": "黄伟芬谈神九航天员乘组的选拔与训练",
       "date": "2012-06-15",
       "accessed": "2026-11-25",
-      "access": "分项人员称已打开原文，主线程未复读（研究文件 open_questions 第27条）"
+      "access": "2026-11-27 打开原文核对（web-reader）"
     },
     "sz9.S5": {
       "url": "https://www.cmse.gov.cn/fxrw/tgyhyszjh/dtyw_621/201206/t20120618_23097.html",
@@ -1998,7 +1990,7 @@
       "title": "神九飞船成功着陆 三名航天员安全返回",
       "date": "2012-06-29",
       "accessed": "2026-11-25",
-      "access": "分项人员称已打开原文，主线程未复读（研究文件 open_questions 第27条）"
+      "access": "2026-11-27 打开原文核对（web-reader）；央视网的繁体转码页，标题与记录的简体标题逐字对应"
     },
     "sz9.S8": {
       "url": "https://www.cnsa.gov.cn/n6758823/n6758838/c6771217/content.html",
@@ -2006,7 +1998,7 @@
       "title": "13天，创造中国航天新记录——我国首次载人交会对接任务全景扫描",
       "date": "2012-07-03",
       "accessed": "2026-11-25",
-      "access": "分项人员称已打开原文，主线程未复读（研究文件 open_questions 第27条）"
+      "access": "2026-11-27 打开原文核对（web-reader）"
     },
     "sz9.S9": {
       "url": "https://www.cmse.gov.cn/xwzx/202209/t20220921_50802.html",
@@ -2014,7 +2006,7 @@
       "title": "三十年！载人航天工程飞行任务大事记一览",
       "date": "2022-09-21",
       "accessed": "2026-11-25",
-      "access": "分项人员称已打开原文，主线程未复读（研究文件 open_questions 第27条）"
+      "access": "2026-11-27 打开原文核对（web-reader）"
     }
   }
 }

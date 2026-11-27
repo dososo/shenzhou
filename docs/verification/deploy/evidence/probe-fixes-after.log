@@ -1,0 +1,218 @@
+# probe-fixes.js 改后（工作区：src/three/stage.ts、twin.ts、shenzhou.ts 已改，基于提交 d5a8384）
+# 运行：npx astro dev --port 4322，内置浏览器打开 http://localhost:4322/，按 ?raw 读入 probe-fixes.js 原文执行
+# probe_sha256 为页面里对脚本原文算的 SHA-256，与仓库里的 probe-fixes.js 一致
+# sanitize.*_unguarded、cleanFrames.*.unguarded：同一份新代码，把 Stage 的 Sanitize 一道拆掉再画，合成链与改前的 Stage 相同（4 道）
+{
+  "probe_sha256": "89718ba59c289a46c3e254e79d5b35e2fb4e63dabdf57fbe271828d7a70fc834",
+  "chars": 10254,
+  "result": {
+    "at": "2026-11-27T14:58:52.474Z",
+    "renderer": "ANGLE (Apple, ANGLE Metal Renderer: Apple M4 Pro, Unspecified Version)",
+    "sanitize": {
+      "nan_guarded": {
+        "passes": 5,
+        "blackPixels": 1,
+        "blackBox": {
+          "x0": 128,
+          "y0": 128,
+          "x1": 128,
+          "y1": 128
+        },
+        "texel": [
+          0,
+          0,
+          0,
+          255
+        ],
+        "background": [
+          139,
+          162,
+          181,
+          255
+        ]
+      },
+      "nan_unguarded": {
+        "passes": 4,
+        "blackPixels": 65536,
+        "blackBox": {
+          "x0": 0,
+          "y0": 0,
+          "x1": 255,
+          "y1": 255
+        },
+        "texel": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "background": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "inf_guarded": {
+        "passes": 5,
+        "blackPixels": 1,
+        "blackBox": {
+          "x0": 128,
+          "y0": 128,
+          "x1": 128,
+          "y1": 128
+        },
+        "texel": [
+          0,
+          0,
+          0,
+          255
+        ],
+        "background": [
+          139,
+          162,
+          181,
+          255
+        ]
+      },
+      "inf_unguarded": {
+        "passes": 4,
+        "blackPixels": 65536,
+        "blackBox": {
+          "x0": 0,
+          "y0": 0,
+          "x1": 255,
+          "y1": 255
+        },
+        "texel": [
+          0,
+          0,
+          0,
+          255
+        ],
+        "background": [
+          0,
+          0,
+          0,
+          255
+        ]
+      },
+      "none_guarded": {
+        "passes": 5,
+        "blackPixels": 0,
+        "blackBox": null,
+        "texel": [
+          139,
+          162,
+          181,
+          255
+        ],
+        "background": [
+          139,
+          162,
+          181,
+          255
+        ]
+      },
+      "none_unguarded": {
+        "passes": 4,
+        "blackPixels": 0,
+        "blackBox": null,
+        "texel": [
+          139,
+          162,
+          181,
+          255
+        ],
+        "background": [
+          139,
+          162,
+          181,
+          255
+        ]
+      }
+    },
+    "passes": [
+      "RenderPass",
+      "ShaderPass(Sanitize)",
+      "UnrealBloomPass",
+      "OutputPass(OutputShader)",
+      "ShaderPass"
+    ],
+    "cleanFrames": {
+      "orbit": {
+        "size": [
+          640,
+          360
+        ],
+        "litPixels": 194530,
+        "guarded_sha256": "5839b71ea1101927436c6f6bd3625f5059ec131350c92a2262af00dcec6db79d",
+        "guarded_again_same": true,
+        "unguarded_sha256": "0c5aafb3bc17e0c2400498979b28fdc1325374e7e73289a75023d2b36e2931e9",
+        "guarded_vs_again": {
+          "pixels": 0,
+          "maxChannelDiff": 0
+        },
+        "guarded_vs_unguarded": {
+          "pixels": 99,
+          "maxChannelDiff": 1
+        }
+      },
+      "home": {
+        "size": [
+          640,
+          360
+        ],
+        "litPixels": 230399,
+        "guarded_sha256": "043a6484f46bd6425e4cc9a4e53da41cee4df1f695fbae7650bc8742d314c8db",
+        "guarded_again_same": true,
+        "unguarded_sha256": "926dd4f21a97ba672f33ad093f79ffac6b97b9b743ed5ccccb3f31ddda66b9cf",
+        "guarded_vs_again": {
+          "pixels": 0,
+          "maxChannelDiff": 0
+        },
+        "guarded_vs_unguarded": {
+          "pixels": 131,
+          "maxChannelDiff": 1
+        }
+      }
+    },
+    "chuteSite": {
+      "frames": 240,
+      "maxBack": 0.9113,
+      "maxGlowError": 0
+    },
+    "chuteFilm": {
+      "once": 0.38644781291525054,
+      "twice": 0.38644781291525054,
+      "diff": 0,
+      "cameraMoved": 0
+    },
+    "wings": {
+      "early_om": {
+        "panels": 4,
+        "panel_m": [
+          1.6,
+          1.9
+        ],
+        "area_m2": 12.16,
+        "tip_to_tip_m": 10.42
+      },
+      "modern_om": {
+        "panels": 0,
+        "panel_m": null,
+        "area_m2": 0,
+        "tip_to_tip_m": 0
+      },
+      "sm_for_scale": {
+        "panels": 8,
+        "panel_m": [
+          1.9,
+          1.6
+        ],
+        "area_m2": 24.32,
+        "tip_to_tip_m": 16.42
+      }
+    }
+  }
+}

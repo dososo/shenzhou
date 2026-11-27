@@ -10,7 +10,6 @@
  * Loads nothing from the network: the Earth textures are files next to the page.
  */
 import * as THREE from 'three';
-import { ShaderPass } from 'three/addons/postprocessing/ShaderPass.js';
 import { Stage } from '../../src/three/stage';
 import { Twin } from '../../src/three/twin';
 import type { Shenzhou } from '../../src/three/shenzhou';
@@ -50,41 +49,20 @@ declare global {
   }
 }
 
-/**
- * NaN / Inf guard between the scene render and the bloom. At some camera positions the HDR scene render
- * writes NaN or Inf texels (which mesh does it was not isolated); UnrealBloomPass then blurs them into a
- * black hole over the planet. Twin's camera differs by an ulp with render history, so seeking a frame
- * (a render worker starting its chunk) can land on such a position and lose the Earth: seen at 6.9 s
- * after a render of 7.0 s. Zeroing those texels and clamping below the half-float maximum keeps the
- * bloom finite; one black texel at 3840 × 2160 does not show. Film only: the site's Stage stays as
- * deployed, its fingerprint gated.
- */
-const SanitizeShader = {
-  name: 'Sanitize',
-  uniforms: { tDiffuse: { value: null } },
-  vertexShader: /* glsl */ `
-    varying vec2 vUv;
-    void main() { vUv = uv; gl_Position = projectionMatrix * modelViewMatrix * vec4(position, 1.0); }`,
-  fragmentShader: /* glsl */ `
-    uniform sampler2D tDiffuse;
-    varying vec2 vUv;
-    void main() {
-      vec4 c = texture2D(tDiffuse, vUv);
-      bool bad = isnan(c.r) || isnan(c.g) || isnan(c.b) || isnan(c.a)
-        || isinf(c.r) || isinf(c.g) || isinf(c.b) || isinf(c.a);
-      gl_FragColor = bad ? vec4(0.0, 0.0, 0.0, 1.0) : min(c, vec4(60000.0));
-    }`,
-};
-
 const canvas = document.getElementById('gl') as HTMLCanvasElement;
 const stage = new Stage(canvas, { high: true });
 stage.renderer.setPixelRatio(PR);
 stage.resize(W, H);
 {
-  const composer = (stage as unknown as { composer: { insertPass(p: ShaderPass, i: number): void } | null }).composer;
+  /* The NaN / Inf guard between the scene render and the bloom. At some camera positions the HDR scene render
+     writes NaN or Inf texels; UnrealBloomPass then blurs them into a black hole over the planet. Twin's camera
+     differs by an ulp with render history, so seeking a frame (a render worker starting its chunk) can land on
+     such a position and lose the Earth: seen at 6.9 s after a render of 7.0 s. v1.0.1 inserted the guard here;
+     the site's Stage now carries the same shader in the same place (after the RenderPass, before the bloom), so
+     the chain is still RenderPass > Sanitize > UnrealBloomPass > OutputPass > finish. Check it is there. */
+  const composer = (stage as unknown as { composer: { passes: { material?: { name?: string } }[] } | null }).composer;
   if (!composer) throw new Error('film: the Stage built no HDR composer, the film needs high quality');
-  // after the RenderPass (index 0), before the bloom
-  composer.insertPass(new ShaderPass(SanitizeShader), 1);
+  if (composer.passes[1]?.material?.name !== 'Sanitize') throw new Error('film: the Stage has no NaN guard before its bloom');
 }
 const twin = new Twin(stage.renderer, flights.map((f) => ({ crewed: f.crewed })));
 const inner = twin as unknown as TwinInternals;
@@ -103,8 +81,8 @@ for (const m of inner.ship.om.overlays) m.visible = false;
    whose technical state matched the crewed craft): the orbital module's two wings are 12.24 m² in all and
    about 10.4 m tip to tip. Four panels of 1.6 × 1.9 m give 12.16 m² and 10.42 m. The model is in metres:
    its service-module wings, 24.3 m² and 16.4 m, match the 24.48 m² and about 17 m given for those. The
-   early variant's own panels are smaller (8.3 m², 8.0 m); the site never draws them. Two panels per wing
-   is schematic: no source in hand says how each wing is divided.
+   early variant in src/three/shenzhou.ts now has the same panels (it had 8.3 m², 8.0 m); the site never
+   draws it. Two panels per wing is schematic: no source in hand says how each wing is divided.
    Not drawn: the additional segment on the orbital module's nose, whose shape we found no source to check
    against. */
 const EARLY_CRAFT_FLIGHT = 4; // 0-based mission index: Shenzhou-5, the one early flight the film shows up close
@@ -158,10 +136,12 @@ function renderAt(t: number) {
   const early = earlyCraftAt(time);
   earlyParts.visible = early;
   dockMech.visible = !early;
-  // Twin reads the camera position before it moves the camera (the chute's back-lit glow uses it), so
-  // on the site that glow lags one frame. A seek has no previous frame: a render worker starting its
-  // chunk inside 64.8–73.8 s drew a different chute than an in-order render. Settle the camera first,
-  // so every frame is a function of t alone.
+  // Two calls, as v1.0.1 rendered. v1.0.1's Twin lit the chute's back-lit glow from where the camera stood
+  // before the update moved it, so a render worker starting its chunk inside 64.8–73.8 s drew a different
+  // chute than an in-order render; the first call settled the camera, so every frame was a function of t
+  // alone. Twin now moves the camera before it lights the chute, and one call would do. The second stays
+  // so the camera is computed exactly as v1.0.1 computed it (the damped camera differs by an ulp with
+  // render history, see the NaN guard above).
   twin.update(s.f, time, 0);
   const frame = twin.update(s.f, time, 0);
   if (s.dolly !== 1) {

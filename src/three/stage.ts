@@ -38,6 +38,31 @@ const FinishShader = {
     }`,
 };
 
+/**
+ * NaN / Inf guard between the scene render and the bloom. At some camera positions the HDR scene render
+ * writes NaN or Inf texels (which mesh does it was not isolated); UnrealBloomPass then blurs them into a
+ * black hole over the planet. The film met one at 6.9 s (docs/verification/deploy/VERIFICATION_REPORT.md);
+ * the site draws the same scenes through this Stage. Zeroing those texels and clamping below the half-float
+ * maximum (65504) keeps the bloom finite; one black texel does not show. The film's v1.0.1 inserted this very
+ * shader at this place in its own copy of the chain; it now relies on this one.
+ */
+const SanitizeShader = {
+  name: 'Sanitize',
+  uniforms: { tDiffuse: { value: null as THREE.Texture | null } },
+  vertexShader: /* glsl */ `
+    varying vec2 vUv;
+    void main() { vUv = uv; gl_Position = projectionMatrix * modelViewMatrix * vec4(position, 1.0); }`,
+  fragmentShader: /* glsl */ `
+    uniform sampler2D tDiffuse;
+    varying vec2 vUv;
+    void main() {
+      vec4 c = texture2D(tDiffuse, vUv);
+      bool bad = isnan(c.r) || isnan(c.g) || isnan(c.b) || isnan(c.a)
+        || isinf(c.r) || isinf(c.g) || isinf(c.b) || isinf(c.a);
+      gl_FragColor = bad ? vec4(0.0, 0.0, 0.0, 1.0) : min(c, vec4(60000.0));
+    }`,
+};
+
 export interface Frame {
   scene: THREE.Scene;
   camera: THREE.Camera;
@@ -49,7 +74,7 @@ export interface Frame {
 
 /**
  * One fixed full-screen WebGL canvas for the whole page. High quality renders through an
- * MSAA HDR composer (bloom → tone mapping → film finish); low quality renders directly.
+ * MSAA HDR composer (NaN guard → bloom → tone mapping → film finish); low quality renders directly.
  */
 export class Stage {
   readonly renderer: THREE.WebGLRenderer;
@@ -80,6 +105,7 @@ export class Stage {
       this.bloomPass = new UnrealBloomPass(new THREE.Vector2(256, 256), 0.6, 0.55, 1.2);
       this.finishPass = new ShaderPass(FinishShader);
       this.composer.addPass(this.renderPass);
+      this.composer.addPass(new ShaderPass(SanitizeShader)); // before the bloom can spread a bad texel
       this.composer.addPass(this.bloomPass);
       this.composer.addPass(new OutputPass());
       this.composer.addPass(this.finishPass);

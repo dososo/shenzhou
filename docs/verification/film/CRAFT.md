@@ -47,6 +47,6 @@
 
 ## 网站自己的早期变体
 
-- `src/three/shenzhou.ts` 里有一个 `variant: 'early'`，轨道舱的翼板比官方数字小：合计 8.3 平方米，翼展 8.0 米。
-- 网站从不调用这个变体，线上不受影响；片子也没有用它的尺寸。
-- 下一轮改网站时，按第 2 条一起修正。改 `src/` 要重跑版式门禁。
+- `src/three/shenzhou.ts` 里的 `variant: 'early'` 已经按第 2 条改好：轨道舱两侧各两块 1.6 × 1.9 米的板，合计 12.16 平方米，翼尖到翼尖 10.42 米，和片子这一拍的尺寸相同。改之前是 1.6 × 1.3 米的板，合计 8.32 平方米，翼展 8.02 米。改前改后都在页面里实测，见 [../deploy/evidence/probe-fixes-before.log](../deploy/evidence/probe-fixes-before.log) 和 [probe-fixes-after.log](../deploy/evidence/probe-fixes-after.log) 的 `wings`。
+- 网站仍然不调用这个变体，线上画面不受影响。片子这一拍用的是 `film/src/scene.ts` 自己搭的部件，尺寸和它一致；片子没有重新渲染。
+- 这次改了 `src/`，版式门禁重跑了第 10 轮，见[部署验证报告](../deploy/VERIFICATION_REPORT.md)。

@@ -542,6 +542,8 @@ export class Twin {
   private readonly camPos = new THREE.Vector3();
   private readonly tmpA = new THREE.Vector3();
   private readonly tmpB = new THREE.Vector3();
+  /** toward the key light (the sun) this frame: read again at the end of update, after tmpA is reused */
+  private readonly sunDir = new THREE.Vector3();
   private readonly fleetDir = new THREE.Vector3(0.25, 0.62, 0.74).normalize();
   /** planet orientation under the craft (China below) and in the fleet view (China facing the camera, north up) */
   private readonly qHero = new THREE.Quaternion();
@@ -706,7 +708,7 @@ export class Twin {
     this.scene.environmentIntensity = mixNum(w, (m) => m.env) * clamp01(Math.abs(land - 0.5) * 4);
     this.key.intensity = mixNum(w, (m) => m.key);
     mixHex(w, (m) => m.keyColor, this.key.color);
-    const kd = this.tmpA.set(mixNum(w, (m) => m.keyDir[0]), mixNum(w, (m) => m.keyDir[1]), mixNum(w, (m) => m.keyDir[2])).normalize();
+    const kd = this.sunDir.set(mixNum(w, (m) => m.keyDir[0]), mixNum(w, (m) => m.keyDir[1]), mixNum(w, (m) => m.keyDir[2])).normalize();
     this.key.position.copy(kd).multiplyScalar(20);
     this.rim.intensity = mixNum(w, (m) => m.rim);
     this.hemi.intensity = mixNum(w, (m) => m.hemi);
@@ -780,7 +782,6 @@ export class Twin {
     ship.plasmaFlow.rotation.z = -TRIM;
     rc.position.y = Math.sin(time * 31) * 0.012 * s.plasma;
     rc.position.z = Math.cos(time * 23) * 0.012 * s.plasma;
-    this.chute.set(s.chute, kd, this.camera.position);
     this.chute.group.rotation.y = time * 0.03;
     this.chute.group.position.y = Math.sin(time * 0.6) * 0.15 * s.chute;
 
@@ -879,6 +880,9 @@ export class Twin {
     this.camera.projectionMatrixInverse.copy(this.camera.projectionMatrix).invert();
     this.sky.mesh.position.copy(this.camera.position);
     this.stars.points.position.copy(this.camera.position);
+    // the chute's back-lit glow looks from the camera of this frame, placed just above (it used to be
+    // set before the camera moved, so it lit the canopy from last frame's camera: one frame late)
+    this.chute.set(s.chute, kd, this.camera.position);
 
     const fr = this.frame;
     fr.bloom = mixNum(w, (m) => m.bloom);

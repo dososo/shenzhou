@@ -1,0 +1,73 @@
+# probe-fixes.js 改前（代码为提交 d5a8384，未改 src/）
+# 运行：npx astro dev --port 4322，内置浏览器打开 http://localhost:4322/，按 ?raw 读入 probe-fixes.js 原文执行
+# probe_sha256 为页面里对脚本原文算的 SHA-256
+# 注意：这一版探针（sha256 6c64e5b5…）的 NaN 像素用 uZero / uZero 生成。在本机（ANGLE on Metal）上它没有生成 NaN：
+# 改完代码后用同一版探针再跑，(128,128) 在有保护时也没有变黑，说明是有限值（推测编译器把 x / x 化简成了 1.0）。
+# 所以这里 sanitize 一项实际只测到 (64,64) 那个 Inf 像素，整幅变黑是它造成的。NaN 的对照见 probe-fixes-after.log
+# 的 nan_unguarded / nan_guarded：改用位模式 0x7fc00000 生成 NaN。降落伞和翼板两项不受影响。
+{
+  "probe_sha256": "6c64e5b584999133d91f87313940fe5501d16aa7aeaa92a57f9bb468bed0aae2",
+  "chars": 6377,
+  "result": {
+    "at": "2026-11-27T14:52:02.225Z",
+    "renderer": "ANGLE (Apple, ANGLE Metal Renderer: Apple M4 Pro, Unspecified Version)",
+    "sanitize": {
+      "passes": [
+        "RenderPass",
+        "UnrealBloomPass",
+        "OutputPass(OutputShader)",
+        "ShaderPass"
+      ],
+      "blackPixels": 65536,
+      "blackBox": {
+        "x0": 0,
+        "y0": 0,
+        "x1": 255,
+        "y1": 255
+      },
+      "background": [
+        0,
+        0,
+        0,
+        255
+      ]
+    },
+    "chuteSite": {
+      "frames": 240,
+      "maxBack": 0.9113,
+      "maxGlowError": 0.017555880565995774
+    },
+    "chuteFilm": {
+      "once": 0.7013239805436883,
+      "twice": 0.38644781291525054,
+      "diff": 0.31487616762843773,
+      "cameraMoved": 0
+    },
+    "wings": {
+      "early_om": {
+        "panels": 4,
+        "panel_m": [
+          1.6,
+          1.3
+        ],
+        "area_m2": 8.32,
+        "tip_to_tip_m": 8.02
+      },
+      "modern_om": {
+        "panels": 0,
+        "panel_m": null,
+        "area_m2": 0,
+        "tip_to_tip_m": 0
+      },
+      "sm_for_scale": {
+        "panels": 8,
+        "panel_m": [
+          1.9,
+          1.6
+        ],
+        "area_m2": 24.32,
+        "tip_to_tip_m": 16.42
+      }
+    }
+  }
+}

@@ -1,0 +1,611 @@
+# Main-thread re-read, round 4, 2026-11-27 (Beijing time).
+# Scope: the 88 records (81 URLs) of src/data/sources.json whose access note said 「主线程未复读」, and the 189
+# fact-source pairs they carry. Every page was opened by the main thread; nothing here is a subagent reading.
+# Tools: curl through the local proxy for 23 pages (tags stripped, phrases searched with full-width
+# digits mapped to ASCII); web-reader in text mode, no images, no cache, for 58 pages: big5.cctv.com, epaper.gmw.cn, www.cmse.gov.cn, www.cnsa.gov.cn, www.gov.cn.
+# Each entry: the URL, its records, what the page shows (title · date · publisher), the record check, then each
+# pair: verdict, the sentence on the page, and a note where the verdict needs one.
+# Verdicts: supports / partial / no (conventions in main-thread-reread-4.json). Machine-readable: main-thread-reread-4.json.
+# Totals: 81 pages, 88 records, 189 pairs; supports 139, partial 46, no 4.
+
+p00 https://big5.cctv.com/gate/big5/news.cntv.cn/20120629/113674.shtml   (sz9.S7) · web-reader
+  page   神九飛船成功着陸 三名航天員安全返回（繁体转码页） · 發佈時間:2012年06月29日 16:40 · 來源：新華網；新華網內蒙古四子王旗６月２９日電
+  record sz9.S7  title ok (繁体) · date ok · publisher ok
+  supports           sz9.launch_bjt@sz9.S7  「神舟九號於６月１６日１８時３７分由酒泉衛星發射中心發射升空」
+  supports           sz9.launch_site@sz9.S7  「由酒泉衛星發射中心發射升空」
+  supports           sz9.landing_bjt@sz9.S7  「北京時間６月２９日１０時０３分，神舟九號飛船返回艙成功降落在位於內蒙古中部的主着陸場預定區域」
+  supports           sz9.duration@sz9.S7  「在太空飛行了約１３天」
+  note   curl 返回 403，改用 web-reader；页面是央视网的繁体转码页，引文按原样保留繁体和全角数字
+
+p01 https://cpc.people.com.cn/n1/2016/1119/c64094-28880679.html   (sz11.S7) · curl
+  page   天宫二号与神舟十一号载人飞行任务圆满成功 · 2016年11月19日08:25；《人民日报》2016年11月19日02版 · 来源：人民网－人民日报；新华社北京11月18日电
+  record sz11.S7  title ok · date ok · publisher ok
+         ! sz11.duration：原文只有「开展了为期30天的驻留」（组合体驻留），没有「33天」
+  supports           sz11.docking@sz11.S7  「在轨飞行期间，与天宫二号空间实验室进行了一次自动交会对接」
+  supports           sz11.landing_bjt@sz11.S7  「18日13时59分，神舟十一号飞船返回舱在内蒙古中部预定区域成功着陆」
+                     note: conflict 条目，没有单一取值；核对的是注释里写这一页的那句：注释把 S7 归在 13:59 一方，本页正是 13时59分
+  supports           sz11.landing_date@sz11.S7  「新华社北京11月18日电 18日13时59分，神舟十一号飞船返回舱在内蒙古中部预定区域成功着陆」
+  no                 sz11.duration@sz11.S7  「2名航天员在天宫二号与神舟十一号组合体内开展了为期30天的驻留」
+                     note: 全文没有 33；只给了发射 10月17日7时30分 和着陆 18日13时59分，33天要靠数日子才得出
+  supports           sz11.headline@sz11.S7  「首次实现了我国航天员中期在轨驻留」（贺电原文）
+
+p02 https://cpc.people.com.cn/n1/2021/0618/c64387-32133712.html   (sz12.S4) · curl
+  page   中国人首次进入自己的空间站 · 2021年06月18日08:28；《人民日报》2021年06月18日01版 · 来源：人民网－人民日报
+  record sz12.S4  title ok · date ok · publisher ok
+  supports           sz12.launch_bjt@sz12.S4  「6月17日9时22分，神舟十二号载人飞船在酒泉卫星发射中心发射升空」
+  supports           sz12.launch_site@sz12.S4  「神舟十二号载人飞船在酒泉卫星发射中心发射升空」
+  supports           sz12.docking@sz12.S4  「采用自主快速交会对接模式成功对接于天和核心舱前向端口」
+  supports           sz12.headline@sz12.S4  标题「中国人首次进入自己的空间站」
+
+p03 https://cpc.people.com.cn/n1/2021/0624/c64094-32139072.html   (sz12.S14) · curl
+  page   习近平同神舟十二号航天员亲切通话 · 2021年06月24日08:15；《人民日报》2021年06月24日01版 · 来源：人民网－人民日报
+  record sz12.S14  title ok · date ok · publisher ok
+  supports           sz12.crew@sz12.S14  「同正在天和核心舱执行任务的神舟十二号航天员聂海胜、刘伯明、汤洪波亲切通话」
+  supports           sz12.headline@sz12.S14  「你们是进驻天和核心舱的首批航天员」
+                     note: 意思相同，不是逐字；逐字的是 S4 的标题
+
+p04 https://epaper.gmw.cn/wzb/html/2013-06/22/nw.D110000wzb_20130622_2-06.htm   (sz10.S12) · web-reader
+  page   张晓光：等待十五年的飞天路 · 《文摘报》2013年06月22日 06版 · 文摘报（光明网）；文末「（《武汉晚报》6.11）」
+  record sz10.S12  title ok · date ok · publisher ok
+  supports           sz10.crew@sz10.S12  「2013年4月，他入选神舟十号载人飞行任务乘组」「飞行乘组成员聂海胜和王亚平将张晓光比作团队的“开心果”」
+  note   curl 返回空响应，改用 web-reader
+
+p05 https://news.cctv.com/2018/01/30/ARTIwmdQ5Ndt4NtGyz7nJQlr180130.shtml   (sz10.S11) · curl
+  page   【飞天时代楷模】张晓光：“英雄”笔谱写飞天梦 · 来源：央视网 2018-1-31 第619期；脚本 publishDate="20180131144306"（网址路径是 2018/01/30） · 央视网
+  record sz10.S11  title ok · date mismatch · publisher ok
+         ! date：记录 2018-01-30（取自网址路径），页面显示「2018-1-31」，publishDate 20180131144306
+  supports           sz10.story@sz10.S11  「都是1998年入选的我国首批航天员」「从“神五”到“神九”，张晓光一直无缘太空」「为了走上这条路，他坚持了15年」
+
+p06 https://paper.people.com.cn/rmrb/html/2023-02/10/nw.D110000renmrb_20230210_1-12.htm   (sz15.S11) · curl
+  page   中国空间站全面建成后航天员首次成功出舱（科技自立自强·逐梦深空） · 人民日报 2023年02月10日 第12版 · 人民日报
+  record sz15.S11  title ok · date ok · publisher ok
+  supports           sz15.crew@sz15.S11  「神舟十五号航天员费俊龙、邓清明、张陆默契合作」
+  partial            sz15.eva@sz15.S11  「神舟十五号乘组01航天员费俊龙……“跃”出问天实验舱的气闸舱」「03航天员张陆也顺利出舱」「02航天员邓清明留在舱内协助配合」
+                     note: 只写第一次出舱；4次的总数和其余三次由同一事实的其他出处支持
+
+p07 https://www.chinanews.com.cn/gn/2023/03-02/9963714.shtml   (sz15.S12) · curl
+  page   神舟十五号乘组近日完成第二次出舱 在轨三个月取得多项阶段性成果 · 2023-03-02 15:20:34 · 来源：中国新闻网
+  record sz15.S12  title ok · date ok · publisher ok
+  partial            sz15.eva@sz15.S12  「神舟十五号航天员乘组进行了第二次出舱活动。在地面工作人员和舱内航天员邓清明的密切配合下，两名出舱航天员费俊龙、张陆圆满完成全部既定工作任务」
+                     note: 只写第二次出舱
+
+p08 https://www.cmse.gov.cn/art/2013/6/26/art_21_962.html   (sz10.S7) · web-reader
+  page   神十任务第二场新闻发布会答记者问实录 · pubDate 2013-06-26 · 【中国载人航天工程网 北京6月26日】
+  record sz10.S7  title ok · date ok · publisher ok
+  supports           sz10.duration@sz10.S7  「通过15天的在轨飞行，我们进一步考核和巩固了交会对接技术」（王兆耀答问）
+
+p09 https://www.cmse.gov.cn/art/2013/6/26/art_21_963.html   (sz10.S6) · web-reader
+  page   神舟十号载人飞行任务第二场新闻发布会 · pubDate 2013-06-26 · 中国载人航天工程网（栏目「新闻发布会」）
+  record sz10.S6  title mismatch · date ok · publisher ok
+         ! title：记录是「神舟十号载人飞行任务第二场新闻发布会（王兆耀通报任务情况）」，原标题是「神舟十号载人飞行任务第二场新闻发布会」，括号里是调研加的说明
+  supports           sz10.launch_bjt@sz10.S6  「2013年6月11日17时38分，神舟十号飞船承载着3名航天员在酒泉卫星发射中心，由长征二号F运载火箭成功发射」
+  supports           sz10.launch_site@sz10.S6  「在酒泉卫星发射中心，由长征二号F运载火箭成功发射」
+  supports           sz10.crew@sz10.S6  「航天员王亚平在聂海胜、张晓光的配合下，为全国6000多万中小学生进行了太空授课」
+  supports           sz10.docking@sz10.S6  「于6月13日13时18分与天宫一号实现自动交会对接」「指令张聂海胜手动控制神舟十号与天宫一号分离……手动控制神舟十号飞船与10时07分再次与天宫一号成功对接」（「指令张」「与10时07分」是原文笔误）
+  supports           sz10.landing_bjt@sz10.S6  「今天上午8时07分，神舟十号飞船返回舱顺利降落在内蒙古中部主着陆场预定区域」
+
+p10 https://www.cmse.gov.cn/art/2016/10/17/art_18_31190.html   (sz11.S1) · web-reader
+  page   神舟十一号载人飞船发射圆满成功 · 发布日期：2016-10-17（metadata pubDate 2016-10-16 20:45:37） · 信息来源：中国载人航天工程网
+  record sz11.S1  title ok · date ok · publisher ok
+  supports           sz11.launch_bjt@sz11.S1  「10月17日7时30分，搭载神舟十一号载人飞船的长征二号F 遥十一运载火箭，在酒泉卫星发射中心点火发射」
+  supports           sz11.launch_site@sz11.S1  「在酒泉卫星发射中心点火发射」
+  supports           sz11.rocket@sz11.S1  「长征二号F 遥十一运载火箭」
+  partial            sz11.docking@sz11.S1  「飞船入轨后，按照预定程序，先进行约2天的独立飞行，然后与天宫二号进行自动交会对接」
+                     note: 发射当天的计划，不是对接完成的报道；对接完成由 S3、S4、S7 支持
+
+p11 https://www.cmse.gov.cn/art/2016/11/18/art_18_31353.html   (sz11.S5) · web-reader
+  page   神舟十一号飞船返回舱成功着陆（副题：2名航天员安全返回） · 发布日期：2016-11-18 · 信息来源：中国载人航天工程网
+  record sz11.S5  title ok · date ok · publisher ok
+  supports           sz11.landing_bjt@sz11.S5  正文「北京时间11月18日13时59分，神舟十一号飞船返回舱在内蒙古中部预定区域成功着陆」；同一页的摘要（meta description）写「北京时间11月18日14时03分」
+                     note: conflict 条目，没有单一取值；注释写 S5「正文」13:59、「页面摘要（description）」14:03，本页两处都和注释一致
+  supports           sz11.landing_date@sz11.S5  「北京时间11月18日13时59分，神舟十一号飞船返回舱在内蒙古中部预定区域成功着陆」
+
+p12 https://www.cmse.gov.cn/art/2016/11/18/art_21_31355.html   (sz11.S4) · web-reader
+  page   天宫二号与神舟十一号载人飞行任务新闻发布会召开 · pubDate 2016-11-18 · 【中国载人航天工程网 11月18日】
+  record sz11.S4  title ok · date ok · publisher ok
+  supports           sz11.launch_bjt@sz11.S4  「2016年10月17日7时30分，神舟十一号飞船承载着航天员景海鹏和陈冬，在酒泉卫星发射中心由长征二号F运载火箭发射升空」
+  supports           sz11.launch_site@sz11.S4  「在酒泉卫星发射中心由长征二号F运载火箭发射升空」
+  supports           sz11.docking@sz11.S4  「10月19日3时31分，神舟十一号飞船在距地面393公里的近圆轨道与天宫二号实现自动交会对接」
+  supports           sz11.eva@sz11.S4  全文没有「出舱活动」
+                     note: 支持的是注释「任务总结（S4、S8）均未包含出舱活动」这一说法本身（全文没有出舱活动），不是正面证明无出舱
+  supports           sz11.landing_bjt@sz11.S4  「今天下午14时03分，神舟十一号飞船返回舱顺利降落在内蒙古中部主着陆场预定区域」，后文又写「13时59分，返回舱顺利降落主着陆场」
+                     note: conflict 条目，没有单一取值；注释写 S4 通报开头 14:03、按流程叙述的段落 13:59，本页两处都和注释一致
+  supports           sz11.landing_date@sz11.S4  「11月18日13时11分，飞船进入返回程序，13时59分，返回舱顺利降落主着陆场」
+
+p13 https://www.cmse.gov.cn/art/2017/9/25/art_19_32003.html   (sz11.S9) · web-reader
+  page   强国雄心 逐梦天宫——记中国载人航天工程砥砺奋进的五年 · 正文没有显示发布日期（两种格式都只返回正文）；metadata pubDate 2017-12-08 13:36:42；网址路径 2017/9/25 · metadata source「解放军报社装备发展部分社」；作者 邹维荣 肖建军 邓孟
+  record sz11.S9  title ok · date unverified · publisher ok
+         ! date 待确认：记录 2017-09-25 取自网址路径；页面正文不显示日期，metadata pubDate 是 2017-12-08。工程网 art/ 下的页面，metadata pubDate 不可靠（sz11.S1 的 pubDate 2016-10-16 20:45 早于它报道的发射时刻），显示出来的发布日期和网址路径一致（sz11.S1、sz11.S5），所以不改
+  supports           sz11.crew@sz11.S9  「航天员景海鹏、陈冬从问天阁出发，准备出征太空」「10月19日6时32分，景海鹏、陈冬顺利进驻天宫二号」
+  supports           sz11.landing_bjt@sz11.S9  「11月18日13时59分，飞船返回舱成功着陆」
+                     note: conflict 条目，没有单一取值；注释把 S9 归在 13:59 一方，本页正是 13时59分
+  supports           sz11.landing_date@sz11.S9  「11月18日13时59分，飞船返回舱成功着陆，景海鹏、陈冬安全出舱」
+  supports           sz11.duration@sz11.S9  「33天！景海鹏、陈冬刷新中国航天员太空驻留时间的纪录」
+
+p14 https://www.cmse.gov.cn/art/2018/3/28/art_1821_32403.html   (sz10.S10, sz9.S10) · web-reader
+  page   天宫一号，航天员的“太空之家” · 正文没有显示发布日期；metadata pubDate 2018-03-30 15:18:12；网址路径 2018/3/28 · （中国航天员科研训练中心黄伟芬供稿）；栏目「科普解读」
+  record sz10.S10  title ok · date unverified · publisher ok
+         ! date 待确认：记录 2018-03-28 取自网址路径，metadata pubDate 是 2018-03-30；原因同 sz11.S9，不改
+  record sz9.S10  title ok · date unverified · publisher ok
+         ! date 待确认：同 sz10.S10（同一网址）
+  supports           sz10.crew@sz10.S10  「天宫一号迎来了它的第二批主人--神十任务航天员聂海胜、张晓光、王亚平」
+  supports           sz9.crew@sz9.S10  「神九任务航天员景海鹏、刘旺、刘洋进入天宫一号」
+
+p15 https://www.cmse.gov.cn/fxrw/kjzthhxcrw/rwdt/202104/t20210429_47773.html   (ms0916.M7) · web-reader
+  page   空间站天和核心舱发射任务取得圆满成功 · 发布日期: 2021-04-29 · 信息来源: 中国载人航天工程网
+  record ms0916.M7  title ok · date ok · publisher ok
+  supports           program.tianhe_launch_bjt@ms0916.M7  「2021年4月29日11时23分，搭载空间站天和核心舱的长征五号B遥二运载火箭，在我国文昌航天发射场点火升空」
+
+p16 https://www.cmse.gov.cn/fxrw/sz12/mtjj/202106/t20210620_48204.html   (sz12.S11) · web-reader
+  page   新华社：星空无垠，梦想更远——新华社记者对话神舟十二号航天员 · 发布日期: 2021-06-18 · 信息来源: 新华社（工程网「媒体聚焦」栏目）
+  record sz12.S11  title ok · date ok · publisher ok
+  supports           sz12.crew@sz12.S11  「神舟十二号飞行任务乘组：聂海胜（中）、刘伯明（右）、汤洪波（左）」「我是01指令长，刘伯明是02，汤洪波是03」
+
+p17 https://www.cmse.gov.cn/fxrw/sz12/rwdt/202108/t20210821_48593.html   (sz12.S6) · web-reader
+  page   神舟十二号航天员乘组圆满完成第二次出舱活动全部既定任务 · 发布日期: 2021-08-20（网址是 t20210821） · 信息来源: 中国载人航天工程网
+  record sz12.S6  title ok · date ok · publisher ok
+  partial            sz12.eva@sz12.S6  「北京时间2021年8月20日14时33分，经过约6小时的出舱活动……航天员聂海胜、航天员刘伯明已安全返回天和核心舱」
+                     note: 只写第二次出舱；第一次由 S5 支持
+
+p18 https://www.cmse.gov.cn/fxrw/tgyhyszjh/dtyw_621/201206/t20120615_23088.html   (sz9.S3) · web-reader
+  page   天宫一号与神舟九号载人交会对接任务航天员乘组与记者见面会文字实录 · 发布日期: 2012-06-15 · 信息来源: 中国载人航天工程网
+  record sz9.S3  title ok · date ok · publisher ok
+  supports           sz9.crew@sz9.S3  「执行首次载人交会对接飞行任务的航天员乘组……他们是航天员景海鹏、航天员刘旺、航天员刘洋」
+  supports           sz9.story@sz9.S3  景海鹏：「航天员进行手控交会对接如同“百米穿针”」；刘旺：「我们在训练模拟器进行了1500多次的手控交会对接操作训练」
+                     note: 本页是「1500多次」，S10 是「近1500次」，页面写「约1500次」
+
+p19 https://www.cmse.gov.cn/fxrw/tgyhyszjh/rwjx/201206/t20120615_23206.html   (sz9.S4) · web-reader
+  page   黄伟芬谈神九航天员乘组的选拔与训练 · 发布日期: 2012-06-15（正文电头【中国载人航天工程网 6月4日】） · 中国载人航天工程网（本站记者李婷婷）
+  record sz9.S4  title ok · date ok · publisher ok
+  supports           sz9.crew@sz9.S4  「在此次任务中，三名乘组航天员景海鹏、刘旺和刘洋是通过极为严格的层层选拔和系统严酷的种种训练后脱颖而出的」
+
+p20 https://www.cmse.gov.cn/fxrw/tgyhyszsh/dtyw_630/201306/t20130613_42903.html   (sz10.S3) · web-reader
+  page   天宫一号与神舟十号成功实现自动交会对接 · 发布日期: 2013-06-13 · 信息来源: 中国载人航天工程网
+  record sz10.S3  title ok · date ok · publisher ok
+  partial            sz10.docking@sz10.S3  「北京时间6月13日13时18分，天宫一号目标飞行器与神舟十号飞船成功实现自动交会对接」
+                     note: 只写自动对接；手控对接（聂海胜操作）由 S6 支持
+
+p21 https://www.cmse.gov.cn/xwzx/202206/t20220604_49962.html   (sz14.S2) · web-reader
+  page   神舟十四号载人飞行任务新闻发布会召开 · 发布日期: 2022-06-04 · 信息来源: 中国载人航天工程网
+  record sz14.S2  title ok · date ok · publisher ok
+  partial            sz14.launch_bjt@sz14.S2  「经总指挥部研究决定，瞄准北京时间6月5日上午10时44分发射神舟十四号载人飞船」
+                     note: 发射前一天的计划时间；实际发射时刻由 S1 支持
+  supports           sz14.rocket@sz14.S2  「执行本次发射任务的长征二号F遥十四火箭即将开始推进剂加注」
+  supports           sz14.crew@sz14.S2  「飞行乘组由航天员陈冬、刘洋和蔡旭哲组成」
+  supports           sz14.commander@sz14.S2  「陈冬担任指令长」
+  partial            sz14.docking@sz14.S2  「按计划，神舟十四号飞船入轨后，将采用自主快速交会对接模式，对接于天和核心舱径向端口」
+                     note: 计划，不是结果；结果由 S3 支持
+
+p22 https://www.cmse.gov.cn/xwzx/202206/t20220605_50064.html   (sz14.S3) · web-reader
+  page   神舟十四号载人飞船与空间站组合体完成自主快速交会对接 · 发布日期: 2022-06-05 · 信息来源: 中国载人航天工程网
+  record sz14.S3  title ok · date ok · publisher ok
+  supports           sz14.docking@sz14.S3  「神舟十四号载人飞船采用自主快速交会对接模式，经过6次自主变轨，于北京时间2022年6月5日17时42分，成功对接于天和核心舱径向端口」
+
+p23 https://www.cmse.gov.cn/xwzx/202207/t20220724_50391.html   (ms0916.M8) · web-reader
+  page   问天实验舱发射任务取得圆满成功 · 发布日期: 2022-07-24 · 信息来源: 中国载人航天工程网
+  record ms0916.M8  title ok · date ok · publisher ok
+  supports           program.wentian_launch_bjt@ms0916.M8  「北京时间2022年7月24日14时22分，搭载问天实验舱的长征五号B遥三运载火箭，在我国文昌航天发射场准时点火发射」
+
+p24 https://www.cmse.gov.cn/xwzx/202209/t20220921_50802.html   (ms0916.M1, sz10.S9, sz11.S8, sz12.S10, sz13.S15, sz9.S9) · web-reader
+  page   三十年！载人航天工程飞行任务大事记一览 · 发布日期: 2022-09-21 · 信息来源: 中国载人航天工程网
+  record ms0916.M1  title ok · date ok · publisher ok
+  record sz10.S9  title ok · date ok · publisher ok
+  record sz11.S8  title ok · date ok · publisher ok
+  record sz12.S10  title ok · date ok · publisher ok
+  record sz13.S15  title ok · date ok · publisher ok
+  record sz9.S9  title ok · date ok · publisher ok
+  partial            program.tiangong1_launch_bjt@ms0916.M1  「2011年9月29日：发射天宫一号目标飞行器」
+                     note: 只有日期，没有 21:16；时刻由 M2 等支持
+  partial            program.tiangong2_launch_bjt@ms0916.M1  「2016年9月15日：发射天宫二号空间实验室」
+                     note: 只有日期，没有 22:04
+  partial            program.cz5b_maiden_bjt@ms0916.M1  「2020年5月5日：长征五号B运载火箭首次飞行」
+                     note: 只有日期，没有 18:00
+  partial            program.tianhe_launch_bjt@ms0916.M1  「2021年4月29日：发射空间站天和核心舱」
+                     note: 只有日期，没有 11:23
+  partial            program.wentian_launch_bjt@ms0916.M1  「2022年7月24日：发射空间站问天实验舱」
+                     note: 只有日期，没有 14:22；M8 给出时刻（p23）
+  supports           sz10.headline@sz10.S9  「6月20日，3名航天员成功开展我国首次太空授课任务，王亚平成为首位太空教师」
+  supports           sz11.eva@sz11.S8  神舟十一号条目只写「于10月19日，与天宫二号实现自动交会对接……11月18日，航天员安全返回」，没有出舱
+                     note: 支持的是注释「任务总结（S4、S8）均未包含出舱活动」这一说法本身（未提及），不是正面证明无出舱
+  supports           sz11.headline@sz11.S8  「首次实现了我国航天员中期在轨驻留」
+  partial            sz12.duration@sz12.S10  「在空间站进行了为期3个月的驻留，于9月17日安全返回」
+                     note: 页面是「3个月」，不是「90天」；同向不矛盾
+  supports           sz13.duration@sz13.S15  「创造了中国航天员最长连续在轨飞行183天的纪录」（神舟十三号条目：「在空间站进行了为期6个月的驻留，于2022年4月16日安全返回，创造了中国航天员连续在轨飞行时长新纪录」）
+  supports           sz9.crew@sz9.S9  「航天员景海鹏、刘旺、刘洋搭乘神舟九号飞船进入太空」
+
+p25 https://www.cmse.gov.cn/xwzx/202210/t20221031_51175.html   (ms0916.M9) · web-reader
+  page   空间站梦天实验舱发射任务取得圆满成功 · 发布日期: 2022-10-31 · 信息来源: 中国载人航天工程网
+  record ms0916.M9  title ok · date ok · publisher ok
+  supports           program.mengtian_launch_bjt@ms0916.M9  「北京时间2022年10月31日15时37分，搭载空间站梦天实验舱的长征五号B遥四运载火箭，在我国文昌航天发射场准时点火发射」
+
+p26 https://www.cmse.gov.cn/xwzx/202211/t20221103_51224.html   (ms0916.M10) · web-reader
+  page   空间站梦天实验舱顺利完成转位 中国空间站“T”字基本构型在轨组装完成 · 发布日期: 2022-11-03 · 信息来源: 中国载人航天工程网
+  record ms0916.M10  title ok · date ok · publisher ok
+  supports           program.t_shape_complete_bjt@ms0916.M10  「北京时间2022年11月3日9时32分，空间站梦天实验舱顺利完成转位」；「梦天实验舱转位完成标志着中国空间站“T”字基本构型在轨组装完成」
+
+p27 https://www.cmse.gov.cn/xwzx/202211/t20221117_51540.html   (sz14.S6) · web-reader
+  page   神舟十四号航天员乘组圆满完成第三次出舱活动全部既定任务 · 发布日期: 2022-11-17 · 信息来源: 中国载人航天工程网
+  record sz14.S6  title ok · date ok · publisher ok
+  partial            sz14.eva@sz14.S6  「北京时间2022年11月17日16时50分，经过约5.5小时的出舱活动……航天员陈冬、航天员蔡旭哲已安全返回空间站问天实验舱」
+                     note: 只覆盖第三次出舱（陈冬、蔡旭哲约5.5小时）；按设计每篇一次
+
+p28 https://www.cmse.gov.cn/xwzx/202211/t20221129_51628.html   (sz15.S1) · web-reader
+  page   神舟十五号载人飞行任务新闻发布会召开 · 发布日期: 2022-11-28（URL 路径是 20221129） · 信息来源: 中国载人航天工程网
+  record sz15.S1  title ok · date ok · publisher ok
+  partial            sz15.launch_bjt@sz15.S1  「经总指挥部研究决定，瞄准北京时间11月29日23时08分发射神舟十五号载人飞船」
+                     note: 发射前的计划时间；实际时刻由 S2 支持
+  supports           sz15.rocket@sz15.S1  「执行此次发射任务的长征二号F遥十五火箭即将开始推进剂加注」
+  supports           sz15.crew@sz15.S1  「飞行乘组由航天员费俊龙、邓清明和张陆组成」
+  supports           sz15.commander@sz15.S1  「费俊龙担任指令长」
+  partial            sz15.docking@sz15.S1  「按计划，神舟十五号载人飞船入轨后，将采用自主快速交会对接模式，对接于天和核心舱前向端口」
+                     note: 计划；结果由 S3 支持
+  partial            sz15.headline@sz15.S1  「任务主要目的为：验证空间站支持乘组轮换能力，实现航天员乘组首次在轨轮换」
+                     note: 这是发射前的任务目的，不是结果；S1 是这条事实唯一的来源
+
+p29 https://www.cmse.gov.cn/xwzx/202211/t20221129_51683.html   (sz15.S2) · web-reader
+  page   神舟十五号载人飞船发射取得圆满成功 空间站关键技术验证和建造阶段12次发射任务全部完成 · 发布日期: 2022-11-29 · 信息来源: 中国载人航天工程网
+  record sz15.S2  title ok · date ok · publisher ok
+  supports           sz15.launch_bjt@sz15.S2  「北京时间2022年11月29日23时08分，搭载神舟十五号载人飞船的长征二号F遥十五运载火箭在酒泉卫星发射中心点火发射」
+  supports           sz15.launch_site@sz15.S2  「长征二号F遥十五运载火箭在酒泉卫星发射中心点火发射」
+  supports           sz15.rocket@sz15.S2  「搭载神舟十五号载人飞船的长征二号F遥十五运载火箭」
+
+p30 https://www.cmse.gov.cn/xwzx/202211/t20221130_51694.html   (sz15.S3) · web-reader
+  page   神舟十五号载人飞船与空间站组合体完成自主快速交会对接 神舟十四号航天员乘组已做好迎接神舟十五号航天员乘组进驻准备 · 发布日期: 2022-11-30 · 信息来源: 中国载人航天工程网
+  record sz15.S3  title ok · date ok · publisher ok
+  supports           sz15.docking@sz15.S3  标题「……完成自主快速交会对接」；正文「于北京时间2022年11月30日5时42分，成功对接于空间站天和核心舱前向端口，整个对接过程历时约6.5小时」
+
+p31 https://www.cmse.gov.cn/xwzx/202212/t20221204_51788.html   (sz14.S7) · web-reader
+  page   神舟十四号载人飞船返回舱成功着陆 神舟十四号载人飞行任务取得圆满成功 · 发布日期: 2022-12-04 · 信息来源: 中国载人航天工程网
+  record sz14.S7  title ok · date ok · publisher ok
+  partial            sz14.eva@sz14.S7  「3名航天员在轨驻留6个月期间，先后进行3次出舱活动」
+                     note: 只有次数，没有每次的人员与时长
+  supports           sz14.landing_bjt@sz14.S7  「北京时间2022年12月4日20时09分，神舟十四号载人飞船返回舱在东风着陆场成功着陆」
+  partial            sz14.duration@sz14.S7  「3名航天员在轨驻留6个月期间」
+                     note: 页面是「6个月」，不是「183天」；同向不矛盾
+  also   本页还写「与神舟十五号航天员首次完成在轨交接班」：这是 sz15.headline（实现航天员乘组首次在轨轮换）的结果表述，而 sz15.headline 现在只引了发射前的 S1（见 p28）
+
+p32 https://www.cmse.gov.cn/xwzx/202302/t20230210_52500.html   (sz15.S10) · web-reader
+  page   神舟十五号航天员乘组圆满完成第一次出舱活动全部既定任务 空间站货物出舱安装任务也于前期陆续展开 · 发布日期: 2023-02-10 · 信息来源: 中国载人航天工程网
+  record sz15.S10  title ok · date ok · publisher ok
+  partial            sz15.eva@sz15.S10  「北京时间2023年2月10日00时16分，经过约7小时的出舱活动……航天员费俊龙、航天员张陆已安全返回问天实验舱」
+                     note: 只覆盖第一次出舱；按设计每篇一次
+
+p33 https://www.cmse.gov.cn/xwzx/202303/t20230302_52986.html   (ms0916.M12) · web-reader
+  page   梦圆“天宫”—— 中国载人航天工程三十年发展历程和建设成就综述（一） · 发布日期: 2023-03-02 · 信息来源: 中国载人航天工程网；文末「作者/邓孟」
+  record ms0916.M12  title ok · date ok · publisher ok
+  supports           program.station_built@ms0916.M12  「2022年12月31日，国家主席习近平在新年贺词中向全世界郑重宣布，“中国空间站全面建成”」
+
+p34 https://www.cmse.gov.cn/xwzx/202303/t20230331_53188.html   (sz15.S13) · web-reader
+  page   “圆梦乘组”在轨满四月 各项工作稳步推进 · 发布日期: 2023-03-31 · 信息来源: 中国载人航天工程网
+  record sz15.S13  title ok · date ok · publisher ok
+  partial            sz15.eva@sz15.S13  「北京时间2023年3月30日，神舟十五号航天员乘组进行了第三次出舱活动……两名出舱航天员费俊龙、张陆圆满完成全部既定工作」
+                     note: 只覆盖第三次出舱
+
+p35 https://www.cmse.gov.cn/xwzx/202304/t20230416_53287.html   (sz15.S14) · web-reader
+  page   神舟十五号乘组刷新中国航天员单个乘组出舱活动纪录 工程全线加紧备战空间站应用与发展阶段首次飞行任务 · 发布日期: 2023-04-16 · 信息来源: 中国载人航天工程网
+  record sz15.S14  title ok · date ok · publisher ok
+  partial            sz15.eva@sz15.S14  「北京时间2023年4月15日，神舟十五号航天员乘组进行了第四次出舱活动……两名出舱航天员费俊龙、张陆圆满完成全部既定工作」；「截至目前，神舟十五号航天员乘组已完成四次出舱活动」
+                     note: 支持「4次」和第四次的两人；没说四次都是这两人（合 S10、S13 等才完整）
+
+p36 https://www.cmse.gov.cn/xwzx/202305/t20230529_53634.html   (sz16.S1) · web-reader
+  page   神舟十六号载人飞行任务新闻发布会召开 · 发布日期: 2023-05-29 · 信息来源: 中国载人航天工程网
+  record sz16.S1  title ok · date ok · publisher ok
+  partial            sz16.launch_bjt@sz16.S1  「经总指挥部研究决定，瞄准北京时间5月30日9时31分发射神舟十六号载人飞船」
+                     note: 发射前的计划时间；实际时刻由 S2 支持
+  supports           sz16.rocket@sz16.S1  「执行此次发射任务的长征二号F遥十六火箭即将开始推进剂加注」
+  supports           sz16.crew@sz16.S1  「飞行乘组由航天员景海鹏、朱杨柱和桂海潮组成，景海鹏担任指令长」
+  partial            sz16.docking@sz16.S1  「按计划，神舟十六号载人飞船入轨后，将采用自主快速交会对接模式，对接于天和核心舱径向端口」
+                     note: 计划；结果由 S3 支持
+  supports           sz16.headline@sz16.S1  「二是“新”，第三批航天员首次执行飞行任务，也是航天飞行工程师和载荷专家的首次飞行」
+                     note: 发射前的表述，但说的是乘组构成，不是待发生的事件
+
+p37 https://www.cmse.gov.cn/xwzx/202305/t20230530_53647.html   (sz16.S2) · web-reader
+  page   神舟十六号载人飞船发射取得圆满成功 · 发布日期: 2023-05-30 · 信息来源: 中国载人航天工程网
+  record sz16.S2  title ok · date ok · publisher ok
+  supports           sz16.launch_bjt@sz16.S2  「北京时间2023年5月30日9时31分，搭载神舟十六号载人飞船的长征二号F遥十六运载火箭在酒泉卫星发射中心点火发射」
+  supports           sz16.launch_site@sz16.S2  「长征二号F遥十六运载火箭在酒泉卫星发射中心点火发射」
+  supports           sz16.rocket@sz16.S2  「搭载神舟十六号载人飞船的长征二号F遥十六运载火箭」
+
+p38 https://www.cmse.gov.cn/xwzx/202305/t20230530_53657.html   (sz16.S3) · web-reader
+  page   神舟十六号载人飞船与空间站组合体完成自主快速交会对接 · 发布日期: 2023-05-30 · 信息来源: 中国载人航天工程网
+  record sz16.S3  title ok · date ok · publisher ok
+  supports           sz16.docking@sz16.S3  标题「……完成自主快速交会对接」；正文「于北京时间2023年5月30日16时29分，成功对接于空间站天和核心舱径向端口」
+
+p39 https://www.cmse.gov.cn/xwzx/202306/t20230604_53686.html   (sz15.S6) · web-reader
+  page   神舟十五号载人飞船返回舱成功着陆 神舟十五号载人飞行任务取得圆满成功 · 发布日期: 2023-06-04 · 信息来源: 中国载人航天工程网
+  record sz15.S6  title ok · date ok · publisher ok
+  partial            sz15.eva@sz15.S6  「3名航天员在轨驻留期间……进行了4次出舱活动」
+                     note: 只有次数，没有出舱人员
+  supports           sz15.landing_bjt@sz15.S6  「北京时间2023年6月4日6时33分，神舟十五号载人飞船返回舱在东风着陆场成功着陆」
+
+p40 https://www.cmse.gov.cn/xwzx/202307/t20230720_54086.html   (sz16.S6) · web-reader
+  page   神舟十六号航天员乘组圆满完成出舱活动全部既定任务 · 发布日期: 2023-07-20 · 信息来源: 中国载人航天工程网
+  record sz16.S6  title ok · date ok · publisher ok
+  partial            sz16.eva@sz16.S6  「北京时间2023年7月20日21时40分，经过约8小时的出舱活动……航天员景海鹏、朱杨柱已安全返回空间站问天实验舱」
+                     note: 支持人员与时长；「1次」这一总数要靠 S5 的任务总结
+
+p41 https://www.cmse.gov.cn/xwzx/202310/t20231015_54387.html   (sz11.S10, sz12.S15) · web-reader
+  page   神五飞天20年｜从“飞天梦圆”到“圆梦天宫” · 发布日期: 2023-10-15 · 信息来源: 中国载人航天工程网
+  record sz11.S10  title ok · date ok · publisher ok
+  record sz12.S15  title ok · date ok · publisher ok
+  supports           sz11.duration@sz11.S10  「第三次执行任务的景海鹏和比自己小一轮的陈冬携手飞天，两名航天员顺利完成33天中期驻留」
+  supports           sz12.headline@sz12.S15  「航天员聂海胜、刘伯明、汤洪波进驻天和核心舱，成为入住中国空间站的首批航天员」
+                     note: 措辞不同，意思一致
+
+p42 https://www.cmse.gov.cn/xwzx/202310/t20231031_54549.html   (sz16.S5) · web-reader
+  page   神舟十六号载人飞船返回舱成功着陆 空间站应用与发展阶段首次载人飞行任务取得圆满成功 · 发布日期: 2023-10-31 · 信息来源: 中国载人航天工程网
+  record sz16.S5  title ok · date ok · publisher ok
+  partial            sz16.eva@sz16.S5  「3名航天员在轨驻留154天，期间进行了1次出舱活动」
+                     note: 只有次数；人员与时长由 S6 支持
+  supports           sz16.landing_bjt@sz16.S5  「北京时间2023年10月31日8时11分，神舟十六号载人飞船返回舱在东风着陆场成功着陆」
+  supports           sz16.duration@sz16.S5  「3名航天员在轨驻留154天」
+
+p43 https://www.cmse.gov.cn/xwzx/yzjz/202106/t20210616_48135.html   (sz12.S1) · web-reader
+  page   神舟十二号载人飞船发射圆满成功 · 发布日期: 2021-06-17（URL 路径是 20210616） · 信息来源: 中国载人航天工程网
+  record sz12.S1  title ok · date ok · publisher ok
+  supports           sz12.launch_bjt@sz12.S1  「北京时间2021年6月17日9时22分，搭载神舟十二号载人飞船的长征二号F遥十二运载火箭，在酒泉卫星发射中心点火发射」
+  supports           sz12.launch_site@sz12.S1  「在酒泉卫星发射中心点火发射」
+  supports           sz12.rocket@sz12.S1  「长征二号F遥十二运载火箭」
+
+p44 https://www.cmse.gov.cn/xwzx/yzjz/202107/t20210704_48349.html   (sz12.S5) · web-reader
+  page   神舟十二号航天员乘组圆满完成空间站阶段首次出舱活动全部既定任务 · 发布日期: 2021-07-04 · 信息来源: 中国载人航天工程网
+  record sz12.S5  title ok · date ok · publisher ok
+  partial            sz12.eva@sz12.S5  「北京时间2021年7月4日14点57分，经过约7小时的出舱活动……航天员刘伯明、汤洪波安全返回天和核心舱」
+                     note: 只覆盖第一次出舱；第二次由 S6 支持
+
+p45 https://www.cmse.gov.cn/xwzx/yzjz/202109/t20210916_48690.html   (sz12.S7) · web-reader
+  page   神舟十二号载人飞船撤离空间站组合体 · 发布日期: 2021-09-16 · 信息来源: 中国载人航天工程网
+  record sz12.S7  title ok · date ok · publisher ok
+  no → uncited       sz12.docking@sz12.S7  全文只有撤离：「北京时间2021年9月16日8时56分，神舟十二号载人飞船与空间站天和核心舱成功实施分离」
+                     note: 没写对接端口（前向），也没写对接方式（自主快速交会对接）
+  supports           sz12.duration@sz12.S7  「截至目前，神舟十二号航天员乘组已在空间站组合体工作生活了90天」
+
+p46 https://www.cmse.gov.cn/xwzx/yzjz/202109/t20210916_48696.html   (sz12.S8) · web-reader
+  page   神舟十二号载人飞船完成绕飞及径向交会试验，3名航天员即将启程返回 · 发布日期: 2021-09-16 · 信息来源: 中国载人航天工程网
+  record sz12.S8  title ok · date ok · publisher ok
+  no → uncited       sz12.docking@sz12.S8  全文只有撤离后的试验：「于北京时间2021年9月16日13时38分，与空间站组合体完成绕飞及径向交会试验，成功验证了径向交会技术」
+                     note: 说的是撤离后的绕飞与径向交会试验，不是前向端口的自主快速交会对接
+
+p47 https://www.cmse.gov.cn/xwzx/yzjz/202109/t20210917_48699.html   (sz12.S9) · web-reader
+  page   神舟十二号载人飞船返回舱成功着陆，3名航天员安全顺利出舱 · 发布日期: 2021-09-17 · 信息来源: 中国载人航天工程网
+  record sz12.S9  title ok · date ok · publisher ok
+  supports           sz12.landing_bjt@sz12.S9  「北京时间2021年9月17日13时34分，神舟十二号载人飞船返回舱在东风着陆场成功着陆」
+  partial            sz12.duration@sz12.S9  「3名航天员进驻核心舱，进行了为期3个月的驻留」
+                     note: 页面是「3个月」，不是「90天」；同向不矛盾（「90天」由 S7 支持）
+
+p48 https://www.cmse.gov.cn/xwzx/zhxw/201907/t20190719_22594.html   (ms0916.M5) · web-reader
+  page   天宫二号空间实验室受控再入大气层任务顺利完成 · 发布日期: 2019-07-19 · 信息来源: 中国载人航天工程网
+  record ms0916.M5  title ok · date ok · publisher ok
+  partial            program.tiangong2_launch_bjt@ms0916.M5  「天宫二号空间实验室自2016年9月15日发射入轨以来」
+                     note: 只有日期，没有 22:04
+
+p49 https://www.cmse.gov.cn/xwzx/zhxw/202110/t20211014_48851.html   (sz13.S14) · web-reader
+  page   官方发布！神舟十三号飞行乘组简介来了！翟志刚、王亚平、叶光富明天出征！ · 发布日期: 2021-10-14 · 信息来源: 中国载人航天工程网
+  record sz13.S14  title ok · date ok · publisher ok
+  supports           sz13.crew@sz13.S14  「飞行乘组由航天员翟志刚、王亚平和叶光富组成」
+  supports           sz13.commander@sz13.S14  「翟志刚担任指令长」
+
+p50 https://www.cmse.gov.cn/xwzx/zhxw/202110/t20211014_48856.html   (sz13.S2) · web-reader
+  page   神舟十三号载人飞行任务新闻发布会召开 · 发布日期: 2021-10-14 · 信息来源: 中国载人航天工程网
+  record sz13.S2  title ok · date ok · publisher ok
+  supports           sz13.rocket@sz13.S2  「执行此次发射任务的长征二号F 遥十三火箭正在加注推进剂」
+                     note: 原文「F」后有一个空格
+  supports           sz13.crew@sz13.S2  「飞行乘组由航天员翟志刚、王亚平和叶光富组成」
+  supports           sz13.commander@sz13.S2  「翟志刚担任指令长」
+  partial            sz13.docking@sz13.S2  「按计划，神舟十三号飞船入轨后，将采用自主快速交会对接模式，对接于天和核心舱径向端口」
+                     note: 计划；结果由 S3 支持
+  no → uncited       sz13.headline@sz13.S2  发射前的发布会，只有计划：「三是航天员将首次在轨驻留6个月」
+                     note: 没有「创造了……最长纪录」；这句出自 S13（p77 已支持）
+
+p51 https://www.cmse.gov.cn/xwzx/zhxw/202110/t20211016_48891.html   (sz13.S1) · web-reader
+  page   神舟十三号载人飞船发射取得圆满成功 · 发布日期: 2021-10-16 · 信息来源: 中国载人航天工程网
+  record sz13.S1  title ok · date ok · publisher ok
+  supports           sz13.launch_bjt@sz13.S1  「北京时间2021年10月16日0时23分，搭载神舟十三号载人飞船的长征二号F遥十三运载火箭，在酒泉卫星发射中心按照预定时间精准点火发射」
+  supports           sz13.launch_site@sz13.S1  「在酒泉卫星发射中心按照预定时间精准点火发射」
+  supports           sz13.rocket@sz13.S1  「长征二号F遥十三运载火箭」
+
+p52 https://www.cmse.gov.cn/xwzx/zhxw/202111/t20211108_49033.html   (sz13.S5) · web-reader
+  page   神舟十三号航天员乘组圆满完成首次出舱活动全部既定任务 · 发布日期: 2021-11-08 · 信息来源: 中国载人航天工程网
+  record sz13.S5  title ok · date ok · publisher ok
+  partial            sz13.eva@sz13.S5  「北京时间2021年11月8日1时16分，经过约6.5小时的出舱活动……航天员翟志刚、航天员王亚平安全返回天和核心舱」
+                     note: 只覆盖第一次出舱
+
+p53 https://www.cmse.gov.cn/ztbd/xwfbh/201206/t20120615_43187.html   (sz9.S2) · web-reader
+  page   天宫一号与神舟九号载人交会对接任务第一场新闻发布会 · 发布日期: 2012-06-15 · 信息来源: 中国载人航天工程网
+  record sz9.S2  title ok · date ok · publisher ok
+  supports           sz9.rocket@sz9.S2  「执行此次发射任务的长征二号F 遥九火箭将开始加注推进剂」
+  supports           sz9.crew@sz9.S2  「飞行乘组由男航天员景海鹏、刘旺和女航天员刘洋组成」
+  supports           sz9.commander@sz9.S2  「景海鹏担任指令长」
+  supports           sz9.eva@sz9.S2  任务目的只有「与天宫一号目标飞行器先后进行一次自动和一次航天员手控交会对接……首次实现地面向在轨飞行器进行人员和物资的往返运输与补给」等，没有出舱
+                     note: 支持的是「官方任务目的不含出舱」这一说法（未提及），不是正面证明
+
+p54 https://www.cmse.gov.cn/ztbd/xwfbh/201610/t20161016_43211.html   (sz11.S2) · web-reader
+  page   神舟十一号载人飞行任务新闻发布会召开 · 发布日期: 2016-10-16 · 信息来源: 中国载人航天工程网
+  record sz11.S2  title ok · date ok · publisher ok
+  partial            sz11.launch_bjt@sz11.S2  「经任务总指挥部研究决定，瞄准10月17日07时30分发射神舟十一号载人飞船」
+                     note: 发射前的计划时间
+  supports           sz11.rocket@sz11.S2  「执行此次发射任务的长征二号F 遥十一火箭将加注推进剂」
+  supports           sz11.crew@sz11.S2  「飞行乘组由航天员景海鹏和陈冬组成」
+  supports           sz11.commander@sz11.S2  「景海鹏担任指令长」
+  supports           sz11.eva@sz11.S2  任务目的三条（运输服务与交会对接、组合体中期驻留、航天医学与空间科学实验及在轨维修等技术试验和科普），没有出舱
+                     note: 支持注释「官方任务目的（S2）……均未包含出舱活动」这一说法本身
+
+p55 https://www.cmse.gov.cn/ztbd/xwfbh/202003/t20200320_44428.html   (sz10.S2) · web-reader
+  page   神舟十号载人飞行任务第一场新闻发布会及实录 · 发布日期: 2013-06-10（URL 路径是 2020 年重新上架的 202003） · 信息来源: 中国载人航天工程网
+  record sz10.S2  title ok · date ok · publisher ok
+  supports           sz10.rocket@sz10.S2  「执行此次发射任务的长征二号F遥十火箭将开始加注推进剂」
+  supports           sz10.crew@sz10.S2  「飞行乘组由男航天员聂海胜、张晓光和女航天员王亚平组成」
+  supports           sz10.commander@sz10.S2  「聂海胜担任指令长」
+  partial            sz10.docking@sz10.S2  「飞船入轨后，将按照预定程序，先后与天宫一号进行1次自动交会对接和1次航天员手控交会对接」
+                     note: 计划；没写由聂海胜操作（S6 支持）
+  supports           sz10.eva@sz10.S2  任务目的四条（运输服务与交会对接、组合体保障能力、空间科学实验与在轨维修及首次太空授课、系统考核），没有出舱
+                     note: 支持注释「第一场新闻发布会所列任务目的不含出舱活动」这一说法本身
+  partial            sz10.duration@sz10.S2  「本次任务飞船计划在轨飞行15天」
+                     note: 发射前的计划，注释已写明；结果由 S7 支持
+
+p56 https://www.cmse.gov.cn/ztbd/xwzt/htqwkzrdqc/kpjd/201801/t20180110_38507.html   (ms0916.M2) · web-reader
+  page   那些年，我们追过的天宫一号 · 发布日期: 2018-01-10 · 信息来源: 中国载人航天工程网
+  record ms0916.M2  title ok · date ok · publisher ok
+  supports           program.tiangong1_launch_bjt@ms0916.M2  「2011年9月29日21时16分03秒，天宫一号目标飞行器从酒泉卫星发射中心升空」
+
+p57 https://www.cnsa.gov.cn/n6758823/n6758838/c6770868/content.html   (sz10.S8) · web-reader
+  page   神舟十号飞船成功着陆 三名航天员平安返回 · 发布日期：2013年06月26日（meta PubDate 2013-06-26 15:48） · meta ContentSource: 国家航天局
+  record sz10.S8  title ok · date ok · publisher ok
+  supports           sz10.crew@sz10.S8  「航天员聂海胜、张晓光、王亚平顺利出舱，身体状况良好」
+  supports           sz10.landing_bjt@sz10.S8  「6月26日8时07分，神舟十号飞船成功降落于内蒙古四子王旗主着陆场预定区域」
+  partial            sz10.story@sz10.S8  「为了实现飞天梦，我国首批航天员之一的张晓光整整等待了15年」
+                     note: 支持「首批航天员」「等待15年」；没有 1998 年和「从神舟五号到神舟九号」（看 S11）
+
+p58 https://www.cnsa.gov.cn/n6758823/n6758838/c6771217/content.html   (sz9.S8) · web-reader
+  page   13天，创造中国航天新记录 ——我国首次载人交会对接任务全景扫描 · meta PubDate 2012-07-03 15:27（正文抽取里没有发布日期一行） · meta ContentSource: 国家航天局
+  record sz9.S8  title ok · date ok · publisher ok（标题只差破折号前一个空格）
+  supports           sz9.launch_bjt@sz9.S8  「从 6 月 16 日 18 时 37 分发射升空到 6 月 29 日 10 时许安全返回」
+  supports           sz9.rocket@sz9.S8  「18 时 37 分，长征二号 F 遥九火箭喷射出巨大的橘红色火焰」
+                     note: 原文数字与字母两侧有空格
+  supports           sz9.docking@sz9.S8  自动：「14时07分许，神九与天宫一号对接环接触……神九和天宫一号实现刚性连接」；手控：「航天员刘旺一边控制手柄……12时55分，神舟九号与天宫一号再次紧紧相拥」
+  supports           sz9.landing_bjt@sz9.S8  「29日10时03分，在穿越稠密的大气层后，闪着金光的神舟九号返回舱……降落在青青的内蒙古四子王旗草原上」
+  supports           sz9.duration@sz9.S8  「在这 13 天的时间内，中国航天创造了 6 项新记录」
+  partial            sz9.story@sz9.S8  「地面超过1500次的训练，让他神态自若」；「完美完成了太空“飞线穿针”」
+                     note: 支持刘旺训练 1500 次以上；「百米穿针」出自景海鹏，在 S3（p18），本页写的是「飞线穿针」
+
+p59 https://www.cnsa.gov.cn/n6758823/n6758838/c6812146/content.html   (sz12.S2) · web-reader
+  page   神舟十二号载人飞船6月17日9时22分发射 · 发布时间：2021-06-16 · 来源：新华视点（国家航天局网站转载）
+  record sz12.S2  title ok · date ok · publisher ok
+  partial            sz12.launch_bjt@sz12.S2  「神舟十二号载人飞船将于6月17日9时22分发射」
+                     note: 发射前一天宣布的计划时间，不是发射后的报道
+  supports           sz12.rocket@sz12.S2  「执行此次发射任务的长征二号F遥十二火箭将于16日上午进行推进剂加注」
+  supports           sz12.crew@sz12.S2  「飞行乘组由航天员聂海胜、刘伯明和汤洪波三人组成」
+  supports           sz12.commander@sz12.S2  「聂海胜担任指令长」
+
+p60 https://www.cnsa.gov.cn/n6758823/n6758838/c6812163/content.html   (sz12.S3) · web-reader
+  page   神舟十二号载人飞船与天和核心舱完成自主快速交会对接 · 发布时间：2021-06-17 · 来源：新华社（国家航天局网站转载）
+  record sz12.S3  title ok · date ok · publisher ok
+  supports           sz12.docking@sz12.S3  「于北京时间2021年6月17日15时54分，采用自主快速交会对接模式成功对接于天和核心舱前向端口」
+
+p61 https://www.cnsa.gov.cn/n6758824/n6759009/n6759042/n6759070/c6796096/content.html   (sz10.S4) · web-reader
+  page   天宫一号与神舟十号成功实现手控交会对接 · 发布日期：2013年06月24日（meta PubDate 2013-06-24 08:53） · meta ContentSource: 国家航天局
+  record sz10.S4  title ok · date ok · publisher ok
+  partial            sz10.docking@sz10.S4  「在航天员聂海胜的精准操控和张晓光、王亚平的密切配合下，天宫一号目标飞行器与神舟十号飞船成功实现手控交会对接」
+                     note: 只写手控对接（聂海胜操作）；自动对接在 S3（p20）
+
+p62 https://www.gov.cn/xinwen/2021-12/27/content_5664720.htm   (sz13.S8) · web-reader
+  page   神舟十三号航天员乘组圆满完成第二次出舱全部既定任务 · firstpublishedtime 2021-12-27 07:41:55 · 中国政府网「滚动新闻」；新华社北京12月27日电
+  record sz13.S8  title ok · date ok · publisher ok
+  partial            sz13.eva@sz13.S8  「12月27日00时55分，经过约6小时，神舟十三号航天员乘组圆满完成第二次出舱全部既定任务，航天员翟志刚、航天员叶光富安全返回天和核心舱」
+                     note: 只写第二次出舱
+  note   curl 连不上 www.gov.cn（SSL_ERROR_SYSCALL），改用 web-reader
+
+p63 https://www.gov.cn/xinwen/2022-06/05/content_5694017.htm   (sz14.S1) · web-reader
+  page   神舟十四号载人飞船发射取得圆满成功 · firstpublishedtime 2022-06-05 11:16:53 · 中国政府网「滚动新闻」；新华社酒泉6月5日电
+  record sz14.S1  title ok · date ok · publisher ok
+  supports           sz14.launch_bjt@sz14.S1  「北京时间2022年6月5日10时44分，搭载神舟十四号载人飞船的长征二号F遥十四运载火箭在酒泉卫星发射中心点火发射」
+  supports           sz14.launch_site@sz14.S1  「在酒泉卫星发射中心点火发射」
+  supports           sz14.rocket@sz14.S1  「长征二号F遥十四运载火箭」
+  note   curl 连不上 www.gov.cn（SSL_ERROR_SYSCALL），改用 web-reader
+
+p64 https://www.news.cn/2021-09/17/c_1127874382.htm   (sz12.S12) · curl
+  page   神舟十二号载人飞船返回舱着陆场为何选择在东风着陆场 · 2021-09-17 18:24:12 · 来源：新华网；新华社酒泉9月17日电
+  record sz12.S12  title ok · date ok · publisher ok
+  supports           sz12.story@sz12.S12  「是东风着陆场由备份着陆场变为主场后，执行的首次航天员搜救任务」「地处巴丹吉林沙漠和戈壁带，有戈壁、沙漠、山地、盐碱地、梭梭林地、湿地、水域等地形地貌」
+
+p65 https://www.news.cn/2022-04/16/c_1128565870.htm   (sz13.S11) · curl
+  page   神舟十三号载人飞船返回舱成功着陆 飞行任务取得圆满成功 · 2022-04-16 11:23:08 · 来源：新华网；新华社酒泉4月16日电
+  record sz13.S11  title ok · date ok · publisher ok
+         ! sz13.duration：原文只有「进行了为期6个月的驻留」，全文没有 183
+  supports           sz13.landing_bjt@sz13.S11  「北京时间2022年4月16日9时56分，神舟十三号载人飞船返回舱在东风着陆场成功着陆」
+  partial            sz13.duration@sz13.S11  「3名航天员进驻核心舱，进行了为期6个月的驻留」
+                     note: 页面是「6个月」，不是「183天」；同向不矛盾（与 p24、p47 的「3个月」对「90天」同样处理；missions.json 的注释也写「官方亦表述为「为期6个月的驻留」」）
+  also   本页还写「航天员在轨飞行期间，先后进行了2次出舱活动」：sz13.eva 的「2次」这个总数，它现有的四个出处（S5—S8）分别写第一次、第二次出舱，没有一页写总数；sz13.eva 的注释说总数出自 S11，但 S11 不在它的 src 里
+
+p66 https://www.news.cn/2022-09/02/c_1128969399.htm   (sz14.S4) · curl
+  page   神舟十四号航天员乘组圆满完成首次出舱活动全部既定任务 · 2022-09-02 01:25:31 · 来源：新华网；新华社北京9月2日电
+  record sz14.S4  title ok · date ok · publisher ok
+  partial            sz14.eva@sz14.S4  「9月2日0时33分，经过约6小时的出舱活动……陈冬、刘洋已安全返回问天实验舱」
+                     note: 只写第一次出舱（陈冬、刘洋约6小时）
+
+p67 https://www.news.cn/2023-05/29/c_1129653132.htm   (sz16.S10) · curl
+  page   神舟十六号航天员乘组确定 景海鹏四次飞天创纪录 · 2023-05-29 10:34:57 · 来源：新华网；新华社酒泉5月29日电
+  record sz16.S10  title ok · date ok · publisher ok
+  supports           sz16.crew@sz16.S10  「神舟十六号航天员乘组由指令长景海鹏、航天飞行工程师朱杨柱、载荷专家桂海潮3名航天员组成」
+  supports           sz16.commander@sz16.S10  「指令长景海鹏」
+  supports           sz16.headline@sz16.S10  「也是我国航天员队伍“新成员”——航天飞行工程师和载荷专家的“首秀”」
+
+p68 https://www.news.cn/2023-06/03/c_1129667808.htm   (sz15.S7) · curl
+  page   神舟十五号载人飞船顺利撤离空间站组合体 · 2023-06-03 21:45:41 · 来源：新华网；新华社酒泉6月3日电
+  record sz15.S7  title ok · date ok · publisher ok
+  supports           sz15.duration@sz15.S7  「在中国空间站出差186天的航天员费俊龙、邓清明、张陆即将踏上回家之路」
+
+p69 https://www.news.cn/mil/2022-09/17/c_1211685369.htm   (sz14.S5) · curl
+  page   神舟十四号航天员乘组圆满完成第二次出舱活动全部既定任务 · 2022-09-17 18:40:51 · 来源：新华社
+  record sz14.S5  title ok · date ok · publisher ok
+  partial            sz14.eva@sz14.S5  「9月17日17时47分，经过约5小时的出舱活动，神舟十四号航天员陈冬、刘洋、蔡旭哲密切协同，完成出舱活动期间全部既定任务，航天员陈冬、航天员蔡旭哲……」
+                     note: 只写第二次出舱（陈冬、蔡旭哲约5小时）
+
+p70 https://www.news.cn/politics/2021-10/16/c_1127963131.htm   (sz13.S3) · curl
+  page   神舟十三号载人飞船与空间站组合体完成自主快速交会对接 · 2021-10-16 07:24:45 · 来源：新华网
+  record sz13.S3  title ok · date ok · publisher ok
+  supports           sz13.docking@sz13.S3  「于北京时间2021年10月16日6时56分，采用自主快速交会对接模式成功对接于天和核心舱径向端口」
+
+p71 https://www.news.cn/politics/2021-10/18/c_1127967373.htm   (sz13.S4) · curl
+  page   首次实现径向交会对接 “太空之吻”背后的深情 · 2021-10-18 07:14:43 · 来源：新华每日电讯（新华网刊发）
+  record sz13.S4  title ok · date ok · publisher minor
+         ! publisher：记录写「新华网」，页面来源栏写「新华每日电讯」（新华社主办的报纸，新华网刊发）
+  supports           sz13.story@sz13.S4  「与轴向对接相比，径向交会对接难度更大」「径向交会没有稳定的中途停泊点」「飞船需由平飞转竖飞，大范围的姿态机动，对“眼睛”提出了更高要求」「神舟载人飞船配有敏感器，如同飞船的眼睛」
+
+p72 https://www.news.cn/politics/2023-05/30/c_1129655041.htm   (sz16.S11) · curl
+  page   英雄为国再出征——记神舟十六号航天员 · 网页 2023-05-30 00:22:01；电头「新华社酒泉5月29日电」 · 来源：新华网；新华社酒泉5月29日电
+  record sz16.S11  title ok · date mismatch · publisher ok
+         ! date：记录 2023-05-29 取的是电头「新华社酒泉5月29日电」，网页发布时间是 2023-05-30 00:22:01；同一篇文章的另一个网址 sz11.S11 记的是 2023-05-30，其他新华网记录也都按网页发布时间记（如 sz14.S8 电头 12月4日、记 2022-12-05）
+  supports           sz16.crew@sz16.S11  「神舟十六号航天员乘组正式亮相：指令长景海鹏、航天飞行工程师朱杨柱、载荷专家桂海潮」
+  supports           sz16.headline@sz16.S11  「也是我国航天飞行工程师和载荷专家的首次太空飞行」
+  supports           sz16.story@sz16.S11  「航天飞行工程师和载荷专家选拔标准是6G的过载，但入队后所有人的训练标准都要达到8G」「第一次训练，桂海潮……他对自己的表现极不满意」
+
+p73 https://www.news.cn/tech/2021-11/08/c_1128041279.htm   (sz13.S6) · curl
+  page   神舟十三号航天员乘组圆满完成首次出舱活动全部既定任务 · 2021-11-08 02:10:32 · 来源：新华网；新华社北京11月8日电
+  record sz13.S6  title ok · date ok · publisher ok
+  partial            sz13.eva@sz13.S6  「北京时间11月8日1时16分，经过约6.5小时的出舱活动……航天员翟志刚、王亚平安全返回天和核心舱」
+                     note: 只写第一次出舱
+
+p74 https://www.news.cn/tech/2021-12/26/c_1128202796.htm   (sz13.S7) · curl
+  page   神舟十三号乘组两名航天员已成功出舱 · 2021-12-26 21:32:28 · 来源：新华网；新华社北京12月26日电
+  record sz13.S7  title ok · date ok · publisher ok
+  partial            sz13.eva@sz13.S7  「航天员叶光富于18时50分、航天员翟志刚于19时37分……先后从天和核心舱节点舱成功出舱」
+                     note: 出舱进行中发的消息，只支持第二次出舱的人员；全文没有「小时」，「约6小时」靠同一事实的其他出处
+
+p75 https://www.news.cn/tech/2022-12/05/c_1129183368.htm   (sz14.S8) · curl
+  page   “最忙乘组”载誉归——写在神舟十四号航天员太空凯旋之日 · 2022-12-05 01:21:39 · 来源：新华网；新华社酒泉12月4日电
+  record sz14.S8  title ok · date ok · publisher ok
+  partial            sz14.eva@sz14.S8  「创造了一次飞行任务3次出舱的纪录」
+                     note: 支持次数；每次的人员和时长靠 S4–S7
+  supports           sz14.duration@sz14.S8  「细数神舟十四号乘组在轨工作生活的183天」
+  supports           sz14.headline@sz14.S8  「航天员乘组首次进入问天、梦天实验舱，开启中国人太空“三居室”时代」
+  supports           sz14.story@sz14.S8  「首次实现两个20吨级的航天器在轨交会对接」「就如同要把一辆大体积房车停到一个小车位里。”航天科技集团五院问天实验舱GNC分系统副主任设计师宋晓光形象地说」
+
+p76 https://www.news.cn/tech/2023-05/30/c_1129655041.htm   (sz11.S11) · curl
+  page   英雄为国再出征——记神舟十六号航天员 · 网页 2023-05-30 00:22:01；电头「新华社酒泉5月29日电」 · 来源：新华网；新华社
+  record sz11.S11  title ok · date ok · publisher ok
+  supports           sz11.story@sz11.S11  「在进行太空跑台束缚系统验证试验时，数次操作都宣告失败。但景海鹏没有轻言放弃，和陈冬反复琢磨、认真体会，经过多次尝试，终于实现了在太空中奔跑」
+
+p77 https://www.xinhuanet.com/2022-04/18/c_1128570747.htm   (sz13.S13) · curl
+  page   183天！神舟十三号载人飞行任务解锁多个“首次” · 2022-04-18 15:49:59 · 来源：中国载人航天（新华网刊发）
+  record sz13.S13  title ok · date ok · publisher minor
+         ! publisher：记录写「新华网」，页面来源栏写「中国载人航天」（新华网刊发）
+  supports           sz13.duration@sz13.S13  「神舟十三号乘组共在轨飞行183天」
+  supports           sz13.headline@sz13.S13  「创造了中国航天员连续在轨飞行时间的最长纪录」
+
+p78 https://www.xinhuanet.com/politics/2016-10/19/c_1119743407.htm   (sz11.S3) · curl
+  page   神舟十一号与天宫二号成功实现自动交会对接 · 2016-10-19 04:27:55 · 来源：新华社
+  record sz11.S3  title ok · date ok · publisher ok
+  supports           sz11.docking@sz11.S3  「10月19日凌晨，神舟十一号飞船与天宫二号自动交会对接成功」
+
+p79 https://www.xinhuanet.com/politics/2016-11/18/c_129369527.htm   (sz11.S6) · curl
+  page   神舟十一号飞船返回舱成功着陆 2名航天员安全返回 · 2016年11月18日 15:20:16 · 来源：新华网；新华网北京11月18日电
+  record sz11.S6  title ok · date ok · publisher ok
+  supports           sz11.landing_bjt@sz11.S6  「北京时间11月18日13时59分，神舟十一号飞船返回舱在内蒙古中部预定区域成功着陆」
+                     note: conflict 条目，没有单一取值；注释把 S6 归在 13:59 一方，本页正是 13时59分
+  supports           sz11.landing_date@sz11.S6  「北京时间11月18日13时59分，神舟十一号飞船返回舱在内蒙古中部预定区域成功着陆」
+
+p80 https://www.xinhuanet.com/politics/2019-07/19/c_1124776228.htm   (ms0916.M4) · curl
+  page   天宫二号大事记 · 2019-07-19 21:27:03 · 来源：新华网；新华社北京7月19日电
+  record ms0916.M4  title ok · date ok · publisher ok
+  supports           program.tiangong2_launch_bjt@ms0916.M4  「2016年9月15日22时04分，长征二号F T2运载火箭搭载天宫二号在酒泉卫星发射中心成功发射」

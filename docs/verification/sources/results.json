@@ -1,13 +1,13 @@
 {
-  "schema_version": "1.1",
-  "checked_at": "2026-11-27T17:51:00+08:00",
-  "step": "第 6 步「上线前补齐」· 出处一节修复 · 执行方 Claude Code",
+  "schema_version": "1.2",
+  "checked_at": "2026-11-28T06:02:13+08:00",
+  "step": "出处一节：第 1—3 轮在第 6 步「上线前补齐」；第 4 轮（复读其余 88 条记录）在下一版修订的第 5 步「验证」· 执行方 Claude Code",
   "data_sha256": {
-    "src/data/sources.json": "1ce3386ff1ee0ecd5733eb5740f7063da8ec86d52684530e8d79f368a85adaa1",
-    "src/data/missions.json": "e41d9a0706069bd6bbba38d53700e1591f64ee29fbcd53394ed9face38949b4c"
+    "src/data/sources.json": "819c9093894fd2983ab5243168e87c7403f9c19fca3a7265ab13523d46733a9c",
+    "src/data/missions.json": "fc4d7b4b88c50c659f3112f5961f3c0cdd77240199cad97aa53a43014f7881b8"
   },
-  "build_fingerprint": "a12ce76b19b71843d7468cf6da99a4a38f1b42069e774fa375cfa642aac4d3ef",
-  "build_fingerprint_note": "第 3 轮只改了 sources.json 里不上页面的 access 备注；上线前用同一份数据重新构建，指纹必须仍是这个值",
+  "build_fingerprint": "5920bc697cbb1b1fd9318029ee37b662e9b04ad7f834f53f82b4628af3b9fa24",
+  "build_fingerprint_note": "第 4 轮改了上页面的数据（1 处标题、2 处日期、撤下 3 处出处、删掉 1 条记录），和网站代码的 3 处修改一起重新构建；版式门禁第 10 轮绑定这个指纹",
   "before": {
     "page_items": 259,
     "distinct_pages_on_page": 195,
@@ -15,14 +15,14 @@
     "verified_fact_source_pairs": 544
   },
   "after": {
-    "page_items": 194,
-    "distinct_pages_on_page": 194,
-    "records": 264,
-    "pages_in_data": 196,
-    "verified_fact_source_pairs": 537,
+    "page_items": 193,
+    "distinct_pages_on_page": 193,
+    "records": 263,
+    "pages_in_data": 195,
+    "verified_fact_source_pairs": 534,
     "labelled_pages": 3,
-    "records_marked_not_reread": 88,
-    "note": "数据里有 196 个网址，其中 2 个只被未上页面的事实引用（例如 sz23.S10 只支撑待确认条目），所以页面列 194 条"
+    "records_marked_not_reread": 0,
+    "note": "数据里有 195 个网址，其中 2 个只被未上页面的事实引用（例如 sz23.S10 只支撑待确认条目），所以页面列 193 条；第 4 轮删掉的 sz12.S8 原本只支撑 sz12.docking"
   },
   "rounds": [
     {
@@ -62,6 +62,25 @@
       "total": 1,
       "stale_access_notes_replaced": 1,
       "why": "sz15.story 撤下 S16 之后剩下的 S9，主线程打开原文核对，三句都在"
+    },
+    {
+      "round": 4,
+      "spec": "fixes-4.json",
+      "script": "evidence/fix-sources-4.py",
+      "log": "evidence/fix-sources-4.log",
+      "abort_test": "evidence/fix-sources-4-abort.log",
+      "reread": "evidence/main-thread-reread-4.log",
+      "reread_json": "evidence/main-thread-reread-4.json",
+      "total": 95,
+      "titles": {
+        "pages": 1,
+        "records": 1
+      },
+      "dates": 2,
+      "uncited": 3,
+      "records_dropped": 1,
+      "stale_access_notes_replaced": 88,
+      "why": "复读 sources.json 里其余写着「主线程未复读」的 88 条记录（81 个网址）：主线程逐页打开原文，比对标题、日期、发布方和它们支撑的 189 对「事实—出处」"
     }
   ],
   "support_checks": [
@@ -370,14 +389,1733 @@
       "action": "kept",
       "why": "",
       "round": 3
+    },
+    {
+      "pair": "sz9.launch_bjt@sz9.S7",
+      "verdict": "supports",
+      "read_by": "main thread (web-reader)",
+      "main_thread": "「神舟九號於６月１６日１８時３７分由酒泉衛星發射中心發射升空」",
+      "action": "kept",
+      "why": "",
+      "round": 4
+    },
+    {
+      "pair": "sz9.launch_site@sz9.S7",
+      "verdict": "supports",
+      "read_by": "main thread (web-reader)",
+      "main_thread": "「由酒泉衛星發射中心發射升空」",
+      "action": "kept",
+      "why": "",
+      "round": 4
+    },
+    {
+      "pair": "sz9.landing_bjt@sz9.S7",
+      "verdict": "supports",
+      "read_by": "main thread (web-reader)",
+      "main_thread": "「北京時間６月２９日１０時０３分，神舟九號飛船返回艙成功降落在位於內蒙古中部的主着陸場預定區域」",
+      "action": "kept",
+      "why": "",
+      "round": 4
+    },
+    {
+      "pair": "sz9.duration@sz9.S7",
+      "verdict": "supports",
+      "read_by": "main thread (web-reader)",
+      "main_thread": "「在太空飛行了約１３天」",
+      "action": "kept",
+      "why": "",
+      "round": 4
+    },
+    {
+      "pair": "sz11.docking@sz11.S7",
+      "verdict": "supports",
+      "read_by": "main thread (curl)",
+      "main_thread": "「在轨飞行期间，与天宫二号空间实验室进行了一次自动交会对接」",
+      "action": "kept",
+      "why": "",
+      "round": 4
+    },
+    {
+      "pair": "sz11.landing_bjt@sz11.S7",
+      "verdict": "supports",
+      "read_by": "main thread (curl)",
+      "main_thread": "「18日13时59分，神舟十一号飞船返回舱在内蒙古中部预定区域成功着陆」",
+      "action": "kept",
+      "why": "conflict 条目，没有单一取值；核对的是注释里写这一页的那句：注释把 S7 归在 13:59 一方，本页正是 13时59分",
+      "round": 4
+    },
+    {
+      "pair": "sz11.landing_date@sz11.S7",
+      "verdict": "supports",
+      "read_by": "main thread (curl)",
+      "main_thread": "「新华社北京11月18日电 18日13时59分，神舟十一号飞船返回舱在内蒙古中部预定区域成功着陆」",
+      "action": "kept",
+      "why": "",
+      "round": 4
+    },
+    {
+      "pair": "sz11.duration@sz11.S7",
+      "verdict": "no",
+      "read_by": "main thread (curl)",
+      "main_thread": "「2名航天员在天宫二号与神舟十一号组合体内开展了为期30天的驻留」",
+      "action": "kept",
+      "why": "全文没有 33；只给了发射 10月17日7时30分 和着陆 18日13时59分，33天要靠数日子才得出",
+      "round": 4
+    },
+    {
+      "pair": "sz11.headline@sz11.S7",
+      "verdict": "supports",
+      "read_by": "main thread (curl)",
+      "main_thread": "「首次实现了我国航天员中期在轨驻留」（贺电原文）",
+      "action": "kept",
+      "why": "",
+      "round": 4
+    },
+    {
+      "pair": "sz12.launch_bjt@sz12.S4",
+      "verdict": "supports",
+      "read_by": "main thread (curl)",
+      "main_thread": "「6月17日9时22分，神舟十二号载人飞船在酒泉卫星发射中心发射升空」",
+      "action": "kept",
+      "why": "",
+      "round": 4
+    },
+    {
+      "pair": "sz12.launch_site@sz12.S4",
+      "verdict": "supports",
+      "read_by": "main thread (curl)",
+      "main_thread": "「神舟十二号载人飞船在酒泉卫星发射中心发射升空」",
+      "action": "kept",
+      "why": "",
+      "round": 4
+    },
+    {
+      "pair": "sz12.docking@sz12.S4",
+      "verdict": "supports",
+      "read_by": "main thread (curl)",
+      "main_thread": "「采用自主快速交会对接模式成功对接于天和核心舱前向端口」",
+      "action": "kept",
+      "why": "",
+      "round": 4
+    },
+    {
+      "pair": "sz12.headline@sz12.S4",
+      "verdict": "supports",
+      "read_by": "main thread (curl)",
+      "main_thread": "标题「中国人首次进入自己的空间站」",
+      "action": "kept",
+      "why": "",
+      "round": 4
+    },
+    {
+      "pair": "sz12.crew@sz12.S14",
+      "verdict": "supports",
+      "read_by": "main thread (curl)",
+      "main_thread": "「同正在天和核心舱执行任务的神舟十二号航天员聂海胜、刘伯明、汤洪波亲切通话」",
+      "action": "kept",
+      "why": "",
+      "round": 4
+    },
+    {
+      "pair": "sz12.headline@sz12.S14",
+      "verdict": "supports",
+      "read_by": "main thread (curl)",
+      "main_thread": "「你们是进驻天和核心舱的首批航天员」",
+      "action": "kept",
+      "why": "意思相同，不是逐字；逐字的是 S4 的标题",
+      "round": 4
+    },
+    {
+      "pair": "sz10.crew@sz10.S12",
+      "verdict": "supports",
+      "read_by": "main thread (web-reader)",
+      "main_thread": "「2013年4月，他入选神舟十号载人飞行任务乘组」「飞行乘组成员聂海胜和王亚平将张晓光比作团队的“开心果”」",
+      "action": "kept",
+      "why": "",
+      "round": 4
+    },
+    {
+      "pair": "sz10.story@sz10.S11",
+      "verdict": "supports",
+      "read_by": "main thread (curl)",
+      "main_thread": "「都是1998年入选的我国首批航天员」「从“神五”到“神九”，张晓光一直无缘太空」「为了走上这条路，他坚持了15年」",
+      "action": "kept",
+      "why": "",
+      "round": 4
+    },
+    {
+      "pair": "sz15.crew@sz15.S11",
+      "verdict": "supports",
+      "read_by": "main thread (curl)",
+      "main_thread": "「神舟十五号航天员费俊龙、邓清明、张陆默契合作」",
+      "action": "kept",
+      "why": "",
+      "round": 4
+    },
+    {
+      "pair": "sz15.eva@sz15.S11",
+      "verdict": "partial",
+      "read_by": "main thread (curl)",
+      "main_thread": "「神舟十五号乘组01航天员费俊龙……“跃”出问天实验舱的气闸舱」「03航天员张陆也顺利出舱」「02航天员邓清明留在舱内协助配合」",
+      "action": "kept",
+      "why": "只写第一次出舱；4次的总数和其余三次由同一事实的其他出处支持",
+      "round": 4
+    },
+    {
+      "pair": "sz15.eva@sz15.S12",
+      "verdict": "partial",
+      "read_by": "main thread (curl)",
+      "main_thread": "「神舟十五号航天员乘组进行了第二次出舱活动。在地面工作人员和舱内航天员邓清明的密切配合下，两名出舱航天员费俊龙、张陆圆满完成全部既定工作任务」",
+      "action": "kept",
+      "why": "只写第二次出舱",
+      "round": 4
+    },
+    {
+      "pair": "sz10.duration@sz10.S7",
+      "verdict": "supports",
+      "read_by": "main thread (web-reader)",
+      "main_thread": "「通过15天的在轨飞行，我们进一步考核和巩固了交会对接技术」（王兆耀答问）",
+      "action": "kept",
+      "why": "",
+      "round": 4
+    },
+    {
+      "pair": "sz10.launch_bjt@sz10.S6",
+      "verdict": "supports",
+      "read_by": "main thread (web-reader)",
+      "main_thread": "「2013年6月11日17时38分，神舟十号飞船承载着3名航天员在酒泉卫星发射中心，由长征二号F运载火箭成功发射」",
+      "action": "kept",
+      "why": "",
+      "round": 4
+    },
+    {
+      "pair": "sz10.launch_site@sz10.S6",
+      "verdict": "supports",
+      "read_by": "main thread (web-reader)",
+      "main_thread": "「在酒泉卫星发射中心，由长征二号F运载火箭成功发射」",
+      "action": "kept",
+      "why": "",
+      "round": 4
+    },
+    {
+      "pair": "sz10.crew@sz10.S6",
+      "verdict": "supports",
+      "read_by": "main thread (web-reader)",
+      "main_thread": "「航天员王亚平在聂海胜、张晓光的配合下，为全国6000多万中小学生进行了太空授课」",
+      "action": "kept",
+      "why": "",
+      "round": 4
+    },
+    {
+      "pair": "sz10.docking@sz10.S6",
+      "verdict": "supports",
+      "read_by": "main thread (web-reader)",
+      "main_thread": "「于6月13日13时18分与天宫一号实现自动交会对接」「指令张聂海胜手动控制神舟十号与天宫一号分离……手动控制神舟十号飞船与10时07分再次与天宫一号成功对接」（「指令张」「与10时07分」是原文笔误）",
+      "action": "kept",
+      "why": "",
+      "round": 4
+    },
+    {
+      "pair": "sz10.landing_bjt@sz10.S6",
+      "verdict": "supports",
+      "read_by": "main thread (web-reader)",
+      "main_thread": "「今天上午8时07分，神舟十号飞船返回舱顺利降落在内蒙古中部主着陆场预定区域」",
+      "action": "kept",
+      "why": "",
+      "round": 4
+    },
+    {
+      "pair": "sz11.launch_bjt@sz11.S1",
+      "verdict": "supports",
+      "read_by": "main thread (web-reader)",
+      "main_thread": "「10月17日7时30分，搭载神舟十一号载人飞船的长征二号F 遥十一运载火箭，在酒泉卫星发射中心点火发射」",
+      "action": "kept",
+      "why": "",
+      "round": 4
+    },
+    {
+      "pair": "sz11.launch_site@sz11.S1",
+      "verdict": "supports",
+      "read_by": "main thread (web-reader)",
+      "main_thread": "「在酒泉卫星发射中心点火发射」",
+      "action": "kept",
+      "why": "",
+      "round": 4
+    },
+    {
+      "pair": "sz11.rocket@sz11.S1",
+      "verdict": "supports",
+      "read_by": "main thread (web-reader)",
+      "main_thread": "「长征二号F 遥十一运载火箭」",
+      "action": "kept",
+      "why": "",
+      "round": 4
+    },
+    {
+      "pair": "sz11.docking@sz11.S1",
+      "verdict": "partial",
+      "read_by": "main thread (web-reader)",
+      "main_thread": "「飞船入轨后，按照预定程序，先进行约2天的独立飞行，然后与天宫二号进行自动交会对接」",
+      "action": "kept",
+      "why": "发射当天的计划，不是对接完成的报道；对接完成由 S3、S4、S7 支持",
+      "round": 4
+    },
+    {
+      "pair": "sz11.landing_bjt@sz11.S5",
+      "verdict": "supports",
+      "read_by": "main thread (web-reader)",
+      "main_thread": "正文「北京时间11月18日13时59分，神舟十一号飞船返回舱在内蒙古中部预定区域成功着陆」；同一页的摘要（meta description）写「北京时间11月18日14时03分」",
+      "action": "kept",
+      "why": "conflict 条目，没有单一取值；注释写 S5「正文」13:59、「页面摘要（description）」14:03，本页两处都和注释一致",
+      "round": 4
+    },
+    {
+      "pair": "sz11.landing_date@sz11.S5",
+      "verdict": "supports",
+      "read_by": "main thread (web-reader)",
+      "main_thread": "「北京时间11月18日13时59分，神舟十一号飞船返回舱在内蒙古中部预定区域成功着陆」",
+      "action": "kept",
+      "why": "",
+      "round": 4
+    },
+    {
+      "pair": "sz11.launch_bjt@sz11.S4",
+      "verdict": "supports",
+      "read_by": "main thread (web-reader)",
+      "main_thread": "「2016年10月17日7时30分，神舟十一号飞船承载着航天员景海鹏和陈冬，在酒泉卫星发射中心由长征二号F运载火箭发射升空」",
+      "action": "kept",
+      "why": "",
+      "round": 4
+    },
+    {
+      "pair": "sz11.launch_site@sz11.S4",
+      "verdict": "supports",
+      "read_by": "main thread (web-reader)",
+      "main_thread": "「在酒泉卫星发射中心由长征二号F运载火箭发射升空」",
+      "action": "kept",
+      "why": "",
+      "round": 4
+    },
+    {
+      "pair": "sz11.docking@sz11.S4",
+      "verdict": "supports",
+      "read_by": "main thread (web-reader)",
+      "main_thread": "「10月19日3时31分，神舟十一号飞船在距地面393公里的近圆轨道与天宫二号实现自动交会对接」",
+      "action": "kept",
+      "why": "",
+      "round": 4
+    },
+    {
+      "pair": "sz11.eva@sz11.S4",
+      "verdict": "supports",
+      "read_by": "main thread (web-reader)",
+      "main_thread": "全文没有「出舱活动」",
+      "action": "kept",
+      "why": "支持的是注释「任务总结（S4、S8）均未包含出舱活动」这一说法本身（全文没有出舱活动），不是正面证明无出舱",
+      "round": 4
+    },
+    {
+      "pair": "sz11.landing_bjt@sz11.S4",
+      "verdict": "supports",
+      "read_by": "main thread (web-reader)",
+      "main_thread": "「今天下午14时03分，神舟十一号飞船返回舱顺利降落在内蒙古中部主着陆场预定区域」，后文又写「13时59分，返回舱顺利降落主着陆场」",
+      "action": "kept",
+      "why": "conflict 条目，没有单一取值；注释写 S4 通报开头 14:03、按流程叙述的段落 13:59，本页两处都和注释一致",
+      "round": 4
+    },
+    {
+      "pair": "sz11.landing_date@sz11.S4",
+      "verdict": "supports",
+      "read_by": "main thread (web-reader)",
+      "main_thread": "「11月18日13时11分，飞船进入返回程序，13时59分，返回舱顺利降落主着陆场」",
+      "action": "kept",
+      "why": "",
+      "round": 4
+    },
+    {
+      "pair": "sz11.crew@sz11.S9",
+      "verdict": "supports",
+      "read_by": "main thread (web-reader)",
+      "main_thread": "「航天员景海鹏、陈冬从问天阁出发，准备出征太空」「10月19日6时32分，景海鹏、陈冬顺利进驻天宫二号」",
+      "action": "kept",
+      "why": "",
+      "round": 4
+    },
+    {
+      "pair": "sz11.landing_bjt@sz11.S9",
+      "verdict": "supports",
+      "read_by": "main thread (web-reader)",
+      "main_thread": "「11月18日13时59分，飞船返回舱成功着陆」",
+      "action": "kept",
+      "why": "conflict 条目，没有单一取值；注释把 S9 归在 13:59 一方，本页正是 13时59分",
+      "round": 4
+    },
+    {
+      "pair": "sz11.landing_date@sz11.S9",
+      "verdict": "supports",
+      "read_by": "main thread (web-reader)",
+      "main_thread": "「11月18日13时59分，飞船返回舱成功着陆，景海鹏、陈冬安全出舱」",
+      "action": "kept",
+      "why": "",
+      "round": 4
+    },
+    {
+      "pair": "sz11.duration@sz11.S9",
+      "verdict": "supports",
+      "read_by": "main thread (web-reader)",
+      "main_thread": "「33天！景海鹏、陈冬刷新中国航天员太空驻留时间的纪录」",
+      "action": "kept",
+      "why": "",
+      "round": 4
+    },
+    {
+      "pair": "sz10.crew@sz10.S10",
+      "verdict": "supports",
+      "read_by": "main thread (web-reader)",
+      "main_thread": "「天宫一号迎来了它的第二批主人--神十任务航天员聂海胜、张晓光、王亚平」",
+      "action": "kept",
+      "why": "",
+      "round": 4
+    },
+    {
+      "pair": "sz9.crew@sz9.S10",
+      "verdict": "supports",
+      "read_by": "main thread (web-reader)",
+      "main_thread": "「神九任务航天员景海鹏、刘旺、刘洋进入天宫一号」",
+      "action": "kept",
+      "why": "",
+      "round": 4
+    },
+    {
+      "pair": "program.tianhe_launch_bjt@ms0916.M7",
+      "verdict": "supports",
+      "read_by": "main thread (web-reader)",
+      "main_thread": "「2021年4月29日11时23分，搭载空间站天和核心舱的长征五号B遥二运载火箭，在我国文昌航天发射场点火升空」",
+      "action": "kept",
+      "why": "",
+      "round": 4
+    },
+    {
+      "pair": "sz12.crew@sz12.S11",
+      "verdict": "supports",
+      "read_by": "main thread (web-reader)",
+      "main_thread": "「神舟十二号飞行任务乘组：聂海胜（中）、刘伯明（右）、汤洪波（左）」「我是01指令长，刘伯明是02，汤洪波是03」",
+      "action": "kept",
+      "why": "",
+      "round": 4
+    },
+    {
+      "pair": "sz12.eva@sz12.S6",
+      "verdict": "partial",
+      "read_by": "main thread (web-reader)",
+      "main_thread": "「北京时间2021年8月20日14时33分，经过约6小时的出舱活动……航天员聂海胜、航天员刘伯明已安全返回天和核心舱」",
+      "action": "kept",
+      "why": "只写第二次出舱；第一次由 S5 支持",
+      "round": 4
+    },
+    {
+      "pair": "sz9.crew@sz9.S3",
+      "verdict": "supports",
+      "read_by": "main thread (web-reader)",
+      "main_thread": "「执行首次载人交会对接飞行任务的航天员乘组……他们是航天员景海鹏、航天员刘旺、航天员刘洋」",
+      "action": "kept",
+      "why": "",
+      "round": 4
+    },
+    {
+      "pair": "sz9.story@sz9.S3",
+      "verdict": "supports",
+      "read_by": "main thread (web-reader)",
+      "main_thread": "景海鹏：「航天员进行手控交会对接如同“百米穿针”」；刘旺：「我们在训练模拟器进行了1500多次的手控交会对接操作训练」",
+      "action": "kept",
+      "why": "本页是「1500多次」，S10 是「近1500次」，页面写「约1500次」",
+      "round": 4
+    },
+    {
+      "pair": "sz9.crew@sz9.S4",
+      "verdict": "supports",
+      "read_by": "main thread (web-reader)",
+      "main_thread": "「在此次任务中，三名乘组航天员景海鹏、刘旺和刘洋是通过极为严格的层层选拔和系统严酷的种种训练后脱颖而出的」",
+      "action": "kept",
+      "why": "",
+      "round": 4
+    },
+    {
+      "pair": "sz10.docking@sz10.S3",
+      "verdict": "partial",
+      "read_by": "main thread (web-reader)",
+      "main_thread": "「北京时间6月13日13时18分，天宫一号目标飞行器与神舟十号飞船成功实现自动交会对接」",
+      "action": "kept",
+      "why": "只写自动对接；手控对接（聂海胜操作）由 S6 支持",
+      "round": 4
+    },
+    {
+      "pair": "sz14.launch_bjt@sz14.S2",
+      "verdict": "partial",
+      "read_by": "main thread (web-reader)",
+      "main_thread": "「经总指挥部研究决定，瞄准北京时间6月5日上午10时44分发射神舟十四号载人飞船」",
+      "action": "kept",
+      "why": "发射前一天的计划时间；实际发射时刻由 S1 支持",
+      "round": 4
+    },
+    {
+      "pair": "sz14.rocket@sz14.S2",
+      "verdict": "supports",
+      "read_by": "main thread (web-reader)",
+      "main_thread": "「执行本次发射任务的长征二号F遥十四火箭即将开始推进剂加注」",
+      "action": "kept",
+      "why": "",
+      "round": 4
+    },
+    {
+      "pair": "sz14.crew@sz14.S2",
+      "verdict": "supports",
+      "read_by": "main thread (web-reader)",
+      "main_thread": "「飞行乘组由航天员陈冬、刘洋和蔡旭哲组成」",
+      "action": "kept",
+      "why": "",
+      "round": 4
+    },
+    {
+      "pair": "sz14.commander@sz14.S2",
+      "verdict": "supports",
+      "read_by": "main thread (web-reader)",
+      "main_thread": "「陈冬担任指令长」",
+      "action": "kept",
+      "why": "",
+      "round": 4
+    },
+    {
+      "pair": "sz14.docking@sz14.S2",
+      "verdict": "partial",
+      "read_by": "main thread (web-reader)",
+      "main_thread": "「按计划，神舟十四号飞船入轨后，将采用自主快速交会对接模式，对接于天和核心舱径向端口」",
+      "action": "kept",
+      "why": "计划，不是结果；结果由 S3 支持",
+      "round": 4
+    },
+    {
+      "pair": "sz14.docking@sz14.S3",
+      "verdict": "supports",
+      "read_by": "main thread (web-reader)",
+      "main_thread": "「神舟十四号载人飞船采用自主快速交会对接模式，经过6次自主变轨，于北京时间2022年6月5日17时42分，成功对接于天和核心舱径向端口」",
+      "action": "kept",
+      "why": "",
+      "round": 4
+    },
+    {
+      "pair": "program.wentian_launch_bjt@ms0916.M8",
+      "verdict": "supports",
+      "read_by": "main thread (web-reader)",
+      "main_thread": "「北京时间2022年7月24日14时22分，搭载问天实验舱的长征五号B遥三运载火箭，在我国文昌航天发射场准时点火发射」",
+      "action": "kept",
+      "why": "",
+      "round": 4
+    },
+    {
+      "pair": "program.tiangong1_launch_bjt@ms0916.M1",
+      "verdict": "partial",
+      "read_by": "main thread (web-reader)",
+      "main_thread": "「2011年9月29日：发射天宫一号目标飞行器」",
+      "action": "kept",
+      "why": "只有日期，没有 21:16；时刻由 M2 等支持",
+      "round": 4
+    },
+    {
+      "pair": "program.tiangong2_launch_bjt@ms0916.M1",
+      "verdict": "partial",
+      "read_by": "main thread (web-reader)",
+      "main_thread": "「2016年9月15日：发射天宫二号空间实验室」",
+      "action": "kept",
+      "why": "只有日期，没有 22:04",
+      "round": 4
+    },
+    {
+      "pair": "program.cz5b_maiden_bjt@ms0916.M1",
+      "verdict": "partial",
+      "read_by": "main thread (web-reader)",
+      "main_thread": "「2020年5月5日：长征五号B运载火箭首次飞行」",
+      "action": "kept",
+      "why": "只有日期，没有 18:00",
+      "round": 4
+    },
+    {
+      "pair": "program.tianhe_launch_bjt@ms0916.M1",
+      "verdict": "partial",
+      "read_by": "main thread (web-reader)",
+      "main_thread": "「2021年4月29日：发射空间站天和核心舱」",
+      "action": "kept",
+      "why": "只有日期，没有 11:23",
+      "round": 4
+    },
+    {
+      "pair": "program.wentian_launch_bjt@ms0916.M1",
+      "verdict": "partial",
+      "read_by": "main thread (web-reader)",
+      "main_thread": "「2022年7月24日：发射空间站问天实验舱」",
+      "action": "kept",
+      "why": "只有日期，没有 14:22；M8 给出时刻（p23）",
+      "round": 4
+    },
+    {
+      "pair": "sz10.headline@sz10.S9",
+      "verdict": "supports",
+      "read_by": "main thread (web-reader)",
+      "main_thread": "「6月20日，3名航天员成功开展我国首次太空授课任务，王亚平成为首位太空教师」",
+      "action": "kept",
+      "why": "",
+      "round": 4
+    },
+    {
+      "pair": "sz11.eva@sz11.S8",
+      "verdict": "supports",
+      "read_by": "main thread (web-reader)",
+      "main_thread": "神舟十一号条目只写「于10月19日，与天宫二号实现自动交会对接……11月18日，航天员安全返回」，没有出舱",
+      "action": "kept",
+      "why": "支持的是注释「任务总结（S4、S8）均未包含出舱活动」这一说法本身（未提及），不是正面证明无出舱",
+      "round": 4
+    },
+    {
+      "pair": "sz11.headline@sz11.S8",
+      "verdict": "supports",
+      "read_by": "main thread (web-reader)",
+      "main_thread": "「首次实现了我国航天员中期在轨驻留」",
+      "action": "kept",
+      "why": "",
+      "round": 4
+    },
+    {
+      "pair": "sz12.duration@sz12.S10",
+      "verdict": "partial",
+      "read_by": "main thread (web-reader)",
+      "main_thread": "「在空间站进行了为期3个月的驻留，于9月17日安全返回」",
+      "action": "kept",
+      "why": "页面是「3个月」，不是「90天」；同向不矛盾",
+      "round": 4
+    },
+    {
+      "pair": "sz13.duration@sz13.S15",
+      "verdict": "supports",
+      "read_by": "main thread (web-reader)",
+      "main_thread": "「创造了中国航天员最长连续在轨飞行183天的纪录」（神舟十三号条目：「在空间站进行了为期6个月的驻留，于2022年4月16日安全返回，创造了中国航天员连续在轨飞行时长新纪录」）",
+      "action": "kept",
+      "why": "",
+      "round": 4
+    },
+    {
+      "pair": "sz9.crew@sz9.S9",
+      "verdict": "supports",
+      "read_by": "main thread (web-reader)",
+      "main_thread": "「航天员景海鹏、刘旺、刘洋搭乘神舟九号飞船进入太空」",
+      "action": "kept",
+      "why": "",
+      "round": 4
+    },
+    {
+      "pair": "program.mengtian_launch_bjt@ms0916.M9",
+      "verdict": "supports",
+      "read_by": "main thread (web-reader)",
+      "main_thread": "「北京时间2022年10月31日15时37分，搭载空间站梦天实验舱的长征五号B遥四运载火箭，在我国文昌航天发射场准时点火发射」",
+      "action": "kept",
+      "why": "",
+      "round": 4
+    },
+    {
+      "pair": "program.t_shape_complete_bjt@ms0916.M10",
+      "verdict": "supports",
+      "read_by": "main thread (web-reader)",
+      "main_thread": "「北京时间2022年11月3日9时32分，空间站梦天实验舱顺利完成转位」；「梦天实验舱转位完成标志着中国空间站“T”字基本构型在轨组装完成」",
+      "action": "kept",
+      "why": "",
+      "round": 4
+    },
+    {
+      "pair": "sz14.eva@sz14.S6",
+      "verdict": "partial",
+      "read_by": "main thread (web-reader)",
+      "main_thread": "「北京时间2022年11月17日16时50分，经过约5.5小时的出舱活动……航天员陈冬、航天员蔡旭哲已安全返回空间站问天实验舱」",
+      "action": "kept",
+      "why": "只覆盖第三次出舱（陈冬、蔡旭哲约5.5小时）；按设计每篇一次",
+      "round": 4
+    },
+    {
+      "pair": "sz15.launch_bjt@sz15.S1",
+      "verdict": "partial",
+      "read_by": "main thread (web-reader)",
+      "main_thread": "「经总指挥部研究决定，瞄准北京时间11月29日23时08分发射神舟十五号载人飞船」",
+      "action": "kept",
+      "why": "发射前的计划时间；实际时刻由 S2 支持",
+      "round": 4
+    },
+    {
+      "pair": "sz15.rocket@sz15.S1",
+      "verdict": "supports",
+      "read_by": "main thread (web-reader)",
+      "main_thread": "「执行此次发射任务的长征二号F遥十五火箭即将开始推进剂加注」",
+      "action": "kept",
+      "why": "",
+      "round": 4
+    },
+    {
+      "pair": "sz15.crew@sz15.S1",
+      "verdict": "supports",
+      "read_by": "main thread (web-reader)",
+      "main_thread": "「飞行乘组由航天员费俊龙、邓清明和张陆组成」",
+      "action": "kept",
+      "why": "",
+      "round": 4
+    },
+    {
+      "pair": "sz15.commander@sz15.S1",
+      "verdict": "supports",
+      "read_by": "main thread (web-reader)",
+      "main_thread": "「费俊龙担任指令长」",
+      "action": "kept",
+      "why": "",
+      "round": 4
+    },
+    {
+      "pair": "sz15.docking@sz15.S1",
+      "verdict": "partial",
+      "read_by": "main thread (web-reader)",
+      "main_thread": "「按计划，神舟十五号载人飞船入轨后，将采用自主快速交会对接模式，对接于天和核心舱前向端口」",
+      "action": "kept",
+      "why": "计划；结果由 S3 支持",
+      "round": 4
+    },
+    {
+      "pair": "sz15.headline@sz15.S1",
+      "verdict": "partial",
+      "read_by": "main thread (web-reader)",
+      "main_thread": "「任务主要目的为：验证空间站支持乘组轮换能力，实现航天员乘组首次在轨轮换」",
+      "action": "kept",
+      "why": "这是发射前的任务目的，不是结果；S1 是这条事实唯一的来源",
+      "round": 4
+    },
+    {
+      "pair": "sz15.launch_bjt@sz15.S2",
+      "verdict": "supports",
+      "read_by": "main thread (web-reader)",
+      "main_thread": "「北京时间2022年11月29日23时08分，搭载神舟十五号载人飞船的长征二号F遥十五运载火箭在酒泉卫星发射中心点火发射」",
+      "action": "kept",
+      "why": "",
+      "round": 4
+    },
+    {
+      "pair": "sz15.launch_site@sz15.S2",
+      "verdict": "supports",
+      "read_by": "main thread (web-reader)",
+      "main_thread": "「长征二号F遥十五运载火箭在酒泉卫星发射中心点火发射」",
+      "action": "kept",
+      "why": "",
+      "round": 4
+    },
+    {
+      "pair": "sz15.rocket@sz15.S2",
+      "verdict": "supports",
+      "read_by": "main thread (web-reader)",
+      "main_thread": "「搭载神舟十五号载人飞船的长征二号F遥十五运载火箭」",
+      "action": "kept",
+      "why": "",
+      "round": 4
+    },
+    {
+      "pair": "sz15.docking@sz15.S3",
+      "verdict": "supports",
+      "read_by": "main thread (web-reader)",
+      "main_thread": "标题「……完成自主快速交会对接」；正文「于北京时间2022年11月30日5时42分，成功对接于空间站天和核心舱前向端口，整个对接过程历时约6.5小时」",
+      "action": "kept",
+      "why": "",
+      "round": 4
+    },
+    {
+      "pair": "sz14.eva@sz14.S7",
+      "verdict": "partial",
+      "read_by": "main thread (web-reader)",
+      "main_thread": "「3名航天员在轨驻留6个月期间，先后进行3次出舱活动」",
+      "action": "kept",
+      "why": "只有次数，没有每次的人员与时长",
+      "round": 4
+    },
+    {
+      "pair": "sz14.landing_bjt@sz14.S7",
+      "verdict": "supports",
+      "read_by": "main thread (web-reader)",
+      "main_thread": "「北京时间2022年12月4日20时09分，神舟十四号载人飞船返回舱在东风着陆场成功着陆」",
+      "action": "kept",
+      "why": "",
+      "round": 4
+    },
+    {
+      "pair": "sz14.duration@sz14.S7",
+      "verdict": "partial",
+      "read_by": "main thread (web-reader)",
+      "main_thread": "「3名航天员在轨驻留6个月期间」",
+      "action": "kept",
+      "why": "页面是「6个月」，不是「183天」；同向不矛盾",
+      "round": 4
+    },
+    {
+      "pair": "sz15.eva@sz15.S10",
+      "verdict": "partial",
+      "read_by": "main thread (web-reader)",
+      "main_thread": "「北京时间2023年2月10日00时16分，经过约7小时的出舱活动……航天员费俊龙、航天员张陆已安全返回问天实验舱」",
+      "action": "kept",
+      "why": "只覆盖第一次出舱；按设计每篇一次",
+      "round": 4
+    },
+    {
+      "pair": "program.station_built@ms0916.M12",
+      "verdict": "supports",
+      "read_by": "main thread (web-reader)",
+      "main_thread": "「2022年12月31日，国家主席习近平在新年贺词中向全世界郑重宣布，“中国空间站全面建成”」",
+      "action": "kept",
+      "why": "",
+      "round": 4
+    },
+    {
+      "pair": "sz15.eva@sz15.S13",
+      "verdict": "partial",
+      "read_by": "main thread (web-reader)",
+      "main_thread": "「北京时间2023年3月30日，神舟十五号航天员乘组进行了第三次出舱活动……两名出舱航天员费俊龙、张陆圆满完成全部既定工作」",
+      "action": "kept",
+      "why": "只覆盖第三次出舱",
+      "round": 4
+    },
+    {
+      "pair": "sz15.eva@sz15.S14",
+      "verdict": "partial",
+      "read_by": "main thread (web-reader)",
+      "main_thread": "「北京时间2023年4月15日，神舟十五号航天员乘组进行了第四次出舱活动……两名出舱航天员费俊龙、张陆圆满完成全部既定工作」；「截至目前，神舟十五号航天员乘组已完成四次出舱活动」",
+      "action": "kept",
+      "why": "支持「4次」和第四次的两人；没说四次都是这两人（合 S10、S13 等才完整）",
+      "round": 4
+    },
+    {
+      "pair": "sz16.launch_bjt@sz16.S1",
+      "verdict": "partial",
+      "read_by": "main thread (web-reader)",
+      "main_thread": "「经总指挥部研究决定，瞄准北京时间5月30日9时31分发射神舟十六号载人飞船」",
+      "action": "kept",
+      "why": "发射前的计划时间；实际时刻由 S2 支持",
+      "round": 4
+    },
+    {
+      "pair": "sz16.rocket@sz16.S1",
+      "verdict": "supports",
+      "read_by": "main thread (web-reader)",
+      "main_thread": "「执行此次发射任务的长征二号F遥十六火箭即将开始推进剂加注」",
+      "action": "kept",
+      "why": "",
+      "round": 4
+    },
+    {
+      "pair": "sz16.crew@sz16.S1",
+      "verdict": "supports",
+      "read_by": "main thread (web-reader)",
+      "main_thread": "「飞行乘组由航天员景海鹏、朱杨柱和桂海潮组成，景海鹏担任指令长」",
+      "action": "kept",
+      "why": "",
+      "round": 4
+    },
+    {
+      "pair": "sz16.docking@sz16.S1",
+      "verdict": "partial",
+      "read_by": "main thread (web-reader)",
+      "main_thread": "「按计划，神舟十六号载人飞船入轨后，将采用自主快速交会对接模式，对接于天和核心舱径向端口」",
+      "action": "kept",
+      "why": "计划；结果由 S3 支持",
+      "round": 4
+    },
+    {
+      "pair": "sz16.headline@sz16.S1",
+      "verdict": "supports",
+      "read_by": "main thread (web-reader)",
+      "main_thread": "「二是“新”，第三批航天员首次执行飞行任务，也是航天飞行工程师和载荷专家的首次飞行」",
+      "action": "kept",
+      "why": "发射前的表述，但说的是乘组构成，不是待发生的事件",
+      "round": 4
+    },
+    {
+      "pair": "sz16.launch_bjt@sz16.S2",
+      "verdict": "supports",
+      "read_by": "main thread (web-reader)",
+      "main_thread": "「北京时间2023年5月30日9时31分，搭载神舟十六号载人飞船的长征二号F遥十六运载火箭在酒泉卫星发射中心点火发射」",
+      "action": "kept",
+      "why": "",
+      "round": 4
+    },
+    {
+      "pair": "sz16.launch_site@sz16.S2",
+      "verdict": "supports",
+      "read_by": "main thread (web-reader)",
+      "main_thread": "「长征二号F遥十六运载火箭在酒泉卫星发射中心点火发射」",
+      "action": "kept",
+      "why": "",
+      "round": 4
+    },
+    {
+      "pair": "sz16.rocket@sz16.S2",
+      "verdict": "supports",
+      "read_by": "main thread (web-reader)",
+      "main_thread": "「搭载神舟十六号载人飞船的长征二号F遥十六运载火箭」",
+      "action": "kept",
+      "why": "",
+      "round": 4
+    },
+    {
+      "pair": "sz16.docking@sz16.S3",
+      "verdict": "supports",
+      "read_by": "main thread (web-reader)",
+      "main_thread": "标题「……完成自主快速交会对接」；正文「于北京时间2023年5月30日16时29分，成功对接于空间站天和核心舱径向端口」",
+      "action": "kept",
+      "why": "",
+      "round": 4
+    },
+    {
+      "pair": "sz15.eva@sz15.S6",
+      "verdict": "partial",
+      "read_by": "main thread (web-reader)",
+      "main_thread": "「3名航天员在轨驻留期间……进行了4次出舱活动」",
+      "action": "kept",
+      "why": "只有次数，没有出舱人员",
+      "round": 4
+    },
+    {
+      "pair": "sz15.landing_bjt@sz15.S6",
+      "verdict": "supports",
+      "read_by": "main thread (web-reader)",
+      "main_thread": "「北京时间2023年6月4日6时33分，神舟十五号载人飞船返回舱在东风着陆场成功着陆」",
+      "action": "kept",
+      "why": "",
+      "round": 4
+    },
+    {
+      "pair": "sz16.eva@sz16.S6",
+      "verdict": "partial",
+      "read_by": "main thread (web-reader)",
+      "main_thread": "「北京时间2023年7月20日21时40分，经过约8小时的出舱活动……航天员景海鹏、朱杨柱已安全返回空间站问天实验舱」",
+      "action": "kept",
+      "why": "支持人员与时长；「1次」这一总数要靠 S5 的任务总结",
+      "round": 4
+    },
+    {
+      "pair": "sz11.duration@sz11.S10",
+      "verdict": "supports",
+      "read_by": "main thread (web-reader)",
+      "main_thread": "「第三次执行任务的景海鹏和比自己小一轮的陈冬携手飞天，两名航天员顺利完成33天中期驻留」",
+      "action": "kept",
+      "why": "",
+      "round": 4
+    },
+    {
+      "pair": "sz12.headline@sz12.S15",
+      "verdict": "supports",
+      "read_by": "main thread (web-reader)",
+      "main_thread": "「航天员聂海胜、刘伯明、汤洪波进驻天和核心舱，成为入住中国空间站的首批航天员」",
+      "action": "kept",
+      "why": "措辞不同，意思一致",
+      "round": 4
+    },
+    {
+      "pair": "sz16.eva@sz16.S5",
+      "verdict": "partial",
+      "read_by": "main thread (web-reader)",
+      "main_thread": "「3名航天员在轨驻留154天，期间进行了1次出舱活动」",
+      "action": "kept",
+      "why": "只有次数；人员与时长由 S6 支持",
+      "round": 4
+    },
+    {
+      "pair": "sz16.landing_bjt@sz16.S5",
+      "verdict": "supports",
+      "read_by": "main thread (web-reader)",
+      "main_thread": "「北京时间2023年10月31日8时11分，神舟十六号载人飞船返回舱在东风着陆场成功着陆」",
+      "action": "kept",
+      "why": "",
+      "round": 4
+    },
+    {
+      "pair": "sz16.duration@sz16.S5",
+      "verdict": "supports",
+      "read_by": "main thread (web-reader)",
+      "main_thread": "「3名航天员在轨驻留154天」",
+      "action": "kept",
+      "why": "",
+      "round": 4
+    },
+    {
+      "pair": "sz12.launch_bjt@sz12.S1",
+      "verdict": "supports",
+      "read_by": "main thread (web-reader)",
+      "main_thread": "「北京时间2021年6月17日9时22分，搭载神舟十二号载人飞船的长征二号F遥十二运载火箭，在酒泉卫星发射中心点火发射」",
+      "action": "kept",
+      "why": "",
+      "round": 4
+    },
+    {
+      "pair": "sz12.launch_site@sz12.S1",
+      "verdict": "supports",
+      "read_by": "main thread (web-reader)",
+      "main_thread": "「在酒泉卫星发射中心点火发射」",
+      "action": "kept",
+      "why": "",
+      "round": 4
+    },
+    {
+      "pair": "sz12.rocket@sz12.S1",
+      "verdict": "supports",
+      "read_by": "main thread (web-reader)",
+      "main_thread": "「长征二号F遥十二运载火箭」",
+      "action": "kept",
+      "why": "",
+      "round": 4
+    },
+    {
+      "pair": "sz12.eva@sz12.S5",
+      "verdict": "partial",
+      "read_by": "main thread (web-reader)",
+      "main_thread": "「北京时间2021年7月4日14点57分，经过约7小时的出舱活动……航天员刘伯明、汤洪波安全返回天和核心舱」",
+      "action": "kept",
+      "why": "只覆盖第一次出舱；第二次由 S6 支持",
+      "round": 4
+    },
+    {
+      "pair": "sz12.docking@sz12.S7",
+      "verdict": "no",
+      "read_by": "main thread (web-reader)",
+      "main_thread": "全文只有撤离：「北京时间2021年9月16日8时56分，神舟十二号载人飞船与空间站天和核心舱成功实施分离」",
+      "action": "uncited",
+      "why": "该页是神舟十二号撤离空间站组合体的报道，只写「与空间站天和核心舱成功实施分离」，没有对接端口，也没有对接方式；这条事实的 S3、S4 原文都写有「采用自主快速交会对接模式成功对接于天和核心舱前向端口」",
+      "round": 4
+    },
+    {
+      "pair": "sz12.duration@sz12.S7",
+      "verdict": "supports",
+      "read_by": "main thread (web-reader)",
+      "main_thread": "「截至目前，神舟十二号航天员乘组已在空间站组合体工作生活了90天」",
+      "action": "kept",
+      "why": "",
+      "round": 4
+    },
+    {
+      "pair": "sz12.docking@sz12.S8",
+      "verdict": "no",
+      "read_by": "main thread (web-reader)",
+      "main_thread": "全文只有撤离后的试验：「于北京时间2021年9月16日13时38分，与空间站组合体完成绕飞及径向交会试验，成功验证了径向交会技术」",
+      "action": "uncited",
+      "why": "该页报道的是撤离以后的「绕飞及径向交会试验」，不是 6 月 17 日在前向端口的自主快速交会对接；S3、S4 原文都写有「采用自主快速交会对接模式成功对接于天和核心舱前向端口」",
+      "round": 4
+    },
+    {
+      "pair": "sz12.landing_bjt@sz12.S9",
+      "verdict": "supports",
+      "read_by": "main thread (web-reader)",
+      "main_thread": "「北京时间2021年9月17日13时34分，神舟十二号载人飞船返回舱在东风着陆场成功着陆」",
+      "action": "kept",
+      "why": "",
+      "round": 4
+    },
+    {
+      "pair": "sz12.duration@sz12.S9",
+      "verdict": "partial",
+      "read_by": "main thread (web-reader)",
+      "main_thread": "「3名航天员进驻核心舱，进行了为期3个月的驻留」",
+      "action": "kept",
+      "why": "页面是「3个月」，不是「90天」；同向不矛盾（「90天」由 S7 支持）",
+      "round": 4
+    },
+    {
+      "pair": "program.tiangong2_launch_bjt@ms0916.M5",
+      "verdict": "partial",
+      "read_by": "main thread (web-reader)",
+      "main_thread": "「天宫二号空间实验室自2016年9月15日发射入轨以来」",
+      "action": "kept",
+      "why": "只有日期，没有 22:04",
+      "round": 4
+    },
+    {
+      "pair": "sz13.crew@sz13.S14",
+      "verdict": "supports",
+      "read_by": "main thread (web-reader)",
+      "main_thread": "「飞行乘组由航天员翟志刚、王亚平和叶光富组成」",
+      "action": "kept",
+      "why": "",
+      "round": 4
+    },
+    {
+      "pair": "sz13.commander@sz13.S14",
+      "verdict": "supports",
+      "read_by": "main thread (web-reader)",
+      "main_thread": "「翟志刚担任指令长」",
+      "action": "kept",
+      "why": "",
+      "round": 4
+    },
+    {
+      "pair": "sz13.rocket@sz13.S2",
+      "verdict": "supports",
+      "read_by": "main thread (web-reader)",
+      "main_thread": "「执行此次发射任务的长征二号F 遥十三火箭正在加注推进剂」",
+      "action": "kept",
+      "why": "原文「F」后有一个空格",
+      "round": 4
+    },
+    {
+      "pair": "sz13.crew@sz13.S2",
+      "verdict": "supports",
+      "read_by": "main thread (web-reader)",
+      "main_thread": "「飞行乘组由航天员翟志刚、王亚平和叶光富组成」",
+      "action": "kept",
+      "why": "",
+      "round": 4
+    },
+    {
+      "pair": "sz13.commander@sz13.S2",
+      "verdict": "supports",
+      "read_by": "main thread (web-reader)",
+      "main_thread": "「翟志刚担任指令长」",
+      "action": "kept",
+      "why": "",
+      "round": 4
+    },
+    {
+      "pair": "sz13.docking@sz13.S2",
+      "verdict": "partial",
+      "read_by": "main thread (web-reader)",
+      "main_thread": "「按计划，神舟十三号飞船入轨后，将采用自主快速交会对接模式，对接于天和核心舱径向端口」",
+      "action": "kept",
+      "why": "计划；结果由 S3 支持",
+      "round": 4
+    },
+    {
+      "pair": "sz13.headline@sz13.S2",
+      "verdict": "no",
+      "read_by": "main thread (web-reader)",
+      "main_thread": "发射前的发布会，只有计划：「三是航天员将首次在轨驻留6个月」",
+      "action": "uncited",
+      "why": "该页是发射前的新闻发布会，只有计划「三是航天员将首次在轨驻留6个月」，没有「创造了中国航天员连续在轨飞行时间的最长纪录」；这句出自 S13，原文逐字写有",
+      "round": 4
+    },
+    {
+      "pair": "sz13.launch_bjt@sz13.S1",
+      "verdict": "supports",
+      "read_by": "main thread (web-reader)",
+      "main_thread": "「北京时间2021年10月16日0时23分，搭载神舟十三号载人飞船的长征二号F遥十三运载火箭，在酒泉卫星发射中心按照预定时间精准点火发射」",
+      "action": "kept",
+      "why": "",
+      "round": 4
+    },
+    {
+      "pair": "sz13.launch_site@sz13.S1",
+      "verdict": "supports",
+      "read_by": "main thread (web-reader)",
+      "main_thread": "「在酒泉卫星发射中心按照预定时间精准点火发射」",
+      "action": "kept",
+      "why": "",
+      "round": 4
+    },
+    {
+      "pair": "sz13.rocket@sz13.S1",
+      "verdict": "supports",
+      "read_by": "main thread (web-reader)",
+      "main_thread": "「长征二号F遥十三运载火箭」",
+      "action": "kept",
+      "why": "",
+      "round": 4
+    },
+    {
+      "pair": "sz13.eva@sz13.S5",
+      "verdict": "partial",
+      "read_by": "main thread (web-reader)",
+      "main_thread": "「北京时间2021年11月8日1时16分，经过约6.5小时的出舱活动……航天员翟志刚、航天员王亚平安全返回天和核心舱」",
+      "action": "kept",
+      "why": "只覆盖第一次出舱",
+      "round": 4
+    },
+    {
+      "pair": "sz9.rocket@sz9.S2",
+      "verdict": "supports",
+      "read_by": "main thread (web-reader)",
+      "main_thread": "「执行此次发射任务的长征二号F 遥九火箭将开始加注推进剂」",
+      "action": "kept",
+      "why": "",
+      "round": 4
+    },
+    {
+      "pair": "sz9.crew@sz9.S2",
+      "verdict": "supports",
+      "read_by": "main thread (web-reader)",
+      "main_thread": "「飞行乘组由男航天员景海鹏、刘旺和女航天员刘洋组成」",
+      "action": "kept",
+      "why": "",
+      "round": 4
+    },
+    {
+      "pair": "sz9.commander@sz9.S2",
+      "verdict": "supports",
+      "read_by": "main thread (web-reader)",
+      "main_thread": "「景海鹏担任指令长」",
+      "action": "kept",
+      "why": "",
+      "round": 4
+    },
+    {
+      "pair": "sz9.eva@sz9.S2",
+      "verdict": "supports",
+      "read_by": "main thread (web-reader)",
+      "main_thread": "任务目的只有「与天宫一号目标飞行器先后进行一次自动和一次航天员手控交会对接……首次实现地面向在轨飞行器进行人员和物资的往返运输与补给」等，没有出舱",
+      "action": "kept",
+      "why": "支持的是「官方任务目的不含出舱」这一说法（未提及），不是正面证明",
+      "round": 4
+    },
+    {
+      "pair": "sz11.launch_bjt@sz11.S2",
+      "verdict": "partial",
+      "read_by": "main thread (web-reader)",
+      "main_thread": "「经任务总指挥部研究决定，瞄准10月17日07时30分发射神舟十一号载人飞船」",
+      "action": "kept",
+      "why": "发射前的计划时间",
+      "round": 4
+    },
+    {
+      "pair": "sz11.rocket@sz11.S2",
+      "verdict": "supports",
+      "read_by": "main thread (web-reader)",
+      "main_thread": "「执行此次发射任务的长征二号F 遥十一火箭将加注推进剂」",
+      "action": "kept",
+      "why": "",
+      "round": 4
+    },
+    {
+      "pair": "sz11.crew@sz11.S2",
+      "verdict": "supports",
+      "read_by": "main thread (web-reader)",
+      "main_thread": "「飞行乘组由航天员景海鹏和陈冬组成」",
+      "action": "kept",
+      "why": "",
+      "round": 4
+    },
+    {
+      "pair": "sz11.commander@sz11.S2",
+      "verdict": "supports",
+      "read_by": "main thread (web-reader)",
+      "main_thread": "「景海鹏担任指令长」",
+      "action": "kept",
+      "why": "",
+      "round": 4
+    },
+    {
+      "pair": "sz11.eva@sz11.S2",
+      "verdict": "supports",
+      "read_by": "main thread (web-reader)",
+      "main_thread": "任务目的三条（运输服务与交会对接、组合体中期驻留、航天医学与空间科学实验及在轨维修等技术试验和科普），没有出舱",
+      "action": "kept",
+      "why": "支持注释「官方任务目的（S2）……均未包含出舱活动」这一说法本身",
+      "round": 4
+    },
+    {
+      "pair": "sz10.rocket@sz10.S2",
+      "verdict": "supports",
+      "read_by": "main thread (web-reader)",
+      "main_thread": "「执行此次发射任务的长征二号F遥十火箭将开始加注推进剂」",
+      "action": "kept",
+      "why": "",
+      "round": 4
+    },
+    {
+      "pair": "sz10.crew@sz10.S2",
+      "verdict": "supports",
+      "read_by": "main thread (web-reader)",
+      "main_thread": "「飞行乘组由男航天员聂海胜、张晓光和女航天员王亚平组成」",
+      "action": "kept",
+      "why": "",
+      "round": 4
+    },
+    {
+      "pair": "sz10.commander@sz10.S2",
+      "verdict": "supports",
+      "read_by": "main thread (web-reader)",
+      "main_thread": "「聂海胜担任指令长」",
+      "action": "kept",
+      "why": "",
+      "round": 4
+    },
+    {
+      "pair": "sz10.docking@sz10.S2",
+      "verdict": "partial",
+      "read_by": "main thread (web-reader)",
+      "main_thread": "「飞船入轨后，将按照预定程序，先后与天宫一号进行1次自动交会对接和1次航天员手控交会对接」",
+      "action": "kept",
+      "why": "计划；没写由聂海胜操作（S6 支持）",
+      "round": 4
+    },
+    {
+      "pair": "sz10.eva@sz10.S2",
+      "verdict": "supports",
+      "read_by": "main thread (web-reader)",
+      "main_thread": "任务目的四条（运输服务与交会对接、组合体保障能力、空间科学实验与在轨维修及首次太空授课、系统考核），没有出舱",
+      "action": "kept",
+      "why": "支持注释「第一场新闻发布会所列任务目的不含出舱活动」这一说法本身",
+      "round": 4
+    },
+    {
+      "pair": "sz10.duration@sz10.S2",
+      "verdict": "partial",
+      "read_by": "main thread (web-reader)",
+      "main_thread": "「本次任务飞船计划在轨飞行15天」",
+      "action": "kept",
+      "why": "发射前的计划，注释已写明；结果由 S7 支持",
+      "round": 4
+    },
+    {
+      "pair": "program.tiangong1_launch_bjt@ms0916.M2",
+      "verdict": "supports",
+      "read_by": "main thread (web-reader)",
+      "main_thread": "「2011年9月29日21时16分03秒，天宫一号目标飞行器从酒泉卫星发射中心升空」",
+      "action": "kept",
+      "why": "",
+      "round": 4
+    },
+    {
+      "pair": "sz10.crew@sz10.S8",
+      "verdict": "supports",
+      "read_by": "main thread (web-reader)",
+      "main_thread": "「航天员聂海胜、张晓光、王亚平顺利出舱，身体状况良好」",
+      "action": "kept",
+      "why": "",
+      "round": 4
+    },
+    {
+      "pair": "sz10.landing_bjt@sz10.S8",
+      "verdict": "supports",
+      "read_by": "main thread (web-reader)",
+      "main_thread": "「6月26日8时07分，神舟十号飞船成功降落于内蒙古四子王旗主着陆场预定区域」",
+      "action": "kept",
+      "why": "",
+      "round": 4
+    },
+    {
+      "pair": "sz10.story@sz10.S8",
+      "verdict": "partial",
+      "read_by": "main thread (web-reader)",
+      "main_thread": "「为了实现飞天梦，我国首批航天员之一的张晓光整整等待了15年」",
+      "action": "kept",
+      "why": "支持「首批航天员」「等待15年」；没有 1998 年和「从神舟五号到神舟九号」（看 S11）",
+      "round": 4
+    },
+    {
+      "pair": "sz9.launch_bjt@sz9.S8",
+      "verdict": "supports",
+      "read_by": "main thread (web-reader)",
+      "main_thread": "「从 6 月 16 日 18 时 37 分发射升空到 6 月 29 日 10 时许安全返回」",
+      "action": "kept",
+      "why": "",
+      "round": 4
+    },
+    {
+      "pair": "sz9.rocket@sz9.S8",
+      "verdict": "supports",
+      "read_by": "main thread (web-reader)",
+      "main_thread": "「18 时 37 分，长征二号 F 遥九火箭喷射出巨大的橘红色火焰」",
+      "action": "kept",
+      "why": "原文数字与字母两侧有空格",
+      "round": 4
+    },
+    {
+      "pair": "sz9.docking@sz9.S8",
+      "verdict": "supports",
+      "read_by": "main thread (web-reader)",
+      "main_thread": "自动：「14时07分许，神九与天宫一号对接环接触……神九和天宫一号实现刚性连接」；手控：「航天员刘旺一边控制手柄……12时55分，神舟九号与天宫一号再次紧紧相拥」",
+      "action": "kept",
+      "why": "",
+      "round": 4
+    },
+    {
+      "pair": "sz9.landing_bjt@sz9.S8",
+      "verdict": "supports",
+      "read_by": "main thread (web-reader)",
+      "main_thread": "「29日10时03分，在穿越稠密的大气层后，闪着金光的神舟九号返回舱……降落在青青的内蒙古四子王旗草原上」",
+      "action": "kept",
+      "why": "",
+      "round": 4
+    },
+    {
+      "pair": "sz9.duration@sz9.S8",
+      "verdict": "supports",
+      "read_by": "main thread (web-reader)",
+      "main_thread": "「在这 13 天的时间内，中国航天创造了 6 项新记录」",
+      "action": "kept",
+      "why": "",
+      "round": 4
+    },
+    {
+      "pair": "sz9.story@sz9.S8",
+      "verdict": "partial",
+      "read_by": "main thread (web-reader)",
+      "main_thread": "「地面超过1500次的训练，让他神态自若」；「完美完成了太空“飞线穿针”」",
+      "action": "kept",
+      "why": "支持刘旺训练 1500 次以上；「百米穿针」出自景海鹏，在 S3（p18），本页写的是「飞线穿针」",
+      "round": 4
+    },
+    {
+      "pair": "sz12.launch_bjt@sz12.S2",
+      "verdict": "partial",
+      "read_by": "main thread (web-reader)",
+      "main_thread": "「神舟十二号载人飞船将于6月17日9时22分发射」",
+      "action": "kept",
+      "why": "发射前一天宣布的计划时间，不是发射后的报道",
+      "round": 4
+    },
+    {
+      "pair": "sz12.rocket@sz12.S2",
+      "verdict": "supports",
+      "read_by": "main thread (web-reader)",
+      "main_thread": "「执行此次发射任务的长征二号F遥十二火箭将于16日上午进行推进剂加注」",
+      "action": "kept",
+      "why": "",
+      "round": 4
+    },
+    {
+      "pair": "sz12.crew@sz12.S2",
+      "verdict": "supports",
+      "read_by": "main thread (web-reader)",
+      "main_thread": "「飞行乘组由航天员聂海胜、刘伯明和汤洪波三人组成」",
+      "action": "kept",
+      "why": "",
+      "round": 4
+    },
+    {
+      "pair": "sz12.commander@sz12.S2",
+      "verdict": "supports",
+      "read_by": "main thread (web-reader)",
+      "main_thread": "「聂海胜担任指令长」",
+      "action": "kept",
+      "why": "",
+      "round": 4
+    },
+    {
+      "pair": "sz12.docking@sz12.S3",
+      "verdict": "supports",
+      "read_by": "main thread (web-reader)",
+      "main_thread": "「于北京时间2021年6月17日15时54分，采用自主快速交会对接模式成功对接于天和核心舱前向端口」",
+      "action": "kept",
+      "why": "",
+      "round": 4
+    },
+    {
+      "pair": "sz10.docking@sz10.S4",
+      "verdict": "partial",
+      "read_by": "main thread (web-reader)",
+      "main_thread": "「在航天员聂海胜的精准操控和张晓光、王亚平的密切配合下，天宫一号目标飞行器与神舟十号飞船成功实现手控交会对接」",
+      "action": "kept",
+      "why": "只写手控对接（聂海胜操作）；自动对接在 S3（p20）",
+      "round": 4
+    },
+    {
+      "pair": "sz13.eva@sz13.S8",
+      "verdict": "partial",
+      "read_by": "main thread (web-reader)",
+      "main_thread": "「12月27日00时55分，经过约6小时，神舟十三号航天员乘组圆满完成第二次出舱全部既定任务，航天员翟志刚、航天员叶光富安全返回天和核心舱」",
+      "action": "kept",
+      "why": "只写第二次出舱",
+      "round": 4
+    },
+    {
+      "pair": "sz14.launch_bjt@sz14.S1",
+      "verdict": "supports",
+      "read_by": "main thread (web-reader)",
+      "main_thread": "「北京时间2022年6月5日10时44分，搭载神舟十四号载人飞船的长征二号F遥十四运载火箭在酒泉卫星发射中心点火发射」",
+      "action": "kept",
+      "why": "",
+      "round": 4
+    },
+    {
+      "pair": "sz14.launch_site@sz14.S1",
+      "verdict": "supports",
+      "read_by": "main thread (web-reader)",
+      "main_thread": "「在酒泉卫星发射中心点火发射」",
+      "action": "kept",
+      "why": "",
+      "round": 4
+    },
+    {
+      "pair": "sz14.rocket@sz14.S1",
+      "verdict": "supports",
+      "read_by": "main thread (web-reader)",
+      "main_thread": "「长征二号F遥十四运载火箭」",
+      "action": "kept",
+      "why": "",
+      "round": 4
+    },
+    {
+      "pair": "sz12.story@sz12.S12",
+      "verdict": "supports",
+      "read_by": "main thread (curl)",
+      "main_thread": "「是东风着陆场由备份着陆场变为主场后，执行的首次航天员搜救任务」「地处巴丹吉林沙漠和戈壁带，有戈壁、沙漠、山地、盐碱地、梭梭林地、湿地、水域等地形地貌」",
+      "action": "kept",
+      "why": "",
+      "round": 4
+    },
+    {
+      "pair": "sz13.landing_bjt@sz13.S11",
+      "verdict": "supports",
+      "read_by": "main thread (curl)",
+      "main_thread": "「北京时间2022年4月16日9时56分，神舟十三号载人飞船返回舱在东风着陆场成功着陆」",
+      "action": "kept",
+      "why": "",
+      "round": 4
+    },
+    {
+      "pair": "sz13.duration@sz13.S11",
+      "verdict": "partial",
+      "read_by": "main thread (curl)",
+      "main_thread": "「3名航天员进驻核心舱，进行了为期6个月的驻留」",
+      "action": "kept",
+      "why": "页面是「6个月」，不是「183天」；同向不矛盾（与 p24、p47 的「3个月」对「90天」同样处理；missions.json 的注释也写「官方亦表述为「为期6个月的驻留」」）",
+      "round": 4
+    },
+    {
+      "pair": "sz14.eva@sz14.S4",
+      "verdict": "partial",
+      "read_by": "main thread (curl)",
+      "main_thread": "「9月2日0时33分，经过约6小时的出舱活动……陈冬、刘洋已安全返回问天实验舱」",
+      "action": "kept",
+      "why": "只写第一次出舱（陈冬、刘洋约6小时）",
+      "round": 4
+    },
+    {
+      "pair": "sz16.crew@sz16.S10",
+      "verdict": "supports",
+      "read_by": "main thread (curl)",
+      "main_thread": "「神舟十六号航天员乘组由指令长景海鹏、航天飞行工程师朱杨柱、载荷专家桂海潮3名航天员组成」",
+      "action": "kept",
+      "why": "",
+      "round": 4
+    },
+    {
+      "pair": "sz16.commander@sz16.S10",
+      "verdict": "supports",
+      "read_by": "main thread (curl)",
+      "main_thread": "「指令长景海鹏」",
+      "action": "kept",
+      "why": "",
+      "round": 4
+    },
+    {
+      "pair": "sz16.headline@sz16.S10",
+      "verdict": "supports",
+      "read_by": "main thread (curl)",
+      "main_thread": "「也是我国航天员队伍“新成员”——航天飞行工程师和载荷专家的“首秀”」",
+      "action": "kept",
+      "why": "",
+      "round": 4
+    },
+    {
+      "pair": "sz15.duration@sz15.S7",
+      "verdict": "supports",
+      "read_by": "main thread (curl)",
+      "main_thread": "「在中国空间站出差186天的航天员费俊龙、邓清明、张陆即将踏上回家之路」",
+      "action": "kept",
+      "why": "",
+      "round": 4
+    },
+    {
+      "pair": "sz14.eva@sz14.S5",
+      "verdict": "partial",
+      "read_by": "main thread (curl)",
+      "main_thread": "「9月17日17时47分，经过约5小时的出舱活动，神舟十四号航天员陈冬、刘洋、蔡旭哲密切协同，完成出舱活动期间全部既定任务，航天员陈冬、航天员蔡旭哲……」",
+      "action": "kept",
+      "why": "只写第二次出舱（陈冬、蔡旭哲约5小时）",
+      "round": 4
+    },
+    {
+      "pair": "sz13.docking@sz13.S3",
+      "verdict": "supports",
+      "read_by": "main thread (curl)",
+      "main_thread": "「于北京时间2021年10月16日6时56分，采用自主快速交会对接模式成功对接于天和核心舱径向端口」",
+      "action": "kept",
+      "why": "",
+      "round": 4
+    },
+    {
+      "pair": "sz13.story@sz13.S4",
+      "verdict": "supports",
+      "read_by": "main thread (curl)",
+      "main_thread": "「与轴向对接相比，径向交会对接难度更大」「径向交会没有稳定的中途停泊点」「飞船需由平飞转竖飞，大范围的姿态机动，对“眼睛”提出了更高要求」「神舟载人飞船配有敏感器，如同飞船的眼睛」",
+      "action": "kept",
+      "why": "",
+      "round": 4
+    },
+    {
+      "pair": "sz16.crew@sz16.S11",
+      "verdict": "supports",
+      "read_by": "main thread (curl)",
+      "main_thread": "「神舟十六号航天员乘组正式亮相：指令长景海鹏、航天飞行工程师朱杨柱、载荷专家桂海潮」",
+      "action": "kept",
+      "why": "",
+      "round": 4
+    },
+    {
+      "pair": "sz16.headline@sz16.S11",
+      "verdict": "supports",
+      "read_by": "main thread (curl)",
+      "main_thread": "「也是我国航天飞行工程师和载荷专家的首次太空飞行」",
+      "action": "kept",
+      "why": "",
+      "round": 4
+    },
+    {
+      "pair": "sz16.story@sz16.S11",
+      "verdict": "supports",
+      "read_by": "main thread (curl)",
+      "main_thread": "「航天飞行工程师和载荷专家选拔标准是6G的过载，但入队后所有人的训练标准都要达到8G」「第一次训练，桂海潮……他对自己的表现极不满意」",
+      "action": "kept",
+      "why": "",
+      "round": 4
+    },
+    {
+      "pair": "sz13.eva@sz13.S6",
+      "verdict": "partial",
+      "read_by": "main thread (curl)",
+      "main_thread": "「北京时间11月8日1时16分，经过约6.5小时的出舱活动……航天员翟志刚、王亚平安全返回天和核心舱」",
+      "action": "kept",
+      "why": "只写第一次出舱",
+      "round": 4
+    },
+    {
+      "pair": "sz13.eva@sz13.S7",
+      "verdict": "partial",
+      "read_by": "main thread (curl)",
+      "main_thread": "「航天员叶光富于18时50分、航天员翟志刚于19时37分……先后从天和核心舱节点舱成功出舱」",
+      "action": "kept",
+      "why": "出舱进行中发的消息，只支持第二次出舱的人员；全文没有「小时」，「约6小时」靠同一事实的其他出处",
+      "round": 4
+    },
+    {
+      "pair": "sz14.eva@sz14.S8",
+      "verdict": "partial",
+      "read_by": "main thread (curl)",
+      "main_thread": "「创造了一次飞行任务3次出舱的纪录」",
+      "action": "kept",
+      "why": "支持次数；每次的人员和时长靠 S4–S7",
+      "round": 4
+    },
+    {
+      "pair": "sz14.duration@sz14.S8",
+      "verdict": "supports",
+      "read_by": "main thread (curl)",
+      "main_thread": "「细数神舟十四号乘组在轨工作生活的183天」",
+      "action": "kept",
+      "why": "",
+      "round": 4
+    },
+    {
+      "pair": "sz14.headline@sz14.S8",
+      "verdict": "supports",
+      "read_by": "main thread (curl)",
+      "main_thread": "「航天员乘组首次进入问天、梦天实验舱，开启中国人太空“三居室”时代」",
+      "action": "kept",
+      "why": "",
+      "round": 4
+    },
+    {
+      "pair": "sz14.story@sz14.S8",
+      "verdict": "supports",
+      "read_by": "main thread (curl)",
+      "main_thread": "「首次实现两个20吨级的航天器在轨交会对接」「就如同要把一辆大体积房车停到一个小车位里。”航天科技集团五院问天实验舱GNC分系统副主任设计师宋晓光形象地说」",
+      "action": "kept",
+      "why": "",
+      "round": 4
+    },
+    {
+      "pair": "sz11.story@sz11.S11",
+      "verdict": "supports",
+      "read_by": "main thread (curl)",
+      "main_thread": "「在进行太空跑台束缚系统验证试验时，数次操作都宣告失败。但景海鹏没有轻言放弃，和陈冬反复琢磨、认真体会，经过多次尝试，终于实现了在太空中奔跑」",
+      "action": "kept",
+      "why": "",
+      "round": 4
+    },
+    {
+      "pair": "sz13.duration@sz13.S13",
+      "verdict": "supports",
+      "read_by": "main thread (curl)",
+      "main_thread": "「神舟十三号乘组共在轨飞行183天」",
+      "action": "kept",
+      "why": "",
+      "round": 4
+    },
+    {
+      "pair": "sz13.headline@sz13.S13",
+      "verdict": "supports",
+      "read_by": "main thread (curl)",
+      "main_thread": "「创造了中国航天员连续在轨飞行时间的最长纪录」",
+      "action": "kept",
+      "why": "",
+      "round": 4
+    },
+    {
+      "pair": "sz11.docking@sz11.S3",
+      "verdict": "supports",
+      "read_by": "main thread (curl)",
+      "main_thread": "「10月19日凌晨，神舟十一号飞船与天宫二号自动交会对接成功」",
+      "action": "kept",
+      "why": "",
+      "round": 4
+    },
+    {
+      "pair": "sz11.landing_bjt@sz11.S6",
+      "verdict": "supports",
+      "read_by": "main thread (curl)",
+      "main_thread": "「北京时间11月18日13时59分，神舟十一号飞船返回舱在内蒙古中部预定区域成功着陆」",
+      "action": "kept",
+      "why": "conflict 条目，没有单一取值；注释把 S6 归在 13:59 一方，本页正是 13时59分",
+      "round": 4
+    },
+    {
+      "pair": "sz11.landing_date@sz11.S6",
+      "verdict": "supports",
+      "read_by": "main thread (curl)",
+      "main_thread": "「北京时间11月18日13时59分，神舟十一号飞船返回舱在内蒙古中部预定区域成功着陆」",
+      "action": "kept",
+      "why": "",
+      "round": 4
+    },
+    {
+      "pair": "program.tiangong2_launch_bjt@ms0916.M4",
+      "verdict": "supports",
+      "read_by": "main thread (curl)",
+      "main_thread": "「2016年9月15日22时04分，长征二号F T2运载火箭搭载天宫二号在酒泉卫星发射中心成功发射」",
+      "action": "kept",
+      "why": "",
+      "round": 4
     }
   ],
   "support_check_counts": {
-    "entries": 34,
-    "uncited": 7,
-    "cited_pairs_checked": 27,
-    "cited_pairs_total": 537,
-    "cited_pairs_checked_by_main_thread": 21
+    "entries": 223,
+    "uncited": 10,
+    "cited_pairs_checked": 201,
+    "cited_pairs_total": 534,
+    "cited_pairs_checked_by_main_thread": 197,
+    "cited_pairs_checked_verdicts": {
+      "supports": 148,
+      "partial": 52,
+      "no": 1
+    },
+    "round_4": {
+      "pages": 81,
+      "records": 88,
+      "pairs": 189,
+      "verdicts": {
+        "supports": 139,
+        "no": 4,
+        "partial": 46
+      },
+      "uncited": 3,
+      "pairs_of_facts_not_on_page": 10,
+      "note": "189 对里有 10 对属于不上页面的条目（sz11.landing_bjt 的 5 对是 conflict，sz9、sz10、sz11 的「无出舱」5 对是 na），核对的是注释里写这一页的那句话"
+    }
   },
   "titles": [
     {
@@ -505,6 +2243,14 @@
       "date": "2017-08-25",
       "how": "标题与发布日期 2026-11-27 打开原文核对（web-reader；curl 连不上该站）",
       "main_thread": "curl"
+    },
+    {
+      "url": "https://www.cmse.gov.cn/art/2013/6/26/art_21_963.html",
+      "title": "神舟十号载人飞行任务第二场新闻发布会",
+      "date": null,
+      "how": "标题 2026-11-27 打开原文逐字核对（web-reader）",
+      "main_thread": "web-reader",
+      "round": 4
     }
   ],
   "labels": [
@@ -525,12 +2271,26 @@
     }
   ],
   "built_page": {
-    "links": 194,
-    "distinct": 194,
-    "lead_count": 194,
+    "links": 193,
+    "distinct": 193,
+    "lead_count": 193,
     "label_note_shown": true,
     "research_note_words": 0,
-    "build": "a12ce76b"
+    "research_note_words_checked": [
+      "主线程",
+      "未复读",
+      "研究文件",
+      "open_questions",
+      "复读",
+      "核对（",
+      "仅见搜索",
+      "搜索摘要",
+      "待主线程",
+      "标题未逐字",
+      "疑似截断",
+      "王兆耀通报任务情况"
+    ],
+    "build": "5920bc69"
   },
   "tests": {
     "vitest": "13 files, 126 passed (9 in tests/unit/sources-list.test.ts)",
@@ -538,13 +2298,15 @@
     "log": "evidence/check-2.log",
     "round_1_log": "evidence/check.log",
     "after_round_3": "PASS：npm run check exit 0，126 项测试通过，check-assets 与 validate 均 OK；重建后的 dist 指纹仍是 a12ce76b…，与门禁绑定的一致",
-    "after_round_3_log": "evidence/check-3.log"
+    "after_round_3_log": "evidence/check-3.log",
+    "after_round_4": "PASS：npm run check exit 0，13 个测试文件 126 项通过，check-assets 与 validate 均 OK（25 次任务、263 条出处）；dist 指纹 5920bc69…",
+    "after_round_4_log": "evidence/check-4.log"
   },
   "layout_gate": {
     "status": "PASS",
-    "run": 8,
+    "run": 10,
     "binds": "build_fingerprint",
-    "build_sha256": "a12ce76b19b71843d7468cf6da99a4a38f1b42069e774fa375cfa642aac4d3ef",
+    "build_sha256": "5920bc697cbb1b1fd9318029ee37b662e9b04ad7f834f53f82b4628af3b9fa24",
     "summary": {
       "clashes": 0,
       "ghosts": 0,
@@ -554,16 +2316,112 @@
       "contrast_lines": 14860,
       "labels_on_craft": 0,
       "page_errors": 0,
-      "samples": 6848
+      "samples": 7120
     },
     "results": "../deploy/gate/results.json"
   },
   "not_verified": [
-    "页面上 537 对「事实—出处」，逐对核对过的是 27 对，其余仍依赖调研阶段的记录；sources.json 里 88 条记录（81 个网址）仍写着「主线程未复读」",
-    "cmse.gov.cn、cnsa.gov.cn 只能用 web-reader 读，没有第二种工具交叉核对",
+    "页面上 534 对「事实—出处」，逐对核对过 201 对（主线程 197 对，另外 4 对只有子代理读过）；其余 333 对仍依赖调研阶段的记录（备注是「已打开原文」或没有备注），这几轮没有逐对重读。sources.json 里已经没有写着「主线程未复读」的记录",
+    "cmse.gov.cn、cnsa.gov.cn、www.gov.cn、big5.cctv.com、epaper.gmw.cn 从本机用 curl 读不到（连不上、403、空回复或证书错误），只用 web-reader 读过，没有第二种工具交叉核对",
     "9 个国家航天局页面的标题和日期只经子代理读取，主线程抽查的 3 个与之逐字一致",
-    "栏目列表页会随新任务往后顺延，3 个列表页上的条目将来可能移到下一页"
+    "栏目列表页会随新任务往后顺延，3 个列表页上的条目将来可能移到下一页",
+    "program.cz5b_maiden_bjt 的时刻 18:00 只由栏目列表页 ms0916.M6 支持，这一对没有逐对复读；ms0916.M1（大事记）只写日期",
+    "3 条记录的日期待确认：sz11.S9（网址路径 2017-09-25，metadata pubDate 2017-12-08），sz10.S10 与 sz9.S10（同一网址，路径 2018-03-28，pubDate 2018-03-30）；页面正文都不显示日期，暂按网址路径记"
   ],
   "status": "PASS",
-  "status_note": "出处一节：数据、构建、测试、版式门禁都已通过；逐对复核覆盖面见 not_verified"
+  "status_note": "出处一节第 4 轮：88 条记录全部由主线程复读，数据、构建、测试、版式门禁都已通过；逐对复核覆盖面见 not_verified，需要拍板的见 open_decisions",
+  "dates": [
+    {
+      "url": "https://news.cctv.com/2018/01/30/ARTIwmdQ5Ndt4NtGyz7nJQlr180130.shtml",
+      "records": [
+        "sz10.S11"
+      ],
+      "from": "2018-01-30",
+      "to": "2018-01-31",
+      "how": "2026-11-27 打开原文核对（curl）：页面显示「2018-1-31」，publishDate 20180131144306；原记录取的是网址路径里的日期",
+      "round": 4
+    },
+    {
+      "url": "https://www.news.cn/politics/2023-05/30/c_1129655041.htm",
+      "records": [
+        "sz16.S11"
+      ],
+      "from": "2023-05-29",
+      "to": "2023-05-30",
+      "how": "2026-11-27 打开原文核对（curl）：网页发布时间 2023-05-30 00:22:01，原记录取的是电头「新华社酒泉5月29日电」；新华网的其他记录都按网页发布时间记，同一篇文章的另一个网址 sz11.S11 也记 2023-05-30",
+      "round": 4
+    }
+  ],
+  "open_decisions": [
+    {
+      "id": 1,
+      "item": "sz11.duration 的 sz11.S7",
+      "finding": "页面只写「为期30天的驻留」（组合体驻留），没有 33 天；注释有意引它来说明「其中组合体驻留30天」",
+      "options": [
+        "A 撤下 S7，注释里引 S7 的半句一并改掉",
+        "B 保留"
+      ],
+      "recommend": "A"
+    },
+    {
+      "id": 2,
+      "item": "sz15.headline 只有发射前的 sz15.S1",
+      "finding": "S1 的任务目的逐字写有「实现航天员乘组首次在轨轮换」，但那是计划；sz14.S7（神舟十四号着陆通稿）写有结果「与神舟十五号航天员首次完成在轨交接班」",
+      "options": [
+        "A 给 sz15.headline 加引 sz14.S7（修复脚本要新增「加引」操作）",
+        "B 保持现状"
+      ],
+      "recommend": "A"
+    },
+    {
+      "id": 3,
+      "item": "sz13.eva 的「2次」没有出处写明",
+      "finding": "现有四个出处 S5—S8 分别写第一次、第二次出舱；sz13.S11 写「先后进行了2次出舱活动」，注释也说总数出自 S11，但 S11 不在 sz13.eva 的 src 里",
+      "options": [
+        "A 给 sz13.eva 加引 sz13.S11",
+        "B 保持现状"
+      ],
+      "recommend": "A"
+    },
+    {
+      "id": 4,
+      "item": "sz13.S4、sz13.S13 的发布方写法",
+      "finding": "页面来源栏分别写「新华每日电讯」「中国载人航天」，记录都写「新华网」；现有转载记录多写成「主站（来源：原发方）」",
+      "options": [
+        "A 改成「新华网（来源：新华每日电讯）」「新华网（来源：中国载人航天）」",
+        "B 先不改，等统一核对 38 条「新华网」记录的来源栏时一起改"
+      ],
+      "recommend": "B"
+    },
+    {
+      "id": 5,
+      "item": "3 条日期待确认",
+      "finding": "sz11.S9、sz10.S10、sz9.S10：网址路径和 metadata pubDate 不一致，页面不显示日期；工程网 art/ 下的 pubDate 不可靠（sz11.S1 的 pubDate 早于它报道的发射时刻）",
+      "options": [
+        "A 保持网址路径日期",
+        "B 改成 pubDate"
+      ],
+      "recommend": "A"
+    },
+    {
+      "id": 6,
+      "item": "sz11.landing_bjt：13:59 还是 14:03",
+      "finding": "第 4 轮读到的 5 页和注释所记一致：4 页正文 13:59；S4 通报开头 14:03、按流程叙述的段落 13:59；S5 正文 13:59、页面摘要 14:03。这条是 conflict，不上页面",
+      "options": [
+        "A 采用 13:59（多数原文和按流程叙述的时刻），上页面（要重跑门禁）",
+        "B 维持 conflict，不上页面"
+      ],
+      "recommend": "A，放到下一版"
+    },
+    {
+      "id": 7,
+      "item": "栏目列表页会往后挪（上一版留下的）",
+      "finding": "3 个栏目列表页上引用的条目，等新任务上线可能挪到下一页",
+      "options": [
+        "A 改成引用各任务自己的详情页",
+        "B 保持现状，每次上线前复查"
+      ],
+      "recommend": "A，放到下一版"
+    }
+  ]
 }
