@@ -1,0 +1,474 @@
+{
+  "schema_version": 1,
+  "generated": "2026-11-27 21:46 北京时间",
+  "what": "v1.0.0 vs v1.0.1 of the promo film. The one intended change is the Shenzhou-5 insert, 13.2-15.8 s (frames 396-473): the craft as it flew in 2003, see ../CRAFT.md",
+  "builds": {
+    "v1.0.0": {
+      "scene_js_sha256": "0a8473b696b13ff45ccaf918773b184e35e5e8c3a83e974c844fdee58a6e8510",
+      "film_hf_tree_sha256_16": "dd77c44211d999a2",
+      "cuts": {
+        "intl": {
+          "bytes": 126418553,
+          "sha256": "373bfbbdb2d45242fa3320b41c959424ad6181a1316e028e5ac0d96d91f20d3a"
+        },
+        "cn": {
+          "bytes": 126374857,
+          "sha256": "6aa154c235476601f2a42980341dd15d95a2aab0492579ac4e45cf6cb838efa3"
+        }
+      }
+    },
+    "v1.0.1": {
+      "scene_js_sha256": "81710d93ac08b9af77cb9f42ddafef5d7f16d8fa5df4590e120bf558c64056e7",
+      "film_hf_tree_sha256_16": "7225ec7ca0bc996a",
+      "cuts": {
+        "intl": {
+          "bytes": 126438517,
+          "sha256": "f96f16306c300c457707b7ac9172c310133fb50b03d27765b39479d02428a963"
+        },
+        "cn": {
+          "bytes": 126406874,
+          "sha256": "98b50a25fd3ba207d1414500270ec04e86643592d90d7a4e6569080be942e310"
+        }
+      }
+    },
+    "tree_hash_method": "sha256 of `shasum -a 256` over every file of film/hf but .hyperframes/ (HyperFrames' own records), paths sorted (LC_ALL=C); first 16 hex digits",
+    "files_that_differ": [
+      "assets/scene.js"
+    ],
+    "files_compared": 20
+  },
+  "stills": {
+    "method": "hyperframes snapshot of each build at the same film times, written as PNG: no video encoder in between. Compared pixel by pixel (still-diff.py); max = largest channel difference of a pixel, 0-255",
+    "swiftshader": {
+      "command": "hyperframes snapshot <build> --at <times> --no-end --no-browser-gpu",
+      "byte_identical_s": [
+        0.0,
+        3.5,
+        9.5,
+        11.0,
+        13.1,
+        15.85,
+        17.3,
+        21.0,
+        25.6,
+        27.3,
+        34.6,
+        41.0,
+        61.0,
+        62.0,
+        69.0,
+        81.0
+      ],
+      "differ_s": [
+        13.3,
+        14.4,
+        15.7
+      ],
+      "rows": [
+        {
+          "t_s": 0.0,
+          "bytes_equal": true,
+          "max": 0,
+          "px_nonzero": 0,
+          "px_over_8": 0
+        },
+        {
+          "t_s": 3.5,
+          "bytes_equal": true,
+          "max": 0,
+          "px_nonzero": 0,
+          "px_over_8": 0
+        },
+        {
+          "t_s": 9.5,
+          "bytes_equal": true,
+          "max": 0,
+          "px_nonzero": 0,
+          "px_over_8": 0
+        },
+        {
+          "t_s": 11.0,
+          "bytes_equal": true,
+          "max": 0,
+          "px_nonzero": 0,
+          "px_over_8": 0
+        },
+        {
+          "t_s": 13.1,
+          "bytes_equal": true,
+          "max": 0,
+          "px_nonzero": 0,
+          "px_over_8": 0
+        },
+        {
+          "t_s": 13.3,
+          "bytes_equal": false,
+          "max": 237,
+          "px_nonzero": 186486,
+          "px_over_8": 35079
+        },
+        {
+          "t_s": 14.4,
+          "bytes_equal": false,
+          "max": 237,
+          "px_nonzero": 191011,
+          "px_over_8": 36865
+        },
+        {
+          "t_s": 15.7,
+          "bytes_equal": false,
+          "max": 238,
+          "px_nonzero": 190697,
+          "px_over_8": 38993
+        },
+        {
+          "t_s": 15.85,
+          "bytes_equal": true,
+          "max": 0,
+          "px_nonzero": 0,
+          "px_over_8": 0
+        },
+        {
+          "t_s": 17.3,
+          "bytes_equal": true,
+          "max": 0,
+          "px_nonzero": 0,
+          "px_over_8": 0
+        },
+        {
+          "t_s": 21.0,
+          "bytes_equal": true,
+          "max": 0,
+          "px_nonzero": 0,
+          "px_over_8": 0
+        },
+        {
+          "t_s": 25.6,
+          "bytes_equal": true,
+          "max": 0,
+          "px_nonzero": 0,
+          "px_over_8": 0
+        },
+        {
+          "t_s": 27.3,
+          "bytes_equal": true,
+          "max": 0,
+          "px_nonzero": 0,
+          "px_over_8": 0
+        },
+        {
+          "t_s": 34.6,
+          "bytes_equal": true,
+          "max": 0,
+          "px_nonzero": 0,
+          "px_over_8": 0
+        },
+        {
+          "t_s": 41.0,
+          "bytes_equal": true,
+          "max": 0,
+          "px_nonzero": 0,
+          "px_over_8": 0
+        },
+        {
+          "t_s": 61.0,
+          "bytes_equal": true,
+          "max": 0,
+          "px_nonzero": 0,
+          "px_over_8": 0
+        },
+        {
+          "t_s": 62.0,
+          "bytes_equal": true,
+          "max": 0,
+          "px_nonzero": 0,
+          "px_over_8": 0
+        },
+        {
+          "t_s": 69.0,
+          "bytes_equal": true,
+          "max": 0,
+          "px_nonzero": 0,
+          "px_over_8": 0
+        },
+        {
+          "t_s": 81.0,
+          "bytes_equal": true,
+          "max": 0,
+          "px_nonzero": 0,
+          "px_over_8": 0
+        }
+      ],
+      "note": "two separate runs of two builds give byte-identical PNGs at every time outside the insert; 0 s is the frame the 16:9 and 4:3 covers come from, 61 s the 3:4 cover"
+    },
+    "hardware_gpu": {
+      "command": "hyperframes snapshot <build> --at 3.5,21,41 --no-end --browser-gpu (ANGLE Metal, Apple M4 Pro)",
+      "v1.0.1_twice": [
+        {
+          "t_s": 3.5,
+          "bytes_equal": true,
+          "max": 0
+        },
+        {
+          "t_s": 21.0,
+          "bytes_equal": true,
+          "max": 0
+        },
+        {
+          "t_s": 41.0,
+          "bytes_equal": true,
+          "max": 0
+        }
+      ],
+      "v1.0.0_vs_v1.0.1": [
+        {
+          "t_s": 3.5,
+          "bytes_equal": true,
+          "max": 0
+        },
+        {
+          "t_s": 21.0,
+          "bytes_equal": true,
+          "max": 0
+        },
+        {
+          "t_s": 41.0,
+          "bytes_equal": true,
+          "max": 0
+        }
+      ]
+    },
+    "pictures": [
+      "sz5-14.4s-v1.0.0.png",
+      "sz5-14.4s-v1.0.1.png"
+    ]
+  },
+  "encoded_cuts": {
+    "method": "every frame of two cuts decoded and compared (cut-drift.py): full = full-resolution luma, ffmpeg blend=difference + signalstats (full_max = largest pixel difference in the range, full_mean_max = the largest per-frame mean); r5 = 192x108 area-downscaled luma, the metric film/verify-render.py uses for R5. Keyframes every 60 frames (2 s)",
+    "pairs": [
+      {
+        "pair": "v1.0.0 intl vs v1.0.1 intl",
+        "a": "v1.0.0/shenzhou_promo_intl.mp4",
+        "b": "v1.0.1/shenzhou_promo_intl.mp4",
+        "frames": 2580,
+        "ranges": {
+          "0-13.2s": {
+            "full_max": 48.0,
+            "full_mean_max": 0.772,
+            "full_mean_avg": 0.3103,
+            "r5_max": 7,
+            "frames_full_over_8": 179
+          },
+          "13.2-15.8s (the Shenzhou-5 insert)": {
+            "full_max": 188.0,
+            "full_mean_max": 2.208,
+            "full_mean_avg": 2.1119,
+            "r5_max": 150,
+            "frames_full_over_8": 78
+          },
+          "15.8-81.733s": {
+            "full_max": 49.0,
+            "full_mean_max": 0.771,
+            "full_mean_avg": 0.3336,
+            "r5_max": 6,
+            "frames_full_over_8": 968
+          },
+          "81.733-86s (domain line)": {
+            "full_max": 0.0,
+            "full_mean_max": 0.0,
+            "full_mean_avg": 0.0,
+            "r5_max": 0,
+            "frames_full_over_8": 0
+          }
+        },
+        "keyframes": {
+          "count": 43,
+          "full_max_at_keyframes": 181.0,
+          "full_max_at_keyframes_outside_insert": 48.0,
+          "keyframes_not_identical_s": [
+            8.0,
+            12.0,
+            14.0,
+            16.0,
+            20.0,
+            24.0,
+            28.0,
+            32.0,
+            36.0,
+            40.0,
+            68.0
+          ]
+        }
+      },
+      {
+        "pair": "v1.0.0 cn vs v1.0.1 cn",
+        "a": "v1.0.0/shenzhou_promo_cn.mp4",
+        "b": "v1.0.1/shenzhou_promo_cn.mp4",
+        "frames": 2580,
+        "ranges": {
+          "0-13.2s": {
+            "full_max": 48.0,
+            "full_mean_max": 0.76,
+            "full_mean_avg": 0.2181,
+            "r5_max": 5,
+            "frames_full_over_8": 137
+          },
+          "13.2-15.8s (the Shenzhou-5 insert)": {
+            "full_max": 188.0,
+            "full_mean_max": 2.208,
+            "full_mean_avg": 2.1102,
+            "r5_max": 150,
+            "frames_full_over_8": 78
+          },
+          "15.8-81.733s": {
+            "full_max": 49.0,
+            "full_mean_max": 0.77,
+            "full_mean_avg": 0.3298,
+            "r5_max": 7,
+            "frames_full_over_8": 966
+          },
+          "81.733-86s (domain line)": {
+            "full_max": 0.0,
+            "full_mean_max": 0.0,
+            "full_mean_avg": 0.0,
+            "r5_max": 0,
+            "frames_full_over_8": 0
+          }
+        },
+        "keyframes": {
+          "count": 43,
+          "full_max_at_keyframes": 181.0,
+          "full_max_at_keyframes_outside_insert": 47.0,
+          "keyframes_not_identical_s": [
+            12.0,
+            14.0,
+            16.0,
+            20.0,
+            24.0,
+            28.0,
+            32.0,
+            36.0,
+            40.0,
+            44.0,
+            68.0
+          ]
+        }
+      },
+      {
+        "pair": "v1.0.1 intl vs v1.0.1 cn (one render)",
+        "a": "v1.0.1/shenzhou_promo_intl.mp4",
+        "b": "v1.0.1/shenzhou_promo_cn.mp4",
+        "frames": 2580,
+        "ranges": {
+          "0-13.2s": {
+            "full_max": 47.0,
+            "full_mean_max": 0.775,
+            "full_mean_avg": 0.3354,
+            "r5_max": 4,
+            "frames_full_over_8": 194
+          },
+          "13.2-15.8s (the Shenzhou-5 insert)": {
+            "full_max": 42.0,
+            "full_mean_max": 0.74,
+            "full_mean_avg": 0.633,
+            "r5_max": 6,
+            "frames_full_over_8": 74
+          },
+          "15.8-81.733s": {
+            "full_max": 49.0,
+            "full_mean_max": 0.771,
+            "full_mean_avg": 0.3517,
+            "r5_max": 7,
+            "frames_full_over_8": 1029
+          },
+          "81.733-86s (domain line)": {
+            "full_max": 195.0,
+            "full_mean_max": 0.744,
+            "full_mean_avg": 0.616,
+            "r5_max": 117,
+            "frames_full_over_8": 127
+          }
+        },
+        "keyframes": {
+          "count": 43,
+          "full_max_at_keyframes": 195.0,
+          "full_max_at_keyframes_outside_insert": 195.0,
+          "keyframes_not_identical_s": [
+            12.0,
+            16.0,
+            20.0,
+            24.0,
+            28.0,
+            32.0,
+            36.0,
+            40.0,
+            44.0,
+            82.0,
+            84.0
+          ]
+        }
+      },
+      {
+        "pair": "v1.0.0 intl vs v1.0.0 cn (one render)",
+        "a": "v1.0.0/shenzhou_promo_intl.mp4",
+        "b": "v1.0.0/shenzhou_promo_cn.mp4",
+        "frames": 2580,
+        "ranges": {
+          "0-13.2s": {
+            "full_max": 48.0,
+            "full_mean_max": 0.759,
+            "full_mean_avg": 0.331,
+            "r5_max": 6,
+            "frames_full_over_8": 205
+          },
+          "13.2-15.8s (the Shenzhou-5 insert)": {
+            "full_max": 46.0,
+            "full_mean_max": 0.723,
+            "full_mean_avg": 0.5929,
+            "r5_max": 4,
+            "frames_full_over_8": 73
+          },
+          "15.8-81.733s": {
+            "full_max": 52.0,
+            "full_mean_max": 0.77,
+            "full_mean_avg": 0.2991,
+            "r5_max": 7,
+            "frames_full_over_8": 849
+          },
+          "81.733-86s (domain line)": {
+            "full_max": 195.0,
+            "full_mean_max": 0.744,
+            "full_mean_avg": 0.616,
+            "r5_max": 117,
+            "frames_full_over_8": 127
+          }
+        },
+        "keyframes": {
+          "count": 43,
+          "full_max_at_keyframes": 195.0,
+          "full_max_at_keyframes_outside_insert": 195.0,
+          "keyframes_not_identical_s": [
+            8.0,
+            12.0,
+            16.0,
+            20.0,
+            24.0,
+            28.0,
+            32.0,
+            36.0,
+            40.0,
+            82.0,
+            84.0
+          ]
+        }
+      }
+    ]
+  },
+  "reading": [
+    "Inside the insert the v1.0.0 and v1.0.1 cuts differ by up to 188 luma levels (r5 150): the craft changed there.",
+    "Outside it they differ by at most 48-49 levels on single pixels, with a frame mean of at most 0.78 and r5 at most 7. The intl and cn cuts of one render, the same picture by construction before 81.733 s, differ by the same amounts (47-52, mean at most 0.78, r5 at most 7). So outside the insert the two releases differ only by the variation every render has.",
+    "In the last 4.27 s (81.733-86 s) v1.0.0 and v1.0.1 decode to identical frames, both cuts.",
+    "Keyframes are not all identical either: outside the insert they differ by at most 47-48 levels, the same as other frames."
+  ],
+  "not_isolated": "Where the render-to-render variation enters (the hardware-GPU capture by 8 workers, or the encoder carrying a small input difference forward until the next keyframe) was not tested. The stills above show the 3D picture itself is identical outside the insert; the variation is an inference about the capture and encode path."
+}

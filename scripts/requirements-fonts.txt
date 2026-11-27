@@ -1,0 +1,5 @@
+# Font subsetting: scripts/subset-fonts.py (the site's WOFF2 subsets in public/fonts) and
+# film/subset.py (the film's TTF subsets, called by film/build.mjs through the python3 on PATH).
+# The versions that made the committed subsets (2026-11-27). Both are MIT.
+fonttools==4.61.1
+brotli==1.2.0

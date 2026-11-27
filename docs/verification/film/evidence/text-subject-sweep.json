@@ -149,5 +149,54 @@
         "min_gap_px": 222
       }
     }
-  }
+  },
+  "rechecks": [
+    {
+      "date": "2026-11-27",
+      "why": "v1.0.1: the Shenzhou-5 insert shows the craft as it flew in 2003 (a pair of solar wings on the orbital module, no docking mechanism, see ../CRAFT.md); the wings are new pixels near the text",
+      "film_build": "film/hf for v1.0.1: only assets/scene.js differs from the v1.0.0 build (sha256 81710d93ac08b9af77cb9f42ddafef5d7f16d8fa5df4590e120bf558c64056e7)",
+      "range_s": [
+        13.0,
+        16.0
+      ],
+      "step_s": 0.1,
+      "probes": 30,
+      "threshold_px": 22,
+      "silhouettes": {
+        "fl-b05": {
+          "min_gap_px": 56,
+          "at_s": 15.7
+        }
+      },
+      "under_threshold": [],
+      "early_parts_visible": {
+        "from_s": 13.2,
+        "to_s": 15.8,
+        "checked_at_s": [
+          13.1,
+          13.2,
+          14.4,
+          15.79,
+          15.8,
+          25.6,
+          1.0,
+          60.0
+        ]
+      },
+      "wings_measured_in_page_m": {
+        "orbital_module": {
+          "panels": 4,
+          "area_m2": 12.16,
+          "span_m": 10.42,
+          "official": "12.24 m2, about 10.4 m (cmse, Shenzhou-4 overview)"
+        },
+        "service_module": {
+          "panels": 8,
+          "area_m2": 24.32,
+          "span_m": 16.42,
+          "official": "24.48 m2, about 17 m (same page)"
+        }
+      }
+    }
+  ]
 }

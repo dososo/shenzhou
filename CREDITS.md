@@ -42,7 +42,7 @@
 | 库 | 授权 | 核验 |
 |---|---|---|
 | three.js 0.187 | MIT，Copyright 2010-2026 three.js authors | 已读包内 `LICENSE` |
-| GSAP 3.15（含 ScrollTrigger） | Standard「No Charge」GSAP License，Copyright 2008-2026 GreenSock | 已读 gsap.com/standard-license（生效 2025-04-30，修订 2025-05-30）：允许在任何网站中免费使用，包括商用；禁止用于与 Webflow 竞争的无代码可视化动画工具，禁止移除 GSAP 的版权标识。该页没有谈到 Apache-2.0 项目把 GSAP 打包进构建产物的情形，这一点待确认 |
+| GSAP 3.15（含 ScrollTrigger） | Standard「No Charge」GSAP License，Copyright 2008-2026 GreenSock | 2026-11-27 复读 gsap.com/standard-license（生效 2025-04-30，修订 2025-05-30）。许可允许在网站、网页应用和数字界面中使用、复制 GSAP，包括商用。限制两条：不得用于与 Webflow 竞争的无代码可视化动画工具；不得删改 GSAP 的专有标识。本仓库不收录 GSAP 文件：网站构建时从 npm 依赖打包，部署的 JS 保留了 GSAP 的版权注释；宣传片的 `film/hf/` 在构建时才从 `node_modules` 复制，已被 `.gitignore` 排除 |
 | Lenis 1.3 | MIT，Copyright 2024 darkroom.engineering | 已读包内 `LICENSE` |
 
 构建产物保留每个库自带的授权注释，三者的授权全文另见 `/THIRD-PARTY-NOTICES.txt`。
@@ -57,8 +57,9 @@
 | Vitest 5 | MIT | 已读包内 `package.json` |
 | Playwright 1.65 | Apache-2.0 | 已读包内 `LICENSE` |
 | sharp 0.35（含 libvips） | Apache-2.0；libvips 为 LGPL-3.0-or-later | 已读包内 `LICENSE`；只在本地生成素材时调用 |
-| Google Chrome | 专有软件，作门禁与录制的宿主 | 未复核条款，待确认 |
+| Google Chrome | 专有软件，作门禁与录制的宿主 | 2026-11-27 读 google.com/chrome/terms（Chrome 附加服务条款，2025-09-30 修订）。条款没有限制在本机用 Chrome 渲染、录制自己的网页（包括无头模式和自动化），也没有对输出内容主张权利或要求署名。条款引用的 Google 通用服务条款未读 |
 | HyperFrames 0.9.23 | Apache-2.0 | 已读包内 `package.json`（仓库 github.com/heygen-com/hyperframes）；只在本地渲染宣传片时调用 |
-| fontTools 4.61 | MIT | 已读包内元数据；生成字体子集 |
+| fontTools 4.61.1 | MIT | 已读包内元数据；生成字体子集；版本固定在 `scripts/requirements-fonts.txt` |
+| Brotli 1.2.0（Python 包） | MIT | 已读包内元数据；把网站的字体子集压成 WOFF2；版本固定在 `scripts/requirements-fonts.txt` |
 | NumPy 2.2 | BSD-3-Clause | 已读包内元数据（BSD License）；配乐测量 |
 | ffmpeg 8.1 | GPL-3.0-or-later（本机构建，`ffmpeg -L`） | 只作为外部程序调用，代码没有并入本项目 |

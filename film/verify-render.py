@@ -134,6 +134,8 @@ def main():
         files[k] = {'file': os.path.basename(p), 'bytes': os.path.getsize(p), 'sha256': sha256(p), 'duration_s': round(dur, 3),
                     'video': {'codec': v['codec_name'], 'profile': v.get('profile'), 'pix_fmt': v['pix_fmt'], 'size': [v['width'], v['height']], 'fps': v['r_frame_rate'], 'frames': int(v.get('nb_read_frames') or 0), 'bit_rate': int(v.get('bit_rate') or 0)},
                     'audio': None if au is None else {'codec': au['codec_name'], 'sample_rate': int(au['sample_rate']), 'channels': au['channels'], 'bit_rate': int(au.get('bit_rate') or 0)}}
+        # the evidence is public: record the cut's path from the repo root, never the local absolute path
+        d['format']['filename'] = os.path.relpath(p, ROOT) if p.startswith(ROOT + os.sep) else os.path.basename(p)
         logs[f'ffprobe-{k}.json'] = json.dumps(d, ensure_ascii=False, indent=2)
         f = files[k]
         ok = (f['video']['codec'] == 'h264' and f['video']['pix_fmt'] == 'yuv420p' and f['video']['size'] == [1920, 1080] and f['video']['fps'] == f'{FPS}/1'

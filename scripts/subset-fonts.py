@@ -1,7 +1,9 @@
 #!/usr/bin/env python3
 """Subset the self-hosted fonts to the characters actually used under src/.
 
-Usage (from the repo root):  python3 -I scripts/subset-fonts.py
+Usage (from the repo root), with the pinned fontTools and brotli (WOFF2 needs brotli):
+    python3 -m venv .venv-fonts && .venv-fonts/bin/pip install -r scripts/requirements-fonts.txt
+    .venv-fonts/bin/python -I scripts/subset-fonts.py
 Inputs:  vendor/fonts/{noto,barlow,jetbrains}/*  (originals, see vendor/fonts/SOURCES.md)
 Outputs: public/fonts/*.woff2, public/fonts/LICENSES/*-OFL.txt, and a size report on stdout.
 

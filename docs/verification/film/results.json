@@ -1,13 +1,13 @@
 {
   "schema_version": 1,
-  "generated": "2026-11-27 20:14:26 北京时间",
+  "generated": "2026-11-27 21:51:45 北京时间",
   "tool": "film/verify-render.py",
   "status": "PASS",
   "files": {
     "intl": {
       "file": "shenzhou_promo_intl.mp4",
-      "bytes": 126418553,
-      "sha256": "373bfbbdb2d45242fa3320b41c959424ad6181a1316e028e5ac0d96d91f20d3a",
+      "bytes": 126438517,
+      "sha256": "f96f16306c300c457707b7ac9172c310133fb50b03d27765b39479d02428a963",
       "duration_s": 86.0,
       "video": {
         "codec": "h264",
@@ -19,7 +19,7 @@
         ],
         "fps": "30/1",
         "frames": 2580,
-        "bit_rate": 11558582
+        "bit_rate": 11560439
       },
       "audio": {
         "codec": "aac",
@@ -30,8 +30,8 @@
     },
     "cn": {
       "file": "shenzhou_promo_cn.mp4",
-      "bytes": 126374857,
-      "sha256": "6aa154c235476601f2a42980341dd15d95a2aab0492579ac4e45cf6cb838efa3",
+      "bytes": 126406874,
+      "sha256": "98b50a25fd3ba207d1414500270ec04e86643592d90d7a4e6569080be942e310",
       "duration_s": 86.0,
       "video": {
         "codec": "h264",
@@ -43,7 +43,7 @@
         ],
         "fps": "30/1",
         "frames": 2580,
-        "bit_rate": 11554518
+        "bit_rate": 11557496
       },
       "audio": {
         "codec": "aac",

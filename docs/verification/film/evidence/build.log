@@ -1,4 +1,4 @@
-# node film/build.mjs · 2026-11-27 20:19:44 北京时间 · the build the delivery cuts were rendered from (film/hf tree sha256 prefix ff27e6bc35678cd3, unchanged by this rebuild)
+# node film/build.mjs · 2026-11-27 21:31:48 北京时间 · the build the v1.0.1 cuts were rendered from (film/hf tree sha256 prefix 7225ec7ca0bc996a, assets/scene.js 81710d93…; the tree hash method is in old-vs-new.json)
 facts: 55 lines, 35 cut from facts, 7 numbers, 9 own, 2 restated · all pass
 film/hf/assets/fonts/sz-film-sans.ttf	133452 bytes	227 chars	missing none
 film/hf/assets/fonts/sz-film-numerals-100.ttf	18204 bytes	25 chars	missing none

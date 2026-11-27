@@ -1,6 +1,6 @@
 # 神舟 · 1999—2026
 
-**在线看：<https://shenzhou.win>**　·　宣传片：[国内版](https://github.com/dososo/shenzhou/releases/download/v1.0.0/shenzhou_promo_cn.mp4) / [国际版](https://github.com/dososo/shenzhou/releases/download/v1.0.0/shenzhou_promo_intl.mp4)　·　[封面图](https://github.com/dososo/shenzhou/releases/download/v1.0.0/shenzhou_covers.zip)
+**在线看：<https://shenzhou.win>**　·　宣传片：[国内版](https://github.com/dososo/shenzhou/releases/download/v1.0.1/shenzhou_promo_cn.mp4) / [国际版](https://github.com/dososo/shenzhou/releases/download/v1.0.1/shenzhou_promo_intl.mp4)　·　[封面图](https://github.com/dososo/shenzhou/releases/download/v1.0.1/shenzhou_covers.zip)
 
 [![神舟 · 1999—2026](media/cover.jpg)](https://shenzhou.win)
 
@@ -84,6 +84,16 @@ cd shenzhou && npm ci && npm run dev
 
 然后打开 `http://localhost:4321/`。需要 Node 24（见 `.nvmrc`）。
 
+改了页面上的文字，要重新生成字体子集。先装固定版本的 fontTools 和 brotli：
+
+```bash
+python3 -m venv .venv-fonts && .venv-fonts/bin/pip install -r scripts/requirements-fonts.txt
+```
+
+```bash
+.venv-fonts/bin/python -I scripts/subset-fonts.py
+```
+
 ## 数据从哪来
 
 - [src/data/missions.json](src/data/missions.json)：每一条事实都带状态和出处编号，只有状态为 `verified`、并且有出处的条目才会上页面
@@ -104,7 +114,7 @@ cd shenzhou && npm ci && npm run dev
 
 ## 重新渲染宣传片
 
-需要 macOS、Google Chrome、Node 24、ffmpeg 8、Python 3.10（numpy、fonttools），以及字体原件（见 `vendor/fonts/SOURCES.md`）。
+需要 macOS、Google Chrome、Node 24、ffmpeg 8、Python 3.10，以及字体原件（见 `vendor/fonts/SOURCES.md`）。Python 里要有 numpy 和 `scripts/requirements-fonts.txt` 列的字体工具。`film/build.mjs` 调用的是 PATH 里的 `python3`，所以先激活装了这些包的虚拟环境。
 
 ```bash
 node film/build.mjs
@@ -212,7 +222,7 @@ cg/assets/nasa/           地球贴图的 NASA 原件
 docs/verification/        验证报告与证据（截图在 Release 里）
 ```
 
-宣传片和验证截图（PNG 共约 260 MB）不放进 git，放在 [Release v1.0.0](https://github.com/dososo/shenzhou/releases/tag/v1.0.0)，附 `SHA256SUMS.txt`。
+宣传片和验证截图（PNG 共约 260 MB）不放进 git，放在 [Release v1.0.1](https://github.com/dososo/shenzhou/releases/tag/v1.0.1)，附 `SHA256SUMS.txt`。
 
 ## 维护者
 
