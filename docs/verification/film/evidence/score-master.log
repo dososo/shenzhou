@@ -1,0 +1,53 @@
+[aist#0:0/pcm_s16le @ 0x…] Guessed Channel Layout: stereo
+Input #0, wav, from 'film/score/raw.wav':
+  Duration: 00:01:29.00, bitrate: 1536 kb/s
+  Stream #0:0: Audio: pcm_s16le ([1][0][0][0] / 0x0001), 48000 Hz, stereo, s16, 1536 kb/s
+Stream mapping:
+  Stream #0:0 -> #0:0 (pcm_s16le (native) -> pcm_f32le (native))
+Press [q] to stop, [?] for help
+[Parsed_volume_3 @ 0x…] Invalid value NaN for volume, setting to 0
+Output #0, wav, to 'film/score/pre.wav':
+  Metadata:
+    ISFT            : Lavf62.12.102
+  Stream #0:0: Audio: pcm_f32le ([3][0][0][0] / 0x0003), 48000 Hz, stereo, flt, 3072 kb/s
+    Metadata:
+      encoder         : Lavc62.28.102 pcm_f32le
+[out#0/wav @ 0x…] video:0KiB audio:32250KiB subtitle:0KiB other streams:0KiB global headers:0KiB muxing overhead: 0.000279%
+size=   32250KiB time=00:01:26.00 bitrate=3072.0kbits/s speed=1.05e+03x elapsed=0:00:00.08    
+mix: I -18.6 LUFS, true peak -0.8 dBTP · target -15 LUFS, <= -1.5 dBTP · limiter ceiling -1.8 dBFS at 192 kHz
+[aist#0:0/pcm_f32le @ 0x…] Guessed Channel Layout: stereo
+Input #0, wav, from 'film/score/pre.wav':
+  Metadata:
+    encoder         : Lavf62.12.102
+  Duration: 00:01:26.00, bitrate: 3072 kb/s
+  Stream #0:0: Audio: pcm_f32le ([3][0][0][0] / 0x0003), 48000 Hz, stereo, flt, 3072 kb/s
+Stream mapping:
+  Stream #0:0 -> #0:0 (pcm_f32le (native) -> pcm_s24le (native))
+Press [q] to stop, [?] for help
+Output #0, wav, to 'film/hf/assets/score.tmp.wav':
+  Metadata:
+    ISFT            : Lavf62.12.102
+  Stream #0:0: Audio: pcm_s24le ([1][0][0][0] / 0x0001), 48000 Hz, stereo, s32 (24 bit), 2304 kb/s
+    Metadata:
+      encoder         : Lavc62.28.102 pcm_s24le
+[out#0/wav @ 0x…] video:0KiB audio:24188KiB subtitle:0KiB other streams:0KiB global headers:0KiB muxing overhead: 0.000412%
+size=   24188KiB time=00:01:26.00 bitrate=2304.0kbits/s speed= 286x elapsed=0:00:00.30    
+pass 1: gain 3.6 dB -> I -15.1 LUFS, true peak -1.8 dBTP
+[aist#0:0/pcm_f32le @ 0x…] Guessed Channel Layout: stereo
+Input #0, wav, from 'film/score/pre.wav':
+  Metadata:
+    encoder         : Lavf62.12.102
+  Duration: 00:01:26.00, bitrate: 3072 kb/s
+  Stream #0:0: Audio: pcm_f32le ([3][0][0][0] / 0x0003), 48000 Hz, stereo, flt, 3072 kb/s
+Stream mapping:
+  Stream #0:0 -> #0:0 (pcm_f32le (native) -> pcm_s24le (native))
+Press [q] to stop, [?] for help
+Output #0, wav, to 'film/hf/assets/score.tmp.wav':
+  Metadata:
+    ISFT            : Lavf62.12.102
+  Stream #0:0: Audio: pcm_s24le ([1][0][0][0] / 0x0001), 48000 Hz, stereo, s32 (24 bit), 2304 kb/s
+    Metadata:
+      encoder         : Lavc62.28.102 pcm_s24le
+[out#0/wav @ 0x…] video:0KiB audio:24188KiB subtitle:0KiB other streams:0KiB global headers:0KiB muxing overhead: 0.000412%
+size=   24188KiB time=00:01:26.00 bitrate=2304.0kbits/s speed= 292x elapsed=0:00:00.29    
+pass 2: gain 3.7 dB -> I -15.0 LUFS, true peak -1.8 dBTP

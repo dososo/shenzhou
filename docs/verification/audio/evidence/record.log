@@ -1,0 +1,4 @@
+recorded 8616 calls in 143.6 s wall time from http://127.0.0.1:4321/ (live sound on: true)
+page errors: none
+timeline 145 s · 2859 updates · 37 cues
+chapters: orbit 0.2–7.4 s | fleet 7.4–97.0 s | modules 97.0–103.1 s | dock 103.1–109.3 s | om-sep 109.3–115.5 s | sm-sep 115.5–121.7 s | reentry 121.7–127.9 s | home 127.9–145.0 s

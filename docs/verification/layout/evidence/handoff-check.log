@@ -1,0 +1,85 @@
+# 换船交接检查 · 第八批（scripts/check-handoff.mjs，不属于门禁）
+# 做法：读入门禁脚本 scripts/verify-layout.mjs 原文，只改采样：只走历程章；逐站（顺、倒）每站到站后每 20 ms 采一次、共 0.7 秒；滚轮每次连滚后每 30 ms 采一次、共 30 次。
+# 判定口径（硬重叠、残影的阈值）与门禁逐字相同；每处改动必须在门禁原文里恰好匹配一次，否则拒绝运行。改动全文：node scripts/check-handoff.mjs --print | diff scripts/verify-layout.mjs -（本次 8 处差异块，见文末）。
+# 对比度不测（--no-contrast），门禁已测；只看文字之间的重叠。
+# 改前：构建 7c5455a77c10be04d9fd35320d05629ca9158c1504a2110a51871b60790e54ef（第七批之后、第八批之前，最终门禁第四次运行的构建），用备份的源码在执行方临时目录重建（同一指纹），在 4322 端口提供；只跑竖屏三个视口
+# 改后：构建 88252b0182e2736a2d67dcbc4a3e5bf69456131ef7f3fc3ce240e3ca466a37c6（本包的构建），4321 端口；8 个门禁视口
+# 北京时间：改前 16:24:14～16:28:45，改后 16:28:46～16:41:35（2026-11-27）
+# 指纹的路径相对求指纹时所在的目录：改前构建在它自己的目录里对 dist/ 求，与门禁第四次运行记录的指纹相同
+
+## 改前 · 构建 7c5455a77c10be04d9fd35320d05629ca9158c1504a2110a51871b60790e54ef（第八批之前）
+# status FAIL · summary {"clashes": 0, "ghosts": 1, "marks_on_text": 0, "cut": 0, "contrast_fails": 0, "contrast_lines": 0, "labels_on_craft": 0, "page_errors": 0, "samples": 8040}
+build 7c5455a77c10be04d9fd35320d05629ca9158c1504a2110a51871b60790e54ef (4 html/css/js files under dist/)
+  wheel pass met resistance at y 17203
+
+== 768x1024: 2700 samples · 0 clashes · 1 ghosts · 0 axis marks on text · 0 cut · contrast 0 fails / 0 lines · 0 labels on the craft · 0 page errors · copy after 1087–1087 ms (median 1087)
+  GHOST  20% ×1  [wheel burst 17 +120ms fleet]  「6」 span in .tw-odo__s (1)  ⟂  「神舟十七号」 span in .tw-headtag (0.21)  → evidence/handoff/old/evidence/shots/768x1024-ghost-01.png
+
+== 390x844: 2670 samples · 0 clashes · 0 ghosts · 0 axis marks on text · 0 cut · contrast 0 fails / 0 lines · 0 labels on the craft · 0 page errors · copy after 1100–1100 ms (median 1100)
+
+== 390x664: 2670 samples · 0 clashes · 0 ghosts · 0 axis marks on text · 0 cut · contrast 0 fails / 0 lines · 0 labels on the craft · 0 page errors · copy after 1098–1098 ms (median 1098)
+
+layout FAIL: {"clashes":0,"ghosts":1,"marks_on_text":0,"cut":0,"contrast_fails":0,"contrast_lines":0,"labels_on_craft":0,"page_errors":0,"samples":8040}
+exit 1
+
+## 改后 · 构建 88252b0182e2736a2d67dcbc4a3e5bf69456131ef7f3fc3ce240e3ca466a37c6（本包的构建）
+# status PASS · summary {"clashes": 0, "ghosts": 0, "marks_on_text": 0, "cut": 0, "contrast_fails": 0, "contrast_lines": 0, "labels_on_craft": 0, "page_errors": 0, "samples": 22170}
+build 88252b0182e2736a2d67dcbc4a3e5bf69456131ef7f3fc3ce240e3ca466a37c6 (4 html/css/js files under dist/)
+
+== 1440x900: 2670 samples · 0 clashes · 0 ghosts · 0 axis marks on text · 0 cut · contrast 0 fails / 0 lines · 0 labels on the craft · 0 page errors · copy after 1107–1107 ms (median 1107)
+  wheel pass met resistance at y 18144
+
+== 1920x1080: 2700 samples · 0 clashes · 0 ghosts · 0 axis marks on text · 0 cut · contrast 0 fails / 0 lines · 0 labels on the craft · 0 page errors · copy after 1102–1102 ms (median 1102)
+
+== 1280x720: 2670 samples · 0 clashes · 0 ghosts · 0 axis marks on text · 0 cut · contrast 0 fails / 0 lines · 0 labels on the craft · 0 page errors · copy after 1085–1085 ms (median 1085)
+  wheel pass met resistance at y 2542, 3658, 4550, 5443, 6336, 7229, 8122, 9014, 9907, 10800, 11693, 12586, 13478, 14371, 15264, 16157, 17050, 17942, 18835, 19728, 20621, 21514, 22406, 23299, 24192
+
+== 2560x1440: 3420 samples · 0 clashes · 0 ghosts · 0 axis marks on text · 0 cut · contrast 0 fails / 0 lines · 0 labels on the craft · 0 page errors · copy after 1107–1107 ms (median 1107)
+
+== 1366x657: 2670 samples · 0 clashes · 0 ghosts · 0 axis marks on text · 0 cut · contrast 0 fails / 0 lines · 0 labels on the craft · 0 page errors · copy after 1105–1105 ms (median 1105)
+  wheel pass met resistance at y 17203
+
+== 768x1024: 2700 samples · 0 clashes · 0 ghosts · 0 axis marks on text · 0 cut · contrast 0 fails / 0 lines · 0 labels on the craft · 0 page errors · copy after 1099–1099 ms (median 1099)
+
+== 390x844: 2670 samples · 0 clashes · 0 ghosts · 0 axis marks on text · 0 cut · contrast 0 fails / 0 lines · 0 labels on the craft · 0 page errors · copy after 1099–1099 ms (median 1099)
+
+== 390x664: 2670 samples · 0 clashes · 0 ghosts · 0 axis marks on text · 0 cut · contrast 0 fails / 0 lines · 0 labels on the craft · 0 page errors · copy after 1092–1092 ms (median 1092)
+
+layout PASS: {"clashes":0,"ghosts":0,"marks_on_text":0,"cut":0,"contrast_fails":0,"contrast_lines":0,"labels_on_craft":0,"page_errors":0,"samples":22170}
+exit 0
+
+## 门禁原文与检查所用版本的差异（diff scripts/verify-layout.mjs <检查所用版本>）
+76,77c76,77
+< const STOP_SAMPLES_MS = [60, 180, 320, 500, 800, 1300, 2200, 3400];
+< const BACK_SAMPLES_MS = [80, 240, 520, 1000];
+---
+> const STOP_SAMPLES_MS = Array.from({ length: 35 }, (_, i) => 20 * (i + 1));
+> const BACK_SAMPLES_MS = STOP_SAMPLES_MS;
+107c107
+< const { sha256: buildSha, built } = buildFingerprint('dist');
+---
+> const { sha256: buildSha, built } = buildFingerprint(arg('dist', 'dist'));
+501a502
+>       if (!(TWIN_KEYS[Math.floor(f)]?.chapter === 'fleet')) continue;
+509,510d509
+<     await page.evaluate(() => window.__sz.lenis?.scrollTo(document.documentElement.scrollHeight, { immediate: true, force: true }));
+<     await timed('stops', 'page end', [200, 900]);
+513a513
+>       if (!(TWIN_KEYS[Math.floor(fs[k])]?.chapter === 'fleet')) continue;
+519c519,520
+<     await scrollToF(0);
+---
+>     const fleetFs = fs.filter((f) => TWIN_KEYS[Math.floor(f)]?.chapter === 'fleet');
+>     await scrollToF(fleetFs[0]);
+522c523
+<     const maxY = await page.evaluate(() => document.documentElement.scrollHeight - innerHeight);
+---
+>     const maxY = await page.evaluate((f) => window.__sz.hud.yFor(f), fleetFs[fleetFs.length - 1]);
+532,534c533,535
+<       for (let s = 0; s < 8; s++) {
+<         await page.waitForTimeout(110);
+<         await record('wheel', `burst ${burst}`, s * 110);
+---
+>       for (let s = 0; s < 30; s++) {
+>         await page.waitForTimeout(30);
+>         await record('wheel', `burst ${burst}`, s * 30);

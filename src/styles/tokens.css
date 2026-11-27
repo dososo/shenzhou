@@ -1,0 +1,33 @@
+/*
+ * Design tokens. 色板从真实素材采样，取样区域、方法与出处见 docs/verification/sample/evidence/palette.log。
+ */
+:root {
+  /* 底色：本站渲染帧的太空暗部 */
+  --ink: #01070d;
+  /* 文字白：神舟二十二号推进舱白色多层隔热（第 90 百分位） */
+  --paper: #dde3ef;
+  /* 灰阶：返回舱烧蚀焦黑 #1d2228 → 轨道舱隔热层 #c6c9d1 的 OKLab 插值 */
+  --steel-2: #92969d;
+  --steel-3: #63676e;
+  --steel-4: #3a3f46;
+  /* 唯一强调色：国旗旗面，晴天与阴天两次取样的 OKLab 中点 */
+  --red: #d72627;
+  /* 小字号用的红：--red 在 OKLab 中只提亮 L 0.06（色相、彩度不变），深底对比度 5.2:1（WCAG 1.4.3 要求 4.5:1） */
+  --red-ink: #ed403a;
+
+  --font-sans: 'SZ Sans SC', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif;
+  --font-num: 'Barlow Condensed', 'SZ Sans SC', sans-serif;
+  --font-mono: 'JetBrains Mono', 'SZ Sans SC', ui-monospace, monospace;
+
+  /* 字号阶梯：越大越轻 */
+  --fs-mega: clamp(7.5rem, 28vw, 30rem); /* 100 */
+  --fs-num: clamp(9rem, 26vw, 26rem); /* 100 */
+  --fs-h1: clamp(2.5rem, 5vw, 4.5rem); /* 300 */
+  --fs-h2: clamp(1.75rem, 3vw, 2.75rem); /* 300 */
+  --fs-lead: clamp(1.125rem, 1.6vw, 1.375rem); /* 400 */
+  --fs-body: 1.0625rem; /* 400 */
+  --fs-hud: 0.75rem; /* 400, mono: 12 px, the floor for Chinese type, labels included (A-16) */
+
+  --gutter: clamp(1.25rem, 5vw, 4.5rem);
+  --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+}

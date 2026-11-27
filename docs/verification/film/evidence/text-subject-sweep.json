@@ -1,0 +1,153 @@
+{
+  "schema_version": 1,
+  "film_build": "film/hf after the 2026-11-27 framing fixes and the turn line in two rows (20:09 北京时间)",
+  "step_s": 0.1,
+  "threshold_px": 22,
+  "clips_with_text": 43,
+  "method": {
+    "subject_boxes": "twin.subjectRects() at film time t (module boxes, solar wings left out) against every text line box of every clip live at t, its markup laid out at rest",
+    "silhouettes": "every mesh, line and point under the ship (docking target included) drawn flat white on black at 960x540; gap = distance from the text line box to the nearest lit pixel, in 1920 px (-1 = a lit pixel inside the box); parts faded below 5 % opacity left dark"
+  },
+  "subject_boxes": {
+    "cv-title": {
+      "min_gap_px": 162,
+      "at_s": 3.2
+    },
+    "cv-span": {
+      "min_gap_px": 128,
+      "at_s": 2.9
+    },
+    "cv-promise": {
+      "min_gap_px": 15,
+      "at_s": 2.6,
+      "note": "box corner only; silhouette 44 px"
+    },
+    "cv-note": {
+      "min_gap_px": 286,
+      "at_s": 2.9
+    },
+    "fl-year": {
+      "min_gap_px": 148,
+      "at_s": 15.5
+    },
+    "fl-b05": {
+      "min_gap_px": 49,
+      "at_s": 15.5
+    },
+    "fl-b12": {
+      "min_gap_px": 338,
+      "at_s": 27.3
+    },
+    "rt-om": {
+      "min_gap_px": 215,
+      "at_s": 50.5
+    },
+    "rt-sm": {
+      "min_gap_px": 192,
+      "at_s": 55
+    },
+    "rt-v": {
+      "min_gap_px": 148,
+      "at_s": 57
+    },
+    "rt-bo": {
+      "min_gap_px": 39,
+      "at_s": 62.7
+    },
+    "rt-chute": {
+      "min_gap_px": 230,
+      "at_s": 65.3
+    },
+    "rt-area": {
+      "min_gap_px": 221,
+      "at_s": 67.4
+    },
+    "rt-retro": {
+      "min_gap_px": 166,
+      "at_s": 70
+    }
+  },
+  "silhouettes": {
+    "rt-bo": {
+      "min_gap_px": 30,
+      "at_s": 63
+    },
+    "rt-om": {
+      "min_gap_px": 37,
+      "at_s": 50.3
+    },
+    "cv-promise": {
+      "min_gap_px": 44,
+      "at_s": 2.2
+    },
+    "fl-year": {
+      "min_gap_px": 44,
+      "at_s": 27.3
+    },
+    "rt-v": {
+      "min_gap_px": 54,
+      "at_s": 57
+    },
+    "fl-b05": {
+      "min_gap_px": 56,
+      "at_s": 15.7
+    },
+    "rt-retro": {
+      "min_gap_px": 63,
+      "at_s": 71
+    },
+    "fl-b12": {
+      "min_gap_px": 81,
+      "at_s": 27.3
+    },
+    "rt-sm": {
+      "min_gap_px": 98,
+      "at_s": 51.2
+    }
+  },
+  "no_subject_in_frame": "the other 29 clips (planet shots, payoff, end card, end-domain)",
+  "before_fixes": {
+    "fl-year": {
+      "subject_boxes": -249,
+      "at_s": 25.9,
+      "what": "2021 over the craft in the Shenzhou-12 docking insert"
+    },
+    "fl-b12": {
+      "subject_boxes": -14,
+      "at_s": 27.3
+    },
+    "rt-v": {
+      "subject_boxes": -143,
+      "at_s": 56.3,
+      "what": "the cast-off propulsion module behind 约 7 公里/秒"
+    },
+    "rt-om": {
+      "silhouettes": -1,
+      "at_s": "46.6-50.4",
+      "what": "solar wing behind 390"
+    },
+    "rt-sm": {
+      "silhouettes": 8,
+      "at_s": 51.2,
+      "what": "solar wing tip next to 145"
+    }
+  },
+  "result": "PASS: every silhouette gap >= 30 px; the one box gap under 22 px (cv-promise, 15 px) is the empty corner of the box, its silhouette gap is 44 px; the turn line clears the planet by 222 px or more",
+  "planet": {
+    "tn-line": {
+      "what": "the turn line 「每一次出发，都要回家」 against the dimmed planet (the planet is not a subjectRects subject, so the sweeps above leave it out)",
+      "method": "rendered frames at 44.6, 45.2, 45.6 and 46.0 s (hyperframes snapshot --browser-gpu); in the rows of the line (y 430-652) the rightmost glyph pixel left of x 900 against the first column from x 760 lit in more than 6 rows",
+      "before": "one row, 84 px from x 192: the red 「回家」 ran into the planet limb at about x 940 (45.6 s)",
+      "after": {
+        "text_right_px": 685,
+        "planet_limb_px": [
+          907,
+          909,
+          910,
+          911
+        ],
+        "min_gap_px": 222
+      }
+    }
+  }
+}

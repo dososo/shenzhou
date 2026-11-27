@@ -1,0 +1,217 @@
+{
+  "schema_version": 1,
+  "checked_at": "2026-11-27T11:43:05.181Z",
+  "base": "https://shenzhou.win/",
+  "build": {
+    "sha256": "5f0d20a2bfd8c98b1e96feccca2bdbcbd0d87cfcfec97aac0a463970bb8639dd",
+    "served_sha256": "5f0d20a2bfd8c98b1e96feccca2bdbcbd0d87cfcfec97aac0a463970bb8639dd",
+    "same": true
+  },
+  "files": [
+    {
+      "path": "dist/THIRD-PARTY-NOTICES.txt",
+      "url": "https://shenzhou.win/THIRD-PARTY-NOTICES.txt",
+      "status": 200,
+      "type": "text/plain; charset=utf-8",
+      "cache": "public, max-age=0, must-revalidate",
+      "sha256": "de3b52b4bfde90c8aaab8bcff6f8736b9c9d3dbf669a664ab7852561035ce75e",
+      "same": true
+    },
+    {
+      "path": "dist/_astro/index.BneFg1c5.css",
+      "url": "https://shenzhou.win/_astro/index.BneFg1c5.css",
+      "status": 200,
+      "type": "text/css; charset=utf-8",
+      "cache": "public, max-age=31536000, immutable",
+      "sha256": "b3655dc7c9c18041f58f5599473ec0866f33f77f785d3467caa8fd33e983f57f",
+      "same": true
+    },
+    {
+      "path": "dist/_astro/index.astro_astro_type_script_index_0_lang.DoOHDAna.js",
+      "url": "https://shenzhou.win/_astro/index.astro_astro_type_script_index_0_lang.DoOHDAna.js",
+      "status": 200,
+      "type": "application/javascript; charset=utf-8",
+      "cache": "public, max-age=31536000, immutable",
+      "sha256": "d735d4f536e5254d90ef1115c0205e464d2c8c632ad5dbc1b541b47c4fc5c93f",
+      "same": true
+    },
+    {
+      "path": "dist/_astro/index.fOJvfYOR.css",
+      "url": "https://shenzhou.win/_astro/index.fOJvfYOR.css",
+      "status": 200,
+      "type": "text/css; charset=utf-8",
+      "cache": "public, max-age=31536000, immutable",
+      "sha256": "7156473bac2d1c3c3900b28d2d3bb052ca2d7291fec03288970a8d57405ab5a9",
+      "same": true
+    },
+    {
+      "path": "dist/apple-touch-icon.png",
+      "url": "https://shenzhou.win/apple-touch-icon.png",
+      "status": 200,
+      "type": "image/png",
+      "cache": "public, max-age=0, must-revalidate",
+      "sha256": "5e7f614bb7e7a4b5899aca282571c1f8da4ca88e13c3b4e971073d8a019eee07",
+      "same": true
+    },
+    {
+      "path": "dist/favicon.svg",
+      "url": "https://shenzhou.win/favicon.svg",
+      "status": 200,
+      "type": "image/svg+xml",
+      "cache": "public, max-age=0, must-revalidate",
+      "sha256": "97aeb88217c3eca2fdefd42096461bab2483b590e95ff317293a69bd690ef70a",
+      "same": true
+    },
+    {
+      "path": "dist/fonts/LICENSES/BarlowCondensed-OFL.txt",
+      "url": "https://shenzhou.win/fonts/LICENSES/BarlowCondensed-OFL.txt",
+      "status": 200,
+      "type": "text/plain; charset=utf-8",
+      "cache": "public, max-age=86400, stale-while-revalidate=604800",
+      "sha256": "186d750eb496a4c17a76385f82be6aea2ac1cf2de074a811d63786cf374ea73f",
+      "same": true
+    },
+    {
+      "path": "dist/fonts/LICENSES/JetBrainsMono-OFL.txt",
+      "url": "https://shenzhou.win/fonts/LICENSES/JetBrainsMono-OFL.txt",
+      "status": 200,
+      "type": "text/plain; charset=utf-8",
+      "cache": "public, max-age=86400, stale-while-revalidate=604800",
+      "sha256": "b2fe5e8987594e9ffd1d2ca52a2f5d73eb8335243893c5d6254b5ad69269591d",
+      "same": true
+    },
+    {
+      "path": "dist/fonts/LICENSES/NotoSansSC-OFL.txt",
+      "url": "https://shenzhou.win/fonts/LICENSES/NotoSansSC-OFL.txt",
+      "status": 200,
+      "type": "text/plain; charset=utf-8",
+      "cache": "public, max-age=86400, stale-while-revalidate=604800",
+      "sha256": "1c05c68c34f9708415aada51f17e1b0092d2cea709bf4a94cd38114f9e73d7d9",
+      "same": true
+    },
+    {
+      "path": "dist/fonts/barlow-condensed-100.woff2",
+      "url": "https://shenzhou.win/fonts/barlow-condensed-100.woff2",
+      "status": 200,
+      "type": "font/woff2",
+      "cache": "public, max-age=86400, stale-while-revalidate=604800",
+      "sha256": "571ecd9b22131049923fda112e993bd32deb68211318b13f219641358617e120",
+      "same": true
+    },
+    {
+      "path": "dist/fonts/barlow-condensed-200.woff2",
+      "url": "https://shenzhou.win/fonts/barlow-condensed-200.woff2",
+      "status": 200,
+      "type": "font/woff2",
+      "cache": "public, max-age=86400, stale-while-revalidate=604800",
+      "sha256": "4189f4821a7e292b6adbea654b2740885fd75f6c0e0f31f079e1e986b829bfd6",
+      "same": true
+    },
+    {
+      "path": "dist/fonts/barlow-condensed-300.woff2",
+      "url": "https://shenzhou.win/fonts/barlow-condensed-300.woff2",
+      "status": 200,
+      "type": "font/woff2",
+      "cache": "public, max-age=86400, stale-while-revalidate=604800",
+      "sha256": "9cffbdd06c47f26171c0619768edbff85d19f57817948cb1856c21b396b169c3",
+      "same": true
+    },
+    {
+      "path": "dist/fonts/barlow-condensed-400.woff2",
+      "url": "https://shenzhou.win/fonts/barlow-condensed-400.woff2",
+      "status": 200,
+      "type": "font/woff2",
+      "cache": "public, max-age=86400, stale-while-revalidate=604800",
+      "sha256": "0b5dc5e735c71ddd4f4ad9a596666c4c0a074d23634b131144910b0f32971f61",
+      "same": true
+    },
+    {
+      "path": "dist/fonts/barlow-condensed-500.woff2",
+      "url": "https://shenzhou.win/fonts/barlow-condensed-500.woff2",
+      "status": 200,
+      "type": "font/woff2",
+      "cache": "public, max-age=86400, stale-while-revalidate=604800",
+      "sha256": "c63ebeff1f566d667ba7cefb9d2aa218e1db57dd86685b194c6a12e1347e6533",
+      "same": true
+    },
+    {
+      "path": "dist/fonts/jetbrains-mono.woff2",
+      "url": "https://shenzhou.win/fonts/jetbrains-mono.woff2",
+      "status": 200,
+      "type": "font/woff2",
+      "cache": "public, max-age=86400, stale-while-revalidate=604800",
+      "sha256": "bba86213a9494d3fca2912d03ee6498993e351d0e3c9ac7ca0c9fe6f97d20c1c",
+      "same": true
+    },
+    {
+      "path": "dist/fonts/sz-sans-sc.woff2",
+      "url": "https://shenzhou.win/fonts/sz-sans-sc.woff2",
+      "status": 200,
+      "type": "font/woff2",
+      "cache": "public, max-age=86400, stale-while-revalidate=604800",
+      "sha256": "93510a192a7e550f2134a1be5cd45df517417d00d49aadade166eb87675bc1c2",
+      "same": true
+    },
+    {
+      "path": "dist/index.html",
+      "url": "https://shenzhou.win/",
+      "status": 200,
+      "type": "text/html; charset=utf-8",
+      "cache": "public, max-age=0, must-revalidate",
+      "sha256": "48fa350ca9bd8e7f2fcb03f93dadb2c920d2bcf5d9d2522979bf6e290664b4b6",
+      "same": true
+    },
+    {
+      "path": "dist/og.jpg",
+      "url": "https://shenzhou.win/og.jpg",
+      "status": 200,
+      "type": "image/jpeg",
+      "cache": "public, max-age=0, must-revalidate",
+      "sha256": "3fe5c9059c048b37599fe348718cc20da83664bc75107f2b69e58dec18be345a",
+      "same": true
+    },
+    {
+      "path": "dist/tex/SOURCES.md",
+      "url": "https://shenzhou.win/tex/SOURCES.md",
+      "status": 200,
+      "type": "text/markdown; charset=utf-8",
+      "cache": "public, max-age=86400, stale-while-revalidate=604800",
+      "sha256": "8dfc34b57805abef02a6aa66b5b0c7bf4e5b6075a0982764241ef5b1b3402652",
+      "same": true
+    },
+    {
+      "path": "dist/tex/earth-clouds.webp",
+      "url": "https://shenzhou.win/tex/earth-clouds.webp",
+      "status": 200,
+      "type": "image/webp",
+      "cache": "public, max-age=86400, stale-while-revalidate=604800",
+      "sha256": "e21722ad56739c20b83bc081c3ff9aacb8a23f510aeecae3d40c511764ec7b77",
+      "same": true
+    },
+    {
+      "path": "dist/tex/earth-day.webp",
+      "url": "https://shenzhou.win/tex/earth-day.webp",
+      "status": 200,
+      "type": "image/webp",
+      "cache": "public, max-age=86400, stale-while-revalidate=604800",
+      "sha256": "14953e4cb2fffd8a23d250676ba57651144bcf6d11d10a86a262789b2be6db4b",
+      "same": true
+    }
+  ],
+  "redirects": [
+    {
+      "from": "https://www.shenzhou.win/",
+      "status": 308,
+      "location": "https://shenzhou.win/",
+      "ok": true
+    },
+    {
+      "from": "http://shenzhou.win/",
+      "status": 308,
+      "location": "https://shenzhou.win/",
+      "ok": true
+    }
+  ],
+  "pass": true,
+  "fails": []
+}

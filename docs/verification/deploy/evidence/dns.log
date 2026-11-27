@@ -1,0 +1,10 @@
+# DNS for shenzhou.win, 2026-11-27 18:06:51 北京时间
+# Queried over DNS-over-HTTPS: this machine's proxy answers plain DNS (port 53) with fake 198.18.x.x addresses.
+shenzhou.win       A      cloudflare-dns.com  status 0 216.150.1.1 (ttl 300) 216.150.16.1 (ttl 300)
+shenzhou.win       A      dns.google          status 0 216.150.1.1 (ttl 300) 216.150.16.1 (ttl 300)
+www.shenzhou.win   CNAME  cloudflare-dns.com  status 0 42ece7c6e4df5316.vercel-dns-016.com. (ttl 300)
+www.shenzhou.win   CNAME  dns.google          status 0 42ece7c6e4df5316.vercel-dns-016.com. (ttl 300)
+shenzhou.win       AAAA   cloudflare-dns.com  status 0 (no answer)
+shenzhou.win       AAAA   dns.google          status 0 (no answer)
+shenzhou.win       NS     cloudflare-dns.com  status 0 adam.ns.cloudflare.com. (ttl 86400) indie.ns.cloudflare.com. (ttl 86400)
+shenzhou.win       NS     dns.google          status 0 indie.ns.cloudflare.com. (ttl 21600) adam.ns.cloudflare.com. (ttl 21600)

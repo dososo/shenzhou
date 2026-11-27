@@ -1,0 +1,1853 @@
+---
+import { chapters, fleet, fleetAxis, fleetOutro, returnSteps, twinMeta, chuteArea } from '../data/twin-copy';
+import { CHAPTERS, SEG_TOTAL, altY } from '../three/twin-keys';
+import { elide, sentence, spaced, words } from '../lib/typeset';
+
+const pad = (i: number) => String(i).padStart(2, '0');
+const N = CHAPTERS.length;
+const ch = Object.fromEntries(chapters.map((c) => [c.id, c]));
+const num = (id: string) => pad(CHAPTERS.indexOf(id) + 1);
+const day = (s: string) => s.slice(0, 10).replaceAll('-', '.');
+/** Dates inside running text in the same 2026.01.19 form the cards use. */
+const dotDates = (s: string) => s.replace(/(\d{4})-(\d{2})-(\d{2})/g, '$1.$2.$3');
+const hm = (s: string) => (s.length > 10 ? s.slice(11, 16) : '');
+const chars = (s: string) => [...s];
+// one no-break space wherever Han meets a digit or a Latin letter, in data and template text alike (the
+// site's 中英文间空格): with the leads set to break only at punctuation (word-break: keep-all), a line
+// never parts 「2」 from 「米」 (src/lib/typeset.ts)
+const nb = spaced;
+// card text breaks between words only (<wbr> under keep-all): no 「拉 / 开」; crew names stay whole
+const crewNames = fleet.flatMap((m) => (m.crew ? m.crew.split('、') : []));
+const wrap = (s: string) => words(s, crewNames);
+/** a card's running sentence: spaced, the elision set as 「……」, ending in 「。」, broken by word */
+const prose = (s: string) => wrap(sentence(elide(spaced(s))));
+/** a card headline: the same without the full stop */
+const headline = (s: string) => wrap(elide(spaced(s)));
+const engineering = chapters.filter((c) => c.id !== 'orbit' && c.id !== 'fleet');
+const { sz24, roles, cn } = twinMeta;
+const blackout = returnSteps.find((r) => r.band);
+/** odometer strips: three copies of 0–9, the wheel rests on the middle one */
+const strip = Array.from({ length: 30 }, (_, i) => i % 10);
+---
+<section id="twin" class="twin" data-chapter="orbit" aria-labelledby="twin-title" style={`--story:${SEG_TOTAL}`}>
+  <div class="tw-stage" data-stage>
+    <div class="tw-scrim" aria-hidden="true"><i class="tw-scrim__ruler"></i></div>
+
+    <!-- top bar -->
+    <header class="tw-top">
+      <p class="tw-brand"><span class="tw-mark" aria-hidden="true"></span><span class="tw-brand__n">神舟</span><span class="tw-brand__s mono">SHENZHOU 1—24</span></p>
+      <ol class="tw-meter" aria-hidden="true">
+        {fleet.map((m) => <li data-seg data-crewed={m.crewed ? '1' : '0'}></li>)}
+      </ol>
+      <div class="tw-top__r">
+        <p class="tw-count mono" aria-hidden="true"><span data-step>01</span><i></i><span>{pad(N)}</span></p>
+        <button class="tw-snd" type="button" data-sound aria-pressed="false" aria-label="声音">
+          <span class="tw-snd__bars" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></span>
+          <span class="mono" data-sound-label>声音 · 关</span>
+        </button>
+      </div>
+    </header>
+
+    <!-- 01 orbit: hero -->
+    <article class="tw-hero tw-rise" data-ch="orbit" aria-labelledby="twin-title">
+      <p class="tw-kick mono"><span>{num('orbit')}</span><i></i><span>{twinMeta.firstYear}—{twinMeta.lastYear}</span></p>
+      <h1 id="twin-title" class="tw-hero__title"><span class="tw-split">{chars(ch.orbit.title).map((c, i) => <span style={`--i:${i}`}>{c}</span>)}</span></h1>
+      <p class="tw-hero__en mono">{ch.orbit.en}</p>
+      <p class="tw-hero__lead">{ch.orbit.lead.split('；').map((part, i, all) => <span>{nb(part)}{i < all.length - 1 ? '；' : ''}</span>)}</p>
+      <dl class="tw-nums">
+        {ch.orbit.big.map((b) => (
+          <div><dt class="mono">{b.label}</dt><dd><span class="num" data-count-to={b.n}>{b.n}</span><span class="tw-unit">{b.unit}</span></dd></div>
+        ))}
+      </dl>
+    </article>
+    <aside class="tw-latest tw-rise" data-ch="orbit" aria-label={`第${cn(sz24.number)}艘`}>
+      <p class="tw-latest__head"><span class="tw-k mono">第 <span class="tw-k__n">{sz24.number}</span> 艘</span><span class="tw-latest__name">{sz24.name}</span></p>
+      <dl class="tw-latest__list">
+        <div><dt class="mono">发射</dt><dd>{day(sz24.launch)} {hm(sz24.launch)}<span class="tw-latest__tz mono">北京时间</span></dd></div>
+        <div class="tw-latest__dock"><dt class="mono">对接</dt><dd>{hm(sz24.dock)} · {sz24.port}</dd></div>
+        <div><dt class="mono">乘组</dt><dd>{sz24.crew}</dd></div>
+      </dl>
+    </aside>
+    <p class="tw-hint mono" data-ch="orbit" aria-hidden="true"><i></i><span>向下滚动</span><span class="tw-hint__sep">·</span><span>拖动可旋转</span></p>
+
+    <!-- 02 fleet: one orbit per flight -->
+    <div class="tw-fleet" data-ch="fleet">
+      <article class="tw-fx tw-rise" data-fleet-phase="intro" aria-labelledby="ch-fleet">
+        <p class="tw-kick mono"><span>{num('fleet')}</span><i></i><span>{ch.fleet.en}</span></p>
+        <h2 id="ch-fleet" class="tw-title"><span class="tw-split">{chars(ch.fleet.title).map((c, i) => <span style={`--i:${i}`}>{c}</span>)}</span></h2>
+        <p class="tw-lead">{nb(ch.fleet.lead)}</p>
+        <dl class="tw-nums">
+          {ch.fleet.big.map((b) => (
+            <div><dt class="mono">{b.label}</dt><dd><span class="num" data-count-to={b.n}>{b.n}</span><span class="tw-unit">{b.unit}</span></dd></div>
+          ))}
+        </dl>
+        <p class="tw-legend mono"><span class="tw-legend__c"><i class="is-red"></i>载人</span><span class="tw-legend__c"><i></i>无人</span><span>每条轨道代表一次飞行 · 示意</span></p>
+      </article>
+
+      <div class="tw-deck" data-deck>
+      <p class="tw-odo num" data-fleet-phase="mission" aria-hidden="true">
+        <span class="tw-odo__w" data-odo><span class="tw-odo__s">{strip.map((d) => <span>{d}</span>)}</span></span><span class="tw-odo__w" data-odo><span class="tw-odo__s">{strip.map((d) => <span>{d}</span>)}</span></span>
+      </p>
+      <ol class="tw-cards" data-cards>
+        {fleet.map((m) => (
+          <li class="fc" data-mission data-crewed={m.crewed ? '1' : '0'} data-name={m.name}>
+            <article aria-labelledby={`fc-${m.id}`}>
+              <p class="fc__tag mono"><i></i>{m.crewed ? '载人飞行' : '无人飞行'}</p>
+              <h3 id={`fc-${m.id}`} class="fc__name">{m.name}</h3>
+              <p class="fc__head">{headline(m.headline).map((w, i) => <>{i > 0 && <wbr />}{w}</>)}</p>
+              {m.story && <p class="fc__story">{prose(m.story).map((w, i) => <>{i > 0 && <wbr />}{w}</>)}</p>}
+              <dl class="fc__facts">
+                <div><dt class="mono">发射</dt><dd>{day(m.launch)}<span class="fc__t">{hm(m.launch)}</span></dd></div>
+                {m.landing && (
+                  <div>
+                    <dt class="mono">{m.landingLabel}</dt>
+                    <dd>
+                      {day(m.landing)}
+                      {hm(m.landing) && <span class="fc__t">{hm(m.landing)}</span>}
+                      {m.returnNote && <span class="fc__rn">{prose(dotDates(m.returnNote)).map((w, i) => <>{i > 0 && <wbr />}{w}</>)}</span>}
+                    </dd>
+                  </div>
+                )}
+                {m.duration && <div><dt class="mono">{m.durationLabel}</dt><dd>{spaced(m.duration)}</dd></div>}
+                {m.crew && (
+                  <div class="fc__crew">
+                    <dt class="mono">航天员</dt>
+                    <dd>{m.crew.split('、').map((p) => <span class={p === m.commander ? 'is-cmd' : undefined}>{p}{p === m.commander && <em class="mono">指令长</em>}</span>)}</dd>
+                  </div>
+                )}
+              </dl>
+            </article>
+          </li>
+        ))}
+      </ol>
+      </div>
+
+      <article class="tw-fx tw-fx--outro tw-rise" data-fleet-phase="outro" aria-label="二十四次飞行">
+        <p class="tw-kick mono"><span>{twinMeta.firstYear}</span><i></i><span>{twinMeta.lastYear}</span></p>
+        <h2 class="tw-title"><span class="tw-split">{chars('二十四条轨道').map((c, i) => <span style={`--i:${i}`}>{c}</span>)}</span></h2>
+        <dl class="tw-nums">
+          <div><dt class="mono">无人飞行</dt><dd><span class="num" data-count-to={String(24 - fleetOutro.crewedCount)}>{24 - fleetOutro.crewedCount}</span><span class="tw-unit">次</span></dd></div>
+          <div><dt class="mono">载人飞行</dt><dd><span class="num" data-count-to={String(fleetOutro.crewedCount)}>{fleetOutro.crewedCount}</span><span class="tw-unit">次</span></dd></div>
+        </dl>
+        {fleetOutro.people && <p class="tw-lead">{nb(fleetOutro.people)}。</p>}
+      </article>
+
+      <div class="tw-axis" aria-hidden="true">
+        <div class="tw-axis__line">
+          {fleetAxis.years.map((y, i, all) => <span class="tw-axis__year mono" data-end={i === 0 ? 'first' : i === all.length - 1 ? 'last' : undefined} style={`--t:${fleetAxis.pos(y)}`}>{y}</span>)}
+          {fleet.map((m) => <i data-axis-tick data-t={m.t} data-crewed={m.crewed ? '1' : '0'} style={`--t:${m.t}`}></i>)}
+        </div>
+      </div>
+    </div>
+    <span class="tw-headring" data-head-ring aria-hidden="true"></span>
+
+    <!-- 03–08 engineering and the return -->
+    {engineering.map((c) => (
+      <article class="tw-ch tw-rise" data-ch={c.id} aria-labelledby={`ch-${c.id}`}>
+        <p class="tw-kick mono"><span>{num(c.id)}</span><i></i><span>{c.en}</span></p>
+        <h2 id={`ch-${c.id}`} class="tw-title"><span class="tw-split">{chars(c.title).map((x, i) => <span style={`--i:${i}`}>{x}</span>)}</span></h2>
+        <p class="tw-lead">{nb(c.lead)}</p>
+        <dl class="tw-nums">
+          {c.big.map((b) => (
+            <div><dt class="mono">{b.label}</dt><dd><span class="num" data-count-to={b.n}>{b.n}</span><span class="tw-unit">{b.unit}</span></dd></div>
+          ))}
+        </dl>
+      </article>
+    ))}
+
+    <!-- altitude ruler (return chapters) -->
+    <div class="tw-alt" data-alt aria-hidden="true">
+      <p class="tw-alt__h mono">高度 · 示意</p>
+      <div class="tw-alt__rail">
+        {blackout?.band && <span class="tw-alt__band" style={`--a:${altY(blackout.band[0])};--b:${altY(blackout.band[1])}`}></span>}
+        {returnSteps.map((r) => (
+          <p class="tw-alt__tick" data-alt-km={r.km} style={`--y:${altY(r.km)}`}><span class="tw-alt__l">{r.label}</span><span class="tw-alt__a mono">{r.at}</span></p>
+        ))}
+        <p class="tw-alt__marker" data-alt-marker><span class="num" data-alt-val>390</span><span class="mono">公里</span><span class="tw-alt__ev" data-alt-ev></span></p>
+      </div>
+    </div>
+
+    <!-- chapter navigation -->
+    <nav class="tw-nav" aria-label="章节">
+      <button class="tw-play" type="button" data-play aria-pressed="false" aria-label="自动播放"><span aria-hidden="true"></span><svg class="tw-play__ring" viewBox="0 0 36 36" aria-hidden="true"><circle cx="18" cy="18" r="17.5" pathLength="1"></circle></svg></button>
+      <div class="tw-nav__track">
+        <span class="tw-nav__fill" data-nav-fill></span>
+        {chapters.map((c, i) => (
+          <button type="button" class="tw-nav__tick" data-go={i} style={`--x:${i / (N - 1)}`}><span class="mono">{pad(i + 1)}</span><span class="tw-nav__l">{c.short}</span></button>
+        ))}
+      </div>
+    </nav>
+    <p class="tw-foot mono">三维为示意模型，非工程图纸 · 文字与数据出处见页末</p>
+
+    <!-- leader-line labels -->
+    <svg class="tw-lines" data-lines aria-hidden="true"></svg>
+    <div class="tw-labels" aria-hidden="true">
+      <div class="tw-label" data-anchor="om" data-anchor-b="om_b" data-chapters="modules" data-dx="64" data-dy="-96"><p class="tw-label__n">轨道舱<span class="mono">ORBITAL MODULE</span></p><p class="tw-label__r">{roles.om}</p></div>
+      <div class="tw-label" data-anchor="rc" data-anchor-b="rc_b" data-chapters="modules" data-dx="-36" data-dy="-150"><p class="tw-label__n">返回舱<span class="mono">DESCENT MODULE</span></p><p class="tw-label__r">{roles.rc}</p></div>
+      <div class="tw-label" data-anchor="sm" data-anchor-b="sm_b" data-chapters="modules" data-dx="-150" data-dy="-118"><p class="tw-label__n">推进舱<span class="mono">SERVICE MODULE</span></p><p class="tw-label__r">{roles.sm}</p></div>
+      <div class="tw-label" data-anchor="target" data-chapters="dock" data-dx="56" data-dy="-120"><p class="tw-label__n">对接口<span class="mono">DOCKING PORT</span></p></div>
+      <div class="tw-label" data-anchor="om" data-anchor-b="om_b" data-chapters="om-sep" data-dx="56" data-dy="-104"><p class="tw-label__n">轨道舱<span class="mono">ORBITAL MODULE</span></p></div>
+      <div class="tw-label" data-anchor="rc" data-anchor-b="rc_b" data-chapters="om-sep,sm-sep" data-dx="-40" data-dy="-136"><p class="tw-label__n">返回舱<span class="mono">DESCENT MODULE</span></p></div>
+      <div class="tw-label" data-anchor="sm" data-anchor-b="sm_b" data-chapters="sm-sep" data-dx="-84" data-dy="-64"><p class="tw-label__n">推进舱<span class="mono">SERVICE MODULE</span></p></div>
+      <div class="tw-label" data-anchor="chute" data-chapters="home" data-dx="56" data-dy="-20"><p class="tw-label__n">主伞<span class="mono">MAIN PARACHUTE</span></p><p class="tw-label__r">{chuteArea} 平方米</p></div>
+      <p class="tw-headtag" data-head><span data-head-name></span></p>
+    </div>
+    <div class="tw-reticle" data-reticle aria-hidden="true"><span><i></i><i></i><i></i><i></i></span></div>
+  </div>
+
+  <div class="tw-spacer" aria-hidden="true"></div>
+</section>
+
+<style>
+  .twin {
+    --fg: var(--paper);
+    --fg-2: rgb(221 227 239 / 0.8);
+    --fg-3: rgb(221 227 239 / 0.66);
+    --line: rgb(221 227 239 / 0.14);
+    --accent: var(--red);
+    /* red for small text (the commander tag) */
+    --accent-ink: var(--red-ink);
+    /* the halo under small type: space dark; the sky's own blue in daylight */
+    --halo: 1 4 9;
+    --nav-h: 5.25rem;
+    /* phones: how far above the copy the scrim fades out (see the phone rules) */
+    --copy-fall: 8.5rem;
+    position: relative;
+    z-index: 1;
+    color: var(--fg);
+    transition:
+      --copy-top 0.9s var(--ease-out),
+      --copy-fall 0.9s var(--ease-out);
+  }
+  /* the fleet copy stands on empty space under the planet: the falloff stays short, off the globe */
+  .twin[data-chapter='fleet'] {
+    --copy-fall: 2rem;
+  }
+  /* daylight landing: the sky is far brighter than space, so the ink steps up. The primary ink steps up
+     with the rest, so what is current or passed (the ruler's passed readings, the chapter in the nav)
+     stays the brightest line: left in paper white it fell below the secondary ink, and a passed reading
+     over the horizon glow measured 4.37:1 (gate, 1280 × 720) */
+  .twin[data-chapter='home'] {
+    --fg: rgb(244 247 252);
+    --fg-2: rgb(244 247 252 / 0.9);
+    --fg-3: rgb(244 247 252 / 0.8);
+    --line: rgb(244 247 252 / 0.34);
+    --halo: 6 20 48;
+  }
+  .tw-stage {
+    position: sticky;
+    top: 0;
+    height: 100vh;
+    height: 100svh;
+    overflow: hidden;
+    touch-action: pan-y;
+    cursor: grab;
+    user-select: none;
+  }
+  .tw-stage:active {
+    cursor: grabbing;
+  }
+  .tw-spacer {
+    height: calc(var(--story) * 1vh);
+  }
+  .mono {
+    font-family: var(--font-mono);
+    font-size: var(--fs-hud);
+    font-weight: 400;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+  }
+  .num {
+    font-family: var(--font-num);
+    font-variant-numeric: tabular-nums;
+  }
+  .tw-k {
+    color: var(--fg-2);
+  }
+  /* the tracking of the mono label would part 「2 4」: the number keeps its digits together */
+  .tw-k__n {
+    letter-spacing: 0.02em;
+  }
+
+  /* legibility: soft falloffs anchored to the frame edges, like the vignette of a lens: no panel, no
+     blur of the scene, never a shape of its own. Night (::before) carries the bar, the copy corner and
+     the copy column; day (::after) is the same in the sky's own blue for the homecoming, plus the
+     altitude ruler on the right; the night chapters with the altitude ruler add a falloff on the
+     right edge. Each layer only fades, so a
+     change of chapter is a cross-fade. */
+  .tw-scrim,
+  .tw-scrim::before,
+  .tw-scrim::after,
+  .tw-scrim i {
+    position: absolute;
+    inset: 0;
+    pointer-events: none;
+  }
+  .tw-scrim::before,
+  .tw-scrim::after,
+  .tw-scrim i {
+    content: '';
+    transition: opacity 1s linear;
+  }
+  .tw-scrim::before,
+  .tw-scrim::after {
+    background:
+      linear-gradient(0deg, rgb(var(--s) / 0.82) 0%, rgb(var(--s) / 0.52) 10%, rgb(var(--s) / 0.14) 18%, rgb(var(--s) / 0) 25%),
+      radial-gradient(ellipse 72% 78% at 0% 100%, rgb(var(--s) / 0.7) 0%, rgb(var(--s) / 0.56) 38%, rgb(var(--s) / 0.3) 68%, rgb(var(--s) / 0) 100%),
+      linear-gradient(90deg, rgb(var(--s) / 0.72) 0%, rgb(var(--s) / 0.58) 22%, rgb(var(--s) / 0.3) 40%, rgb(var(--s) / 0.1) 52%, rgb(var(--s) / 0) 62%);
+  }
+  .tw-scrim::before {
+    --s: 1 2 4;
+  }
+  /* day: the zenith is the sky's darkest blue, which also seats the top bar */
+  .tw-scrim::after {
+    --s: 6 20 48;
+    opacity: 0;
+    background:
+      linear-gradient(180deg, rgb(var(--s) / 0.5) 0%, rgb(var(--s) / 0.26) 7%, rgb(var(--s) / 0) 15%),
+      linear-gradient(270deg, rgb(var(--s) / 0.6) 0%, rgb(var(--s) / 0.36) 18%, rgb(var(--s) / 0) 36%),
+      linear-gradient(0deg, rgb(var(--s) / 0.82) 0%, rgb(var(--s) / 0.52) 10%, rgb(var(--s) / 0.14) 18%, rgb(var(--s) / 0) 25%),
+      radial-gradient(ellipse 72% 78% at 0% 100%, rgb(var(--s) / 0.7) 0%, rgb(var(--s) / 0.56) 38%, rgb(var(--s) / 0.3) 68%, rgb(var(--s) / 0) 100%),
+      linear-gradient(90deg, rgb(var(--s) / 0.72) 0%, rgb(var(--s) / 0.58) 22%, rgb(var(--s) / 0.3) 40%, rgb(var(--s) / 0.1) 52%, rgb(var(--s) / 0) 62%);
+  }
+  .tw-scrim i {
+    opacity: 0;
+  }
+  .tw-scrim__ruler {
+    background: linear-gradient(270deg, rgb(1 2 4 / 0.74) 0%, rgb(1 2 4 / 0.58) 14%, rgb(1 2 4 / 0.28) 26%, rgb(1 2 4 / 0) 38%);
+  }
+  /* portrait tablets: the ruler's readings reach further in from the edge, over the bright limb (night)
+     and over the glow of the horizon (day); phones show no readings and set their own falloff below */
+  @media (max-aspect-ratio: 4/5) {
+    .tw-scrim__ruler {
+      background: linear-gradient(270deg, rgb(1 2 4 / 0.86) 0%, rgb(1 2 4 / 0.78) 18%, rgb(1 2 4 / 0.5) 28%, rgb(1 2 4 / 0) 40%);
+    }
+    .tw-scrim::after {
+      background:
+        linear-gradient(180deg, rgb(var(--s) / 0.5) 0%, rgb(var(--s) / 0.26) 7%, rgb(var(--s) / 0) 15%),
+        linear-gradient(270deg, rgb(var(--s) / 0.8) 0%, rgb(var(--s) / 0.7) 18%, rgb(var(--s) / 0.42) 28%, rgb(var(--s) / 0) 40%),
+        linear-gradient(0deg, rgb(var(--s) / 0.82) 0%, rgb(var(--s) / 0.52) 10%, rgb(var(--s) / 0.14) 18%, rgb(var(--s) / 0) 25%),
+        radial-gradient(ellipse 72% 78% at 0% 100%, rgb(var(--s) / 0.7) 0%, rgb(var(--s) / 0.56) 38%, rgb(var(--s) / 0.3) 68%, rgb(var(--s) / 0) 100%),
+        linear-gradient(90deg, rgb(var(--s) / 0.72) 0%, rgb(var(--s) / 0.58) 22%, rgb(var(--s) / 0.3) 40%, rgb(var(--s) / 0.1) 52%, rgb(var(--s) / 0) 62%);
+    }
+  }
+  .twin[data-chapter='om-sep'] .tw-scrim__ruler,
+  .twin[data-chapter='sm-sep'] .tw-scrim__ruler,
+  .twin[data-chapter='reentry'] .tw-scrim__ruler,
+  .twin[data-chapter='home'] .tw-scrim::after {
+    opacity: 1;
+  }
+  .twin[data-chapter='home'] .tw-scrim::before {
+    opacity: 0;
+  }
+  /* small type over the scene: a halo hugging the glyphs (map-label practice). Nothing shows on the night
+     sky; on bright cloud and on the day sky it is the cushion the letters sit on. Display type stays clean. */
+  .tw-stage {
+    text-shadow: 0 0 1px rgb(var(--halo) / 0.5), 0 0 7px rgb(var(--halo) / 0.55);
+  }
+  .tw-hero__title,
+  .tw-title,
+  .tw-odo,
+  .tw-nums .num {
+    text-shadow: none;
+  }
+
+  /* ------------------------------------------------------------ top bar */
+  .tw-top {
+    position: absolute;
+    inset: 0 0 auto 0;
+    display: grid;
+    grid-template-columns: 1fr auto 1fr;
+    align-items: center;
+    padding: 1.75rem var(--gutter) 0;
+    z-index: 3;
+  }
+  .tw-brand {
+    display: flex;
+    align-items: center;
+    gap: 0.85rem;
+  }
+  .tw-mark {
+    width: 0.5rem;
+    height: 0.5rem;
+    background: var(--accent);
+  }
+  .tw-brand__n {
+    font-size: 0.9375rem;
+    font-weight: 500;
+    letter-spacing: 0.32em;
+  }
+  .tw-brand__s {
+    color: var(--fg-3);
+  }
+  .tw-meter {
+    display: flex;
+    align-items: flex-end;
+    gap: 4px;
+    height: 14px;
+  }
+  .tw-meter li {
+    width: 2px;
+    height: 100%;
+    background: var(--line);
+    transform: scaleY(0.5);
+    transform-origin: bottom;
+    transition:
+      background-color 0.5s linear,
+      transform 0.7s var(--ease-out);
+  }
+  .tw-meter li[data-on] {
+    background: var(--fg);
+    transform: none;
+  }
+  .tw-meter li[data-on][data-crewed='1'] {
+    background: var(--accent);
+  }
+  .tw-top__r {
+    justify-self: end;
+    display: flex;
+    align-items: center;
+    gap: 2.25rem;
+  }
+  .tw-count {
+    display: flex;
+    align-items: center;
+    gap: 0.7rem;
+    color: var(--fg-3);
+  }
+  .tw-count span:first-child {
+    color: var(--fg);
+  }
+  .tw-count i {
+    width: 1.6rem;
+    height: 1px;
+    background: var(--fg-3);
+  }
+  .tw-snd {
+    display: flex;
+    align-items: center;
+    gap: 0.7rem;
+    padding: 0.5rem 0;
+    border: 0;
+    background: none;
+    color: var(--fg-2);
+    font: inherit;
+    cursor: pointer;
+    transition: color 0.3s linear;
+  }
+  .tw-snd:hover,
+  .tw-snd[aria-pressed='true'] {
+    color: var(--fg);
+  }
+  .tw-snd__bars {
+    display: flex;
+    align-items: flex-end;
+    gap: 2px;
+    height: 11px;
+  }
+  /* at rest the bars stand still at uneven heights, dimmed: a level meter switched off, not an
+     ellipsis (A-27); on, they play */
+  .tw-snd__bars i {
+    width: 2px;
+    height: var(--h, 4px);
+    background: currentColor;
+    opacity: 0.5;
+    transition:
+      height 0.4s var(--ease-out),
+      opacity 0.3s linear;
+  }
+  .tw-snd__bars i:nth-child(1) {
+    --h: 4px;
+  }
+  .tw-snd__bars i:nth-child(2) {
+    --h: 8px;
+  }
+  .tw-snd__bars i:nth-child(3) {
+    --h: 11px;
+  }
+  .tw-snd__bars i:nth-child(4) {
+    --h: 6px;
+  }
+  .tw-snd__bars i:nth-child(5) {
+    --h: 3px;
+  }
+  .tw-snd[aria-pressed='true'] .tw-snd__bars i {
+    opacity: 1;
+    animation: tw-eq 1.2s ease-in-out infinite alternate;
+  }
+  .tw-snd__bars i:nth-child(2) {
+    animation-delay: -0.5s !important;
+  }
+  .tw-snd__bars i:nth-child(3) {
+    animation-delay: -0.9s !important;
+  }
+  .tw-snd__bars i:nth-child(4) {
+    animation-delay: -0.2s !important;
+  }
+  .tw-snd__bars i:nth-child(5) {
+    animation-delay: -0.7s !important;
+  }
+  @keyframes tw-eq {
+    from {
+      height: 2px;
+    }
+    to {
+      height: 11px;
+    }
+  }
+
+  /* ------------------------------------------------- shared type blocks */
+  .tw-kick {
+    display: flex;
+    align-items: center;
+    gap: 0.9rem;
+    color: var(--fg-2);
+  }
+  .tw-kick span:first-child {
+    color: var(--fg);
+  }
+  /* the chapter's red: a hairline after the number (small red type cannot hold 4.5:1 on the day sky) */
+  .tw-kick i {
+    width: 2.75rem;
+    height: 1px;
+    background: var(--accent);
+  }
+  .tw-split {
+    display: inline-flex;
+    overflow: hidden;
+    padding: 0.04em 0 0.1em;
+    margin: -0.04em 0 -0.1em;
+  }
+  .tw-split > span {
+    display: inline-block;
+    transform: translateY(108%);
+    transition: transform 0.5s var(--ease-out);
+  }
+  /* display sizes follow the smaller of width and height, so a short laptop screen (1366 × 657 under
+     the browser's bars) keeps the copy column clear of the time axis and the craft */
+  .tw-title {
+    margin-top: 1.5rem;
+    font-size: clamp(3.25rem, min(6.2vw, 12vh), 6.25rem);
+    font-weight: 200;
+    line-height: 1;
+    letter-spacing: 0.1em;
+  }
+  .tw-lead {
+    margin-top: 1.6rem;
+    max-width: 27em;
+    font-size: 1rem;
+    font-weight: 300;
+    line-height: 1.95;
+    color: var(--fg);
+    opacity: 0.86;
+    text-wrap: pretty;
+  }
+  /* leads break at punctuation, the way a typesetter would set a short display paragraph, not in the
+     middle of a word such as 「无线电」; a run too long for the line still wraps */
+  .tw-lead,
+  .tw-hero__lead span {
+    word-break: keep-all;
+    overflow-wrap: break-word;
+  }
+  .tw-nums {
+    margin-top: clamp(1.5rem, 4vh, 2.4rem);
+    display: flex;
+    gap: 3.5rem;
+  }
+  .tw-nums div {
+    display: flex;
+    flex-direction: column-reverse;
+    gap: 0.6rem;
+  }
+  .tw-nums dt {
+    color: var(--fg-2);
+  }
+  .tw-nums dd {
+    display: flex;
+    align-items: baseline;
+    gap: 0.45rem;
+  }
+  .tw-nums .num {
+    font-size: clamp(3.25rem, min(4.6vw, 8.5vh), 4.75rem);
+    font-weight: 100;
+    line-height: 0.9;
+  }
+  .tw-unit {
+    font-size: 0.875rem;
+    color: var(--fg-2);
+  }
+
+  /* ----------------------------------------------- show / hide by state
+     One block of copy per place at a time: the outgoing block fades out first (0.26 s, ease-in), the
+     incoming one starts after it (0.28 s), so two blocks never cross-fade over each other. The HUD's
+     ENTER_DELAY (count-ups) matches the 0.28 s. */
+  [data-ch],
+  [data-fleet-phase],
+  [data-mission] {
+    opacity: 0;
+    visibility: hidden;
+    transition:
+      opacity 0.26s cubic-bezier(0.4, 0, 1, 1),
+      visibility 0s linear 0.26s;
+  }
+  .twin:global(.is-ready) [data-ch][data-on],
+  .twin:global(.is-ready) [data-fleet-phase][data-on],
+  .twin:global(.is-ready) [data-mission][data-on] {
+    opacity: 1;
+    visibility: visible;
+    transition:
+      opacity 0.2s linear 0.28s,
+      visibility 0s linear 0.28s;
+  }
+  /* lines rise into place; a fleet card that is passed leaves upward, one still ahead waits below */
+  .tw-rise > *,
+  .fc article > * {
+    opacity: 0;
+    transform: translateY(var(--from, 1.25rem));
+    transition:
+      opacity 0.26s linear,
+      transform 0.5s var(--ease-out);
+  }
+  .fc[data-past] {
+    --from: -1.25rem;
+  }
+  .twin:global(.is-ready) [data-on].tw-rise > *,
+  .twin:global(.is-ready) .fc[data-on] article > * {
+    opacity: 1;
+    transform: none;
+    transition:
+      opacity 0.9s linear,
+      transform 1.3s var(--ease-out);
+    transition-delay: calc((var(--d, 0) + 280) * 1ms);
+  }
+  .twin:global(.is-ready) [data-on] .tw-split > span {
+    transform: none;
+    transition: transform 1.25s var(--ease-out);
+    transition-delay: calc(var(--i) * 70ms + 400ms);
+  }
+  .tw-rise > :nth-child(2),
+  .fc article > :nth-child(2) {
+    --d: 70;
+  }
+  .tw-rise > :nth-child(3),
+  .fc article > :nth-child(3) {
+    --d: 140;
+  }
+  .tw-rise > :nth-child(4),
+  .fc article > :nth-child(4) {
+    --d: 260;
+  }
+  .tw-rise > :nth-child(5),
+  .fc article > :nth-child(5) {
+    --d: 360;
+  }
+  .tw-rise > :nth-child(6),
+  .fc article > :nth-child(6) {
+    --d: 460;
+  }
+  .tw-rise > :nth-child(n + 7),
+  .fc article > :nth-child(n + 7) {
+    --d: 540;
+  }
+  /* first reveal after the countdown gate: the hero takes its time */
+  .twin:global(.is-ready):not(:global(.is-settled)) .tw-hero > * {
+    transition-duration: 1.6s, 2s;
+  }
+  .twin:global(.is-ready):not(:global(.is-settled)) .tw-hero > *,
+  .twin:global(.is-ready):not(:global(.is-settled)) .tw-latest > * {
+    transition-delay: calc((var(--d, 0) * 2 + 1400) * 1ms);
+  }
+  .twin:global(.is-ready):not(:global(.is-settled)) .tw-latest > * {
+    transition-delay: calc((var(--d, 0) + 2600) * 1ms);
+  }
+  /* the hint waits for the hero on the way in only: a reader who scrolls on at once must not find it
+     still standing on the time axis three seconds later */
+  .twin:global(.is-ready):not(:global(.is-settled)) .tw-hint[data-on] {
+    transition-delay: 3.2s;
+  }
+  .twin:global(.is-ready):not(:global(.is-settled)) .tw-hero .tw-split > span {
+    transition-duration: 1.8s;
+    transition-delay: calc(var(--i) * 140ms + 1300ms);
+  }
+
+  /* -------------------------------------------------------------- hero */
+  /* the block sits on a fixed baseline above the scroll hint, so a short screen trims the air above it */
+  .tw-hero {
+    position: absolute;
+    left: var(--gutter);
+    bottom: calc(var(--nav-h) + clamp(6.25rem, 10vh, 7.5rem));
+    max-width: 36rem;
+  }
+  .tw-hero__title {
+    margin-top: clamp(0.75rem, 2.2vh, 1.6rem);
+    font-size: clamp(5rem, min(12.5vw, 17vh), 12.5rem);
+    font-weight: 200;
+    line-height: 0.9;
+    letter-spacing: 0.08em;
+  }
+  .tw-hero__en {
+    margin-top: clamp(0.9rem, 2.4vh, 1.75rem);
+    letter-spacing: 0.5em;
+    color: var(--fg-2);
+  }
+  .tw-hero__lead {
+    margin-top: clamp(1.1rem, 3vh, 2.25rem);
+    font-size: var(--fs-lead);
+    font-weight: 300;
+    line-height: 1.9;
+  }
+  .tw-hero__lead span {
+    display: block;
+    text-wrap: pretty;
+  }
+  .tw-hero .tw-nums {
+    margin-top: clamp(1.2rem, 3.2vh, 2.4rem);
+  }
+  /* the newest craft hangs from the top bar, in the black above the limb: the cloud deck below the
+     craft is the brightest part of the frame and no small type reads on it */
+  .tw-latest {
+    position: absolute;
+    top: 5.25rem;
+    right: var(--gutter);
+    isolation: isolate;
+    display: grid;
+    grid-template-columns: auto auto;
+    column-gap: 0.9rem;
+    max-width: min(27rem, 42vw);
+  }
+  .tw-latest::before {
+    content: '';
+    grid-column: 1 / -1;
+    width: 1.5rem;
+    height: 1px;
+    margin-bottom: 0.85rem;
+    background: var(--accent);
+  }
+  /* the card stands on the space dark with a soft edge, so the stars stop short of its figures (A-29:
+     a star behind 「08:18」 read as a prime); no blur of what is behind, no border */
+  .tw-latest::after {
+    content: '';
+    position: absolute;
+    inset: -0.4rem -0.6rem;
+    z-index: -1;
+    background: rgb(var(--halo) / 0.9);
+    box-shadow: 0 0 0.75rem 0.25rem rgb(var(--halo) / 0.9);
+    pointer-events: none;
+  }
+  /* one two-column grid for the whole card: the ordinal sits over the labels, the name over the values */
+  .tw-latest__head,
+  .tw-latest__list,
+  .tw-latest__list div {
+    grid-column: 1 / -1;
+    display: grid;
+    grid-template-columns: auto 1fr;
+    grid-template-columns: subgrid;
+    align-items: baseline;
+  }
+  .tw-latest__name {
+    font-size: 1.25rem;
+    font-weight: 300;
+    line-height: 1.3;
+    letter-spacing: 0.06em;
+  }
+  .tw-latest__list {
+    margin-top: 0.55rem;
+    row-gap: 0.1rem;
+    font-size: 0.8125rem;
+    line-height: 1.6;
+  }
+  .tw-latest__list dt {
+    color: var(--fg-2);
+  }
+  .tw-latest__tz {
+    margin-left: 0.9em;
+    color: var(--fg-2);
+  }
+  .tw-hint {
+    position: absolute;
+    left: var(--gutter);
+    bottom: calc(var(--nav-h) + 2.5rem);
+    display: flex;
+    align-items: center;
+    gap: 0.8rem;
+    color: var(--fg-2);
+  }
+  .tw-hint__sep {
+    color: var(--fg-3);
+  }
+  .tw-hint i {
+    width: 1px;
+    height: 2.25rem;
+    background: linear-gradient(var(--fg), transparent);
+    transform-origin: top;
+    animation: tw-drop 2.4s var(--ease-out) infinite;
+  }
+  @keyframes tw-drop {
+    0% {
+      transform: scaleY(0);
+    }
+    60% {
+      transform: scaleY(1);
+      opacity: 1;
+    }
+    100% {
+      transform: scaleY(1);
+      opacity: 0;
+    }
+  }
+
+  /* ------------------------------------------------------------- fleet */
+  .tw-fleet {
+    position: absolute;
+    inset: 0;
+    pointer-events: none;
+    /* every fleet block hangs from the same top edge, so the number and the name never jump */
+    --deck-top: clamp(5.5rem, calc(50vh - 19rem), 12rem);
+  }
+  .tw-fx,
+  .tw-deck {
+    position: absolute;
+    left: var(--gutter);
+    top: var(--deck-top);
+    /* the globe sits right of centre; the column stops well short of it */
+    width: min(28rem, 34vw);
+  }
+  /* one shared number for all 24 flights: two digit wheels roll in the direction of travel */
+  .tw-odo {
+    display: flex;
+    margin: 0 0 clamp(0.5rem, 2.2vh, 1.5rem) -0.04em;
+    font-size: clamp(4rem, min(11vw, 14vh), 11rem);
+    font-weight: 100;
+    line-height: 1;
+    letter-spacing: -0.01em;
+  }
+  .tw-odo__w {
+    display: block;
+    height: 1em;
+    overflow: hidden;
+    -webkit-mask-image: linear-gradient(transparent, #000 16%, #000 84%, transparent);
+    mask-image: linear-gradient(transparent, #000 16%, #000 84%, transparent);
+  }
+  .tw-odo__s {
+    display: flex;
+    flex-direction: column;
+    transition: transform 0.9s var(--ease-out);
+    will-change: transform;
+  }
+  .tw-odo__s span {
+    display: block;
+    height: 1em;
+    text-align: center;
+  }
+  /* the cards share one grid cell: the cell is as tall as the tallest card, and the HUD scales the
+     stack down a little on short screens so it always clears the time axis (--fc-fit) */
+  .tw-cards {
+    display: grid;
+    transform: scale(var(--fc-fit, 1));
+    transform-origin: 0 0;
+  }
+  .fc {
+    grid-area: 1 / 1;
+    position: relative;
+  }
+  .tw-fx--outro .tw-title {
+    font-size: clamp(2.75rem, 4.2vw, 4.25rem);
+  }
+  .tw-legend {
+    margin-top: clamp(1.5rem, 4.5vh, 2.5rem);
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 0.6rem 1.6rem;
+    color: var(--fg-3);
+    text-transform: none;
+  }
+  .tw-legend__c {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.55rem;
+    color: var(--fg-2);
+  }
+  .tw-legend__c i {
+    width: 1.25rem;
+    height: 1px;
+    background: #f0ebe1;
+  }
+  .tw-legend__c i.is-red {
+    background: #e0412c;
+  }
+  .fc__tag {
+    display: flex;
+    align-items: center;
+    gap: 0.6rem;
+    color: var(--fg-2);
+  }
+  .fc__tag i {
+    width: 1.25rem;
+    height: 1px;
+    background: #f0ebe1;
+  }
+  .fc[data-crewed='1'] .fc__tag i {
+    background: var(--accent);
+  }
+  .fc__name {
+    margin-top: clamp(0.5rem, 1.4vh, 0.9rem);
+    font-size: clamp(1.625rem, min(2.7vw, 3.6vh), 2.5rem);
+    font-weight: 300;
+    line-height: 1.2;
+    letter-spacing: 0.08em;
+  }
+  .fc__head {
+    margin-top: clamp(0.5rem, 1.3vh, 0.85rem);
+    font-size: 1.0625rem;
+    font-weight: 400;
+    line-height: 1.7;
+    /* a step below the ship's name, whose light weight would otherwise lose to this line's 400 */
+    color: var(--fg-2);
+    text-wrap: pretty;
+  }
+  /* card text breaks between words only: keep-all holds every word together, the <wbr> between the
+     words (src/lib/typeset.ts) are where a line may end */
+  .fc__head,
+  .fc__story,
+  .fc__rn {
+    word-break: keep-all;
+    overflow-wrap: anywhere;
+  }
+  .fc__story {
+    margin-top: 0.75rem;
+    font-size: 0.9375rem;
+    font-weight: 300;
+    line-height: 1.9;
+    color: var(--fg-2);
+    text-wrap: pretty;
+  }
+  .fc__facts {
+    margin-top: clamp(0.9rem, 2.4vh, 1.6rem);
+    padding-top: clamp(0.7rem, 1.6vh, 1.1rem);
+    border-top: 1px solid var(--line);
+    display: grid;
+    gap: 0.4rem;
+    font-size: 0.875rem;
+    line-height: 1.6;
+  }
+  .fc__facts div {
+    display: grid;
+    grid-template-columns: 4.2em 1fr;
+    gap: 0.9rem;
+  }
+  .fc__facts dt {
+    color: var(--fg-3);
+    padding-top: 0.22em;
+  }
+  .fc__t {
+    margin-left: 0.6em;
+    color: var(--fg-2);
+  }
+  .fc__rn {
+    display: block;
+    margin-top: 0.15rem;
+    font-size: 0.8125rem;
+    font-weight: 300;
+    line-height: 1.65;
+    color: var(--fg-3);
+    text-wrap: pretty;
+  }
+  .fc__crew dd {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.1rem 1.1rem;
+  }
+  .fc__crew em {
+    margin-left: 0.4rem;
+    font-style: normal;
+    font-size: 0.75rem;
+    color: var(--accent-ink);
+    vertical-align: 0.15em;
+  }
+
+  .tw-axis {
+    position: absolute;
+    left: var(--gutter);
+    right: var(--gutter);
+    bottom: calc(var(--nav-h) + 1.75rem);
+    height: 3.25rem;
+    transition: opacity 0.5s linear;
+  }
+  /* before the first flight the line and the ticks wait dimmed; the years stay readable (they are the
+     chapter's only time reference) */
+  .twin:not([data-phase='mission']):not([data-phase='outro']) .tw-axis i {
+    opacity: 0.4;
+  }
+  .twin:not([data-phase='mission']):not([data-phase='outro']) .tw-axis__line {
+    background: rgb(221 227 239 / 0.07);
+  }
+  .tw-axis__line {
+    position: absolute;
+    left: 0;
+    right: 0;
+    top: 1.6rem;
+    height: 1px;
+    background: var(--line);
+  }
+  .tw-axis__year {
+    position: absolute;
+    left: calc(var(--t) * 100%);
+    top: 0.85rem;
+    transform: translateX(-50%);
+    color: var(--fg-3);
+    letter-spacing: 0.1em;
+  }
+  .tw-axis i {
+    position: absolute;
+    left: calc(var(--t) * 100%);
+    top: -4px;
+    width: 1px;
+    height: 9px;
+    background: var(--fg-3);
+    transition:
+      background-color 0.4s linear,
+      transform 0.6s var(--ease-out);
+  }
+  .tw-axis i[data-past] {
+    background: #f0ebe1;
+  }
+  .tw-axis i[data-past][data-crewed='1'] {
+    background: var(--accent);
+  }
+  .tw-axis i[data-on] {
+    background: var(--fg);
+    transform: scaleY(2.2);
+  }
+  /* the current orbit's head: a ring on the orbit, and a callout placed by the label solver */
+  .tw-headring {
+    position: absolute;
+    left: 0;
+    top: 0;
+    width: 0.875rem;
+    height: 0.875rem;
+    margin: -0.4375rem 0 0 -0.4375rem;
+    border: 1px solid var(--fg);
+    border-radius: 50%;
+    opacity: 0;
+    pointer-events: none;
+    will-change: transform, opacity;
+  }
+  .tw-headring::after {
+    content: '';
+    position: absolute;
+    inset: -1px;
+    border: 1px solid var(--fg);
+    border-radius: 50%;
+    animation: tw-ping 2.4s var(--ease-out) infinite;
+  }
+  @keyframes tw-ping {
+    from {
+      transform: scale(1);
+      opacity: 0.55;
+    }
+    to {
+      transform: scale(2.6);
+      opacity: 0;
+    }
+  }
+  /* it rides over bright cloud and across the orbit lines: a solid dark chip (no blur), opaque enough
+     that neither shows through its letters (A-11), one 22 px line centred on the stub */
+  .tw-headtag {
+    position: absolute;
+    left: 0;
+    top: 0;
+    padding: 0 0.5rem;
+    opacity: 0;
+    will-change: transform, opacity;
+    font-size: 0.8125rem;
+    line-height: 22px;
+    letter-spacing: 0.08em;
+    white-space: nowrap;
+    background: rgb(1 7 13 / 0.92);
+  }
+
+  /* ------------------------------------------------ engineering chapters */
+  .tw-ch {
+    position: absolute;
+    left: var(--gutter);
+    bottom: calc(var(--nav-h) + 2.75rem);
+    width: min(32rem, 42vw);
+  }
+
+  /* ---------------------------------------------------- altitude ruler */
+  .tw-alt {
+    position: absolute;
+    /* the readout hangs about 3rem right of the rail: where the gutter is narrower, the rail moves in */
+    right: max(var(--gutter), 4.25rem);
+    top: 17vh;
+    bottom: calc(var(--nav-h) + 5.5rem);
+    width: 12rem;
+    opacity: 0;
+    transition: opacity 0.6s linear;
+  }
+  .tw-alt[data-on] {
+    opacity: 1;
+  }
+  .tw-alt__h {
+    position: absolute;
+    right: 0;
+    top: -2.4rem;
+    color: var(--fg-3);
+  }
+  .tw-alt__rail {
+    position: absolute;
+    right: 0;
+    top: 0;
+    bottom: 0;
+    width: 100%;
+    border-right: 1px solid var(--line);
+  }
+  .tw-alt__band {
+    position: absolute;
+    right: -1px;
+    top: calc(var(--a) * 100%);
+    height: calc((var(--b) - var(--a)) * 100%);
+    width: 3px;
+    background: repeating-linear-gradient(0deg, var(--fg-3) 0 2px, transparent 2px 5px);
+  }
+  .tw-alt__tick {
+    position: absolute;
+    right: 0;
+    top: calc(var(--y) * 100%);
+    display: flex;
+    align-items: baseline;
+    gap: 0.7rem;
+    transform: translateY(-50%);
+    padding-right: 0.9rem;
+    font-size: 0.75rem;
+    line-height: 1;
+    white-space: nowrap;
+    color: var(--fg-2);
+    transition: color 0.4s linear;
+  }
+  .tw-alt__tick::after {
+    content: '';
+    position: absolute;
+    right: 0;
+    top: 50%;
+    width: 0.45rem;
+    height: 1px;
+    background: currentColor;
+  }
+  .tw-alt__tick[data-passed] {
+    color: var(--fg);
+  }
+  .tw-alt__a {
+    font-size: var(--fs-hud);
+    letter-spacing: 0.06em;
+    text-transform: none;
+  }
+  .tw-alt__marker {
+    position: absolute;
+    right: -0.9rem;
+    top: calc(var(--y, 0) * 100%);
+    transform: translate(100%, -50%);
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 0.3rem;
+    white-space: nowrap;
+  }
+  .tw-alt__marker::before {
+    content: '';
+    position: absolute;
+    left: calc(-0.9rem - 4px);
+    top: 50%;
+    width: 7px;
+    height: 7px;
+    margin-top: -3.5px;
+    border-radius: 50%;
+    background: var(--accent);
+  }
+  .tw-alt__marker .num {
+    font-size: 1.375rem;
+    font-weight: 200;
+    line-height: 1;
+  }
+  .tw-alt__marker .mono {
+    color: var(--fg-2);
+  }
+  .tw-alt__ev {
+    display: none;
+    font-size: 0.75rem;
+    line-height: 1.3;
+    color: var(--fg);
+  }
+
+  /* ---------------------------------------------------------------- nav */
+  .tw-nav {
+    position: absolute;
+    left: var(--gutter);
+    right: var(--gutter);
+    bottom: 1.75rem;
+    display: flex;
+    align-items: center;
+    gap: 2rem;
+    z-index: 3;
+  }
+  .tw-play {
+    position: relative;
+    flex: none;
+    width: 2.25rem;
+    height: 2.25rem;
+    display: grid;
+    place-items: center;
+    border: 1px solid var(--fg-3);
+    border-radius: 50%;
+    background: none;
+    cursor: pointer;
+    transition: border-color 0.3s linear;
+  }
+  .tw-play:hover {
+    border-color: var(--fg);
+  }
+  .tw-play span {
+    width: 0;
+    height: 0;
+    margin-left: 2px;
+    border-left: 7px solid var(--fg);
+    border-top: 4.5px solid transparent;
+    border-bottom: 4.5px solid transparent;
+  }
+  .tw-play[aria-pressed='true'] span {
+    width: 7px;
+    height: 9px;
+    margin: 0;
+    border: 0;
+    border-left: 2px solid var(--fg);
+    border-right: 2px solid var(--fg);
+  }
+  /* autoplay: the ring over the border fills once per stop (the HUD sets --dwell) */
+  .tw-play__ring {
+    position: absolute;
+    inset: -1px;
+    width: calc(100% + 2px);
+    height: calc(100% + 2px);
+    transform: rotate(-90deg);
+    overflow: visible;
+    pointer-events: none;
+  }
+  .tw-play__ring circle {
+    fill: none;
+    stroke: var(--fg);
+    stroke-width: 1;
+    stroke-dasharray: 1;
+    stroke-dashoffset: 1;
+    opacity: 0;
+  }
+  .tw-play[data-run] .tw-play__ring circle {
+    opacity: 1;
+    animation: tw-dwell var(--dwell, 6s) linear forwards;
+  }
+  @keyframes tw-dwell {
+    from {
+      stroke-dashoffset: 1;
+    }
+    to {
+      stroke-dashoffset: 0;
+    }
+  }
+  /* click feedback: one thin ring spreads from the button or the dot and fades (no glow) */
+  .tw-play::after,
+  .tw-nav__tick::after {
+    content: '';
+    position: absolute;
+    border: 1px solid var(--fg);
+    border-radius: 50%;
+    opacity: 0;
+    pointer-events: none;
+  }
+  .tw-play::after {
+    inset: -1px;
+  }
+  .tw-play.is-pulse::after {
+    animation: tw-pulse 0.7s var(--ease-out);
+  }
+  @keyframes tw-pulse {
+    from {
+      transform: scale(1);
+      opacity: 0.7;
+    }
+    to {
+      transform: scale(1.8);
+      opacity: 0;
+    }
+  }
+  /* every label centres under its dot (A-17: with the end labels flush to the ends, the first two and
+     the last two read as pairs); the dots stand in from the ends by half the widest label */
+  .tw-nav__track {
+    --inset: 1.8rem;
+    position: relative;
+    flex: 1;
+    height: 2.5rem;
+  }
+  .tw-nav__track::before,
+  .tw-nav__fill {
+    content: '';
+    position: absolute;
+    left: var(--inset);
+    right: var(--inset);
+    top: 0;
+    height: 1px;
+    background: var(--line);
+  }
+  .tw-nav__fill {
+    background: var(--fg);
+    transform: scaleX(0);
+    transform-origin: left;
+  }
+  .tw-nav__tick {
+    position: absolute;
+    left: calc(var(--inset) + var(--x) * (100% - 2 * var(--inset)));
+    top: 0;
+    display: flex;
+    align-items: baseline;
+    gap: 0.5rem;
+    padding: 0.85rem 0 0.4rem;
+    border: 0;
+    background: none;
+    color: var(--fg-2);
+    font: inherit;
+    font-size: 0.8125rem;
+    white-space: nowrap;
+    cursor: pointer;
+    transform: translateX(-50%);
+    transition: color 0.3s linear;
+  }
+  .tw-nav__tick::before {
+    content: '';
+    position: absolute;
+    left: 50%;
+    top: -3px;
+    width: 7px;
+    height: 7px;
+    margin-left: -3.5px;
+    border-radius: 50%;
+    background: var(--ink);
+    border: 1px solid var(--fg-3);
+    transition:
+      background-color 0.3s linear,
+      border-color 0.3s linear;
+  }
+  .tw-nav__tick::after {
+    left: 50%;
+    top: -3px;
+    width: 7px;
+    height: 7px;
+    margin-left: -3.5px;
+  }
+  .tw-nav__tick.is-pulse::after {
+    animation: tw-pulse-dot 0.7s var(--ease-out);
+  }
+  @keyframes tw-pulse-dot {
+    from {
+      transform: scale(1);
+      opacity: 0.8;
+    }
+    to {
+      transform: scale(3.6);
+      opacity: 0;
+    }
+  }
+  .tw-nav__tick .mono {
+    font-size: 0.625rem;
+  }
+  .tw-nav__tick:hover {
+    color: var(--fg);
+  }
+  .tw-nav__tick[data-on]::before {
+    background: var(--fg);
+    border-color: var(--fg);
+  }
+  .tw-nav__tick[aria-current] {
+    color: var(--fg);
+  }
+  .tw-nav__tick[aria-current]::before {
+    background: var(--accent);
+    border-color: var(--accent);
+  }
+  /* on a flat plate of the chapter's dark (no blur): in the studio chapters the planet's bright limb is
+     right behind it (A-14); the text keeps the gutter line, the plate reaches past it */
+  .tw-foot {
+    position: absolute;
+    right: calc(var(--gutter) - 0.6rem);
+    bottom: calc(var(--nav-h) + 0.25rem - 0.3rem);
+    padding: 0.3rem 0.6rem;
+    color: var(--fg-2);
+    letter-spacing: 0.08em;
+    text-transform: none;
+    background: rgb(var(--halo) / 0.78);
+  }
+
+  /* ------------------------------------------------------------- labels */
+  .tw-lines {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    pointer-events: none;
+    overflow: visible;
+    color: var(--fg-2);
+  }
+  .tw-labels {
+    position: absolute;
+    inset: 0;
+    pointer-events: none;
+  }
+  .tw-label {
+    position: absolute;
+    left: 0;
+    top: 0;
+    width: max-content;
+    max-width: 14rem;
+    opacity: 0;
+    will-change: transform, opacity;
+    /* map-label halo in the chapter's own dark (night ink, or the day sky's deep blue): a tight edge on
+       every stroke and a soft cushion under the line, so the light type holds over the sunlit hull, the
+       bright limb and the daylight sky alike */
+    text-shadow:
+      0 0 1px rgb(var(--halo) / 0.9),
+      0 0 2px rgb(var(--halo) / 0.8),
+      0 0 5px rgb(var(--halo) / 0.6),
+      0 0 12px rgb(var(--halo) / 0.45);
+  }
+  /* where a label has to stand on the subject (the hull, the sunlit planet) or on the daylight sky, it
+     sits on a flat plate of the chapter's dark, as a readout does on a flight display: square, no blur,
+     no border. It reaches past the text by its padding, so the leader stops just short of it. The label
+     is its own stacking context (will-change), which keeps the plate behind its text. */
+  .tw-label::before {
+    content: '';
+    position: absolute;
+    inset: -0.5rem -0.6rem -0.55rem;
+    z-index: -1;
+    background: rgb(var(--halo) / 0.74);
+    opacity: 0;
+    transition: opacity 0.35s linear;
+  }
+  .tw-label[data-plate]::before,
+  .twin[data-chapter='home'] .tw-label::before {
+    opacity: 1;
+  }
+  .tw-label__n {
+    font-size: 0.9375rem;
+    font-weight: 400;
+    line-height: 1.4;
+    letter-spacing: 0.08em;
+  }
+  .tw-label__n span {
+    display: block;
+    margin-top: 0.15rem;
+    font-size: 0.625rem;
+    color: var(--fg-2);
+  }
+  .tw-label__r {
+    margin-top: 0.45rem;
+    font-size: 0.75rem;
+    line-height: 1.6;
+    color: var(--fg-2);
+    /* pretty, not balance: balancing a Chinese sentence splits words (「航天|员」) to even the lines */
+    text-wrap: pretty;
+  }
+
+  /* drag: four corner ticks around the pointer */
+  .tw-reticle {
+    position: absolute;
+    left: 0;
+    top: 0;
+    z-index: 4;
+    pointer-events: none;
+  }
+  .tw-reticle span {
+    position: absolute;
+    left: -1.25rem;
+    top: -1.25rem;
+    width: 2.5rem;
+    height: 2.5rem;
+    opacity: 0;
+    transform: scale(1.4);
+    transition:
+      opacity 0.2s linear,
+      transform 0.35s var(--ease-out);
+  }
+  .tw-reticle[data-on] span {
+    opacity: 1;
+    transform: none;
+  }
+  .tw-reticle i {
+    position: absolute;
+    width: 0.5rem;
+    height: 0.5rem;
+    border: 0 solid var(--fg-2);
+  }
+  .tw-reticle i:nth-child(1) {
+    left: 0;
+    top: 0;
+    border-width: 1px 0 0 1px;
+  }
+  .tw-reticle i:nth-child(2) {
+    right: 0;
+    top: 0;
+    border-width: 1px 1px 0 0;
+  }
+  .tw-reticle i:nth-child(3) {
+    left: 0;
+    bottom: 0;
+    border-width: 0 0 1px 1px;
+  }
+  .tw-reticle i:nth-child(4) {
+    right: 0;
+    bottom: 0;
+    border-width: 0 1px 1px 0;
+  }
+
+  /* ----------------------------------------------------------- entrance */
+  .twin:not(:global(.is-ready)) .tw-top,
+  .twin:not(:global(.is-ready)) .tw-nav,
+  .twin:not(:global(.is-ready)) .tw-foot {
+    opacity: 0;
+  }
+  .tw-top,
+  .tw-nav,
+  .tw-foot {
+    transition: opacity 1.6s linear 2.8s;
+  }
+  .twin:global(.is-settled) .tw-top,
+  .twin:global(.is-settled) .tw-nav,
+  .twin:global(.is-settled) .tw-foot {
+    transition-delay: 0s;
+  }
+  .twin[data-chapter='orbit'] .tw-foot,
+  .twin[data-chapter='fleet'] .tw-foot {
+    opacity: 0;
+  }
+
+  /* ------------------------------------------------------------- narrow */
+  @media (max-width: 1100px) {
+    .tw-meter,
+    .tw-foot {
+      display: none;
+    }
+    /* without the meter in the middle, the count and the sound switch go back to the right edge */
+    .tw-top {
+      grid-template-columns: 1fr auto;
+    }
+    .tw-alt {
+      width: 9rem;
+    }
+    .tw-alt__l {
+      display: none;
+    }
+  }
+  /* portrait screens: the craft fills the upper band, so the latest flight is left to its card in the fleet */
+  @media (max-aspect-ratio: 4/5) {
+    .tw-latest {
+      display: none;
+    }
+    /* the globe takes the upper band here, so the fleet copy stands on the axis instead of hanging from the top */
+    .tw-fx,
+    .tw-deck {
+      top: auto;
+      bottom: calc(var(--nav-h) + 5.5rem);
+      transform: none;
+      width: auto;
+      right: var(--gutter);
+    }
+  }
+  /* short landscape screens: the flights' number and the card's rules tighten, so the card stands at
+     full size (A-16: scaled to fit, its 12 px labels fell to 8–9 px). 800 px takes in 4:3 screens
+     (1024 × 768), whose narrow column wraps the longest cards (SZ-20, SZ-21) onto more lines */
+  @media (max-height: 800px) and (min-aspect-ratio: 4/5) {
+    .tw-fleet {
+      --deck-top: 5rem;
+    }
+    .tw-odo {
+      font-size: clamp(4rem, min(11vw, 10vh), 11rem);
+      margin-bottom: 0.5rem;
+    }
+    /* with 0.5rem under the number, a passed card that left upward by the full 1.25rem took its tag
+       line through the digits as it faded (gate, 1280 × 720). It leaves by 0.25rem here, so the tag
+       keeps 0.25rem clear of the wheel; a card coming back from above starts there too */
+    .fc[data-past] {
+      --from: -0.25rem;
+    }
+    .fc__head {
+      line-height: 1.6;
+    }
+    .fc__story {
+      line-height: 1.75;
+    }
+    .fc__facts {
+      margin-top: 0.8rem;
+      padding-top: 0.6rem;
+      gap: 0.25rem;
+      line-height: 1.5;
+    }
+    .fc__rn {
+      line-height: 1.5;
+    }
+  }
+  /* short landscape screens (a 768 px laptop under browser chrome): the limb comes up under the card,
+     so it keeps launch and crew; the docking has its own chapter */
+  @media (max-height: 660px) and (min-aspect-ratio: 4/5) {
+    .tw-latest {
+      top: 4.5rem;
+    }
+    .tw-latest__list .tw-latest__dock {
+      display: none;
+    }
+  }
+  @media (max-width: 760px) {
+    .twin {
+      --nav-h: 4.25rem;
+    }
+    .tw-top {
+      padding-top: 1.25rem;
+      grid-template-columns: 1fr auto;
+    }
+    .tw-brand__s,
+    .tw-count {
+      display: none;
+    }
+    .tw-hero {
+      top: auto;
+      bottom: calc(var(--nav-h) + 4.5rem);
+      transform: none;
+      right: var(--gutter);
+    }
+    .tw-hero__title {
+      font-size: 5.5rem;
+    }
+    .tw-hero__lead {
+      font-size: 0.9375rem;
+    }
+    .tw-nums {
+      gap: 2rem;
+    }
+    .tw-nums .num {
+      font-size: 2.75rem;
+    }
+    .tw-latest,
+    .tw-labels,
+    .tw-lines,
+    .tw-headtag,
+    .tw-reticle,
+    .tw-axis__year,
+    .tw-legend span:last-child {
+      display: none;
+    }
+    /* phones: the craft sits in the upper band and the copy stands below it. The falloff holds under the
+       whole of the current chapter's copy (--copy-top, measured by the HUD) and fades out above it over
+       --copy-fall; the day sky keeps its darker zenith for the top bar. */
+    .tw-scrim::before,
+    .tw-scrim::after {
+      background: linear-gradient(
+        0deg,
+        rgb(var(--s) / 0.88) 0%,
+        rgb(var(--s) / 0.76) calc((100% - var(--copy-top)) * 0.5),
+        rgb(var(--s) / 0.68) calc(100% - var(--copy-top)),
+        rgb(var(--s) / 0.5) calc(100% - var(--copy-top) + var(--copy-fall) * 0.24),
+        rgb(var(--s) / 0.22) calc(100% - var(--copy-top) + var(--copy-fall) * 0.6),
+        rgb(var(--s) / 0) calc(100% - var(--copy-top) + var(--copy-fall))
+      );
+    }
+    .tw-scrim::after {
+      background:
+        linear-gradient(180deg, rgb(var(--s) / 0.5) 0%, rgb(var(--s) / 0.26) 7%, rgb(var(--s) / 0) 15%),
+        linear-gradient(
+          0deg,
+          rgb(var(--s) / 0.88) 0%,
+          rgb(var(--s) / 0.76) calc((100% - var(--copy-top)) * 0.5),
+          rgb(var(--s) / 0.68) calc(100% - var(--copy-top)),
+          rgb(var(--s) / 0.5) calc(100% - var(--copy-top) + var(--copy-fall) * 0.24),
+          rgb(var(--s) / 0.22) calc(100% - var(--copy-top) + var(--copy-fall) * 0.6),
+          rgb(var(--s) / 0) calc(100% - var(--copy-top) + var(--copy-fall))
+        );
+    }
+    .tw-scrim i {
+      display: none;
+    }
+    .tw-hint {
+      bottom: calc(var(--nav-h) + 1.25rem);
+    }
+    .tw-fx,
+    .tw-deck,
+    .tw-ch {
+      top: auto;
+      bottom: calc(var(--nav-h) + 4.25rem);
+      transform: none;
+      width: auto;
+      right: var(--gutter);
+    }
+    .tw-odo {
+      font-size: 4.5rem;
+      margin-bottom: 0.75rem;
+    }
+    /* the odometer sits close above the cards: a passed card leaves upward only a little, so its first
+       line never fades through the digits */
+    .fc[data-past] {
+      --from: -0.5rem;
+    }
+    .fc__story {
+      display: none;
+    }
+    .tw-title {
+      font-size: 2.75rem;
+    }
+    .tw-lead {
+      font-size: 0.875rem;
+    }
+    .tw-axis {
+      bottom: calc(var(--nav-h) + 1.25rem);
+      height: 1.5rem;
+    }
+    .tw-axis__line {
+      top: 0.75rem;
+    }
+    .tw-alt {
+      right: var(--gutter);
+      /* the top reading's box keeps 32 px under the top bar (A-34) */
+      top: max(12vh, 6.5rem);
+      bottom: 52vh;
+      width: 3rem;
+    }
+    .tw-alt__tick span,
+    .tw-alt__h {
+      display: none;
+    }
+    .tw-alt__ev:not(:empty) {
+      display: block;
+    }
+    /* the reading hangs left of the rail, its pointer on the rail; with no tick labels and no ruler
+       scrim here it sits in a box of its own, as an altitude readout does on a flight display */
+    .tw-alt__marker {
+      right: 0.9rem;
+      left: auto;
+      transform: translateY(-50%);
+      align-items: flex-end;
+      padding: 0.3rem 0.45rem 0.35rem;
+      background: rgb(var(--halo) / 0.78);
+    }
+    .tw-alt__marker::before {
+      left: auto;
+      right: calc(-0.9rem - 4px);
+    }
+    .tw-nav {
+      gap: 1rem;
+      bottom: 1rem;
+    }
+    /* eight dots and the current chapter's name under its dot (A-20); the numbers and the other names
+       stay for screen readers. Each dot keeps a finger-wide target. */
+    .tw-nav__track {
+      --inset: 1rem;
+    }
+    .tw-nav__tick {
+      min-width: 2.25rem;
+      justify-content: center;
+    }
+    .tw-nav__tick .mono,
+    .tw-nav__tick:not([aria-current]) .tw-nav__l {
+      position: absolute;
+      width: 1px;
+      height: 1px;
+      overflow: hidden;
+      clip-path: inset(50%);
+      white-space: nowrap;
+    }
+    /* the first and last year only (A-20), set as the axis' end caps: the line runs between them, so no
+       tick reaches into a figure (above the line, the current flight's tick, 2.2× tall, ran through
+       「1999」 and the 2021–2026 ticks stood under 「2026」). The caps keep to the gutters: 2.625 rem is a
+       year's width in the axis type (4 figures + tracking, 34 px) and 8 px of air */
+    .tw-axis__line {
+      left: 2.625rem;
+      right: 2.625rem;
+    }
+    .tw-axis__year[data-end] {
+      display: block;
+      top: 0;
+    }
+    .tw-axis__year[data-end='first'] {
+      left: -0.5rem;
+      transform: translate(-100%, -50%);
+    }
+    .tw-axis__year[data-end='last'] {
+      left: calc(100% + 0.5rem);
+      transform: translateY(-50%);
+    }
+  }
+  /* short phones (390 × 664 under Safari's bars): the copy sets tighter, so the planet above the fleet
+     intro keeps a diameter of ≥ 150 px (A-08) and the craft keep their band */
+  @media (max-width: 760px) and (max-height: 720px) {
+    .tw-title {
+      margin-top: 0.75rem;
+      font-size: 2.125rem;
+    }
+    .tw-lead {
+      margin-top: 0.75rem;
+      line-height: 1.62;
+    }
+    .tw-nums {
+      margin-top: 0.8rem;
+      gap: 2.5rem;
+    }
+    .tw-nums div {
+      gap: 0.35rem;
+    }
+    .tw-nums .num {
+      font-size: 2.25rem;
+    }
+  }
+
+  /* ------------------------------------- without JS / WebGL: an article */
+  :global(.no-js) .twin .tw-stage,
+  :global(.no-webgl) .twin .tw-stage {
+    position: relative;
+    height: auto;
+    overflow: visible;
+    padding: 8rem var(--gutter) 5rem;
+    cursor: auto;
+    user-select: auto;
+    background: var(--ink);
+  }
+  :global(.no-js) .twin :is(.tw-spacer, .tw-nav, .tw-labels, .tw-lines, .tw-hint, .tw-alt, .tw-axis, .tw-headtag, .tw-meter, .tw-scrim, .tw-count, .tw-snd, .tw-odo, .tw-headring, .tw-reticle),
+  :global(.no-webgl) .twin :is(.tw-spacer, .tw-nav, .tw-labels, .tw-lines, .tw-hint, .tw-alt, .tw-axis, .tw-headtag, .tw-meter, .tw-scrim, .tw-count, .tw-snd, .tw-odo, .tw-headring, .tw-reticle) {
+    display: none;
+  }
+  :global(.no-js) .twin :is([data-ch], [data-fleet-phase], [data-mission], .tw-rise > *, .fc article > *, .tw-split > span, .tw-top, .tw-foot),
+  :global(.no-webgl) .twin :is([data-ch], [data-fleet-phase], [data-mission], .tw-rise > *, .fc article > *, .tw-split > span, .tw-top, .tw-foot) {
+    opacity: 1;
+    visibility: visible;
+    transform: none;
+  }
+  :global(.no-js) .twin :is(.tw-hero, .tw-latest, .tw-fleet, .tw-fx, .tw-deck, .fc, .tw-ch, .tw-foot),
+  :global(.no-webgl) .twin :is(.tw-hero, .tw-latest, .tw-fleet, .tw-fx, .tw-deck, .fc, .tw-ch, .tw-foot) {
+    position: relative;
+    inset: auto;
+    transform: none;
+    width: auto;
+    max-width: 40rem;
+    margin: 0 0 4.5rem;
+  }
+  :global(.no-js) .twin .tw-deck,
+  :global(.no-webgl) .twin .tw-deck {
+    max-width: none;
+  }
+  :global(.no-js) .twin .tw-cards,
+  :global(.no-webgl) .twin .tw-cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(18rem, 1fr));
+    gap: 3rem var(--gutter);
+    margin-bottom: 4.5rem;
+    transform: none;
+  }
+  :global(.no-js) .twin .fc,
+  :global(.no-webgl) .twin .fc {
+    grid-area: auto;
+    margin: 0;
+  }
+</style>

@@ -1,0 +1,11 @@
+build 7c5455a77c10be04d9fd35320d05629ca9158c1504a2110a51871b60790e54ef (4 html/css/js files under dist/)
+  wheel pass met resistance at y 17203
+
+== 768x1024: 2700 samples · 0 clashes · 1 ghosts · 0 axis marks on text · 0 cut · contrast 0 fails / 0 lines · 0 labels on the craft · 0 page errors · copy after 1087–1087 ms (median 1087)
+  GHOST  20% ×1  [wheel burst 17 +120ms fleet]  「6」 span in .tw-odo__s (1)  ⟂  「神舟十七号」 span in .tw-headtag (0.21)  → evidence/handoff/old/evidence/shots/768x1024-ghost-01.png
+
+== 390x844: 2670 samples · 0 clashes · 0 ghosts · 0 axis marks on text · 0 cut · contrast 0 fails / 0 lines · 0 labels on the craft · 0 page errors · copy after 1100–1100 ms (median 1100)
+
+== 390x664: 2670 samples · 0 clashes · 0 ghosts · 0 axis marks on text · 0 cut · contrast 0 fails / 0 lines · 0 labels on the craft · 0 page errors · copy after 1098–1098 ms (median 1098)
+
+layout FAIL: {"clashes":0,"ghosts":1,"marks_on_text":0,"cut":0,"contrast_fails":0,"contrast_lines":0,"labels_on_craft":0,"page_errors":0,"samples":8040}

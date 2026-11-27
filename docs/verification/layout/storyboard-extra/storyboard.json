@@ -1,0 +1,37 @@
+{
+  "schema_version": 1,
+  "base": "http://127.0.0.1:4321/",
+  "build_sha256": "88252b0182e2736a2d67dcbc4a3e5bf69456131ef7f3fc3ce240e3ca466a37c6",
+  "settle_ms": 2600,
+  "frames": [
+    "orbit",
+    "fleet",
+    "fleet-01",
+    "fleet-05",
+    "fleet-21",
+    "fleet-24",
+    "modules",
+    "dock",
+    "om-sep",
+    "sm-sep",
+    "reentry",
+    "home"
+  ],
+  "viewports": [
+    "1024x768"
+  ],
+  "log": [
+    "1024x768 orbit     f 0.000 settled",
+    "1024x768 fleet     f 1.027 settled",
+    "1024x768 fleet-01  f 1.073 settled",
+    "1024x768 fleet-05  f 1.218 settled",
+    "1024x768 fleet-21  f 1.800 settled",
+    "1024x768 fleet-24  f 1.909 settled",
+    "1024x768 modules   f 3.000 settled",
+    "1024x768 dock      f 4.000 settled",
+    "1024x768 om-sep    f 5.000 settled",
+    "1024x768 sm-sep    f 6.000 settled",
+    "1024x768 reentry   f 7.000 settled",
+    "1024x768 home      f 8.000 settled"
+  ]
+}

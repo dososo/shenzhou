@@ -1,0 +1,76 @@
+# Main-thread re-read, 2026-11-27 (Beijing time), web-reader (text mode, no images).
+# cmse.gov.cn and cnsa.gov.cn do not answer curl from this machine, so these eight pages were read only this way.
+# Each entry: the URL, what the page is, and the sentences or fields the fix relies on, as the page prints them.
+
+https://www.cmse.gov.cn/hty/htydt/201206/t20120624_41264.html   (sz9.S6; sz9.docking keeps it)
+  title  我国首次手控空间交会对接成功 · 发布日期 2012-06-24 · 信息来源 中国载人航天工程网
+  text   「12时38分，神舟九号飞船转由航天员手动控制。就座在中间座椅的航天员刘旺操作平移和姿态控制手柄，控制神舟九号飞船向天宫一号目标飞行器缓缓接近。」
+
+https://www.cmse.gov.cn/fxrw/   (cu1724.C16, sz21.S1; label)
+  title  飞行任务_中国载人航天官方网站 · 栏目列表，没有文章标题和日期
+  lists  神舟二十四号载人发射任务 / 神舟二十三号载人飞行任务 / 天舟十号飞行任务 / 神舟二十二号飞行任务 / 神舟二十一号载人飞行任务 / 天舟九号飞行任务
+  text   神舟二十二号条目「也是中国载人航天工程第1次应急发射任务」；神舟二十一号条目「发射时间 2025年10月31日23时44分」「发射地点 酒泉卫星发射中心」
+
+https://www.cmse.gov.cn/fxrw/index_3.html   (ms0916.M6, sz9.S1, sz10.S1; label)
+  title  飞行任务_中国载人航天官方网站 · 栏目列表，分页条「共5页」，没有标当前页码
+  lists  长征五号B运载火箭首飞任务 / 空间实验室飞行任务 / 天宫一号与神舟十号 / 天宫一号与神舟九号 / 天宫一号与神舟八号 / 神舟七号
+
+https://www.cmse.gov.cn/fxrw/index_4.html   (sz1.S13, sz5.S12, sz6.S11; label)
+  title  飞行任务_中国载人航天官方网站 · 栏目列表（这次只返回了列表主体，没有分页条）
+  lists  神舟六号 / 神舟五号 / 神舟四号 / 神舟三号 / 神舟二号 / 神舟一号
+
+https://www.cnsa.gov.cn/n6758824/n6759009/n6759042/n6759059/c6780596/content.html   (sz2.S1; title, date)
+  title  神舟二号任务 · 发布日期 2017年05月10日（meta PubDate 2017-05-10 16:35）· 面包屑 首页 > 中国航天 > 重大任务 > 中国载人航天工程 > 历次任务
+
+https://www.cnsa.gov.cn/n6758824/n6759009/n6759042/n6759059/c6780599/content.html   (sz5.S1; title, date)
+  title  神舟五号任务 · 发布日期 2017年05月10日（meta PubDate 2017-05-10 16:42）· 面包屑同上
+
+https://www.cnsa.gov.cn/n6758824/n6759008/n6759014/c6794322/content.html   (sz5.S2; title, date)
+  title  神舟五号 · 发布时间 2017-08-25 · 来源 中国载人航天工程网 · 面包屑 首页 > 中国航天 > 宇航产品 > 飞船
+
+https://www.cnsa.gov.cn/n6758823/n6758838/c10726362/content.html   (sz21.S11 = sz22.S7; uncited from sz21.eva and sz22.return_note, kept on sz21.story)
+  title  神舟二十号飞船安全顺利返回东风着陆场 · 发布时间 2026-01-19 · 来源 中国载人航天工程网
+  text   「2026年1月19日0时23分，飞船撤离空间站，以无人状态返回。」（说的是神舟二十号）
+         「为降低神舟二十号飞船返回风险，2025年12月9日，神舟二十一号航天员乘组利用出舱活动机会，在舱外使用高清相机对神舟二十号飞船返回舱舷窗进行了近距离拍摄，进一步确认了返回舱舷窗裂纹的状态。」
+         「此外，前期结合神舟二十二号飞船应急发射，加紧研制并上行了舷窗裂纹处置装置」
+  absent 出舱次数、各次出舱人员与时长：全文只写到 2025-12-09 这一次出舱
+
+# Not re-read by the main thread: the other nine cnsa title pages (c6780597, c6780598, c6780600, c6780601,
+# c6794324, c6794323, c6794321, c6794320, c6794319). Their titles and dates are the subagent's reading
+# (subagent-verify.json); the three pages above, read again here, matched it word for word.
+
+# Two more, read after the fix to back the 撤挂 table (the fix did not depend on them).
+https://www.cmse.gov.cn/xwzx/202410/t20241030_55878.html   (sz19.S5; sz19.docking keeps it)
+  title  神舟十九号载人飞船与空间站组合体完成自主快速交会对接 · 发布日期 2024-10-30 · 信息来源 中国载人航天工程网
+  text   「神舟十九号载人飞船入轨后，于北京时间2024年10月30日11时00分，成功对接于空间站天和核心舱前向端口，整个对接过程历时约6.5小时。」
+
+https://www.cmse.gov.cn/fxrw/tgyhyszjh/dtyw_621/201206/t20120618_23097.html   (sz9.S5; sz9.docking keeps it)
+  title  天宫一号与神舟九号成功实现自动交会对接 · 发布日期 2012-06-18
+  text   「北京时间6月18日14 时14分，随着对接机构的锁紧，天宫一号与神舟九号成功实现自动交会对接。」
+
+# Second round: sources the research had seen only as a search snippet (fixes-2.json).
+https://www.cmse.gov.cn/dmt/tj/tgyhhszbh/201110/t20111026_41742.html   (ms0916.M16; program.tiangong1_launch_bjt)
+  title  天宫一号发射升空（组图） · 发布日期 2011-10-26 · 信息来源 中国载人航天工程网
+  text   「北京时间9月29日晚21时16分，酒泉卫星发射中心载人航天发射场，“长征二号F”T1运载火箭搭载“天宫一号”目标飞行器发射升空。」
+
+https://www.cnsa.gov.cn/n6758823/n6758838/c6771413/content.html   (ms0916.M17; program.tiangong1_launch_bjt)
+  title  天宫一号目标飞行器发射圆满成功 · 页面没有显示发布日期
+  text   「２１时１６分０３秒，随着一声“点火”的口令，承载着天宫一号目标飞行器的火箭在巨大轰鸣声中冲天而起」
+
+https://www.cnsa.gov.cn/n6758968/n6758974/c10579520/content.html   (sz17.S9; sz17.eva)
+  title  神十七乘组央视揭秘首次舱外维修任务细节→ · 发布时间 2024-07-23 · 来源 我们的太空
+  text   第一次：「2023年12月21日14时10分，汤洪波打开问天气闸舱出舱舱门」「随后出舱的唐胜杰在舱壁自主攀爬转移」「经过约7.5小时的出舱活动」
+         第二次：「江新林在机械臂的托举下转移至作业点，汤洪波在舱壁自主转移」「经过约8小时的出舱活动，2024年3月2日13时32分」
+         「除了完成两次出舱任务」
+
+https://www.cmse.gov.cn/fxrw/szqhrw/gffy/200809/t20080928_37864.html   (sz7.S13; sz7.landing_bjt)
+  title  神舟七号载人航天飞行任务圆满完成，_中国载人航天官方网站（<title> 结尾有一个逗号，像是截断）
+  text   「北京时间9月28日17点37分，神舟七号载人飞船返回舱安全着陆于内蒙古预定区域」
+
+# Third check, same day: the source sz15.story keeps after sz15.S16 was uncited (fixes-3.json).
+https://www.cmse.gov.cn/fxrw/sz15/mtjj/202212/t20221208_51878.html   (sz15.S9; sz15.story keeps it)
+  title  新华社：英雄披甲征太空——记神舟十五号航天员 · 发布日期 2022-11-28 · 信息来源 新华社
+  text   「1998年1月5日，邓清明成为航天员大队其中一员」
+         「当年并肩进入航天员大队的我国首批14名航天员中，8人圆梦太空，5人早已停航离队」
+         「2013年，神舟十号载人飞船发射升空后，邓清明作为“备份”马上收拾行李」「无论主份还是备份，都是航天员的本分」
+         「这次是他成为航天员后首次以主份的身份在这里亮相。为了这一刻，他整整等了24年10个月」

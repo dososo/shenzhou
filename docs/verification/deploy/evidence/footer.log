@@ -1,0 +1,32 @@
+# 线上首页 https://shenzhou.win/ 里的维护者页脚，原样摘出（2026-11-27 19:43:12 北京时间）
+<footer class="by" aria-labelledby="by-title" data-astro-cid-bvue54al>
+<div class="by__in" data-astro-cid-bvue54al>
+<h2 id="by-title" class="by__kick" data-astro-cid-bvue54al>
+<span class="by__mark" aria-hidden="true" data-astro-cid-bvue54al>
+</span>维护者 · Maintainer</h2>
+<p class="by__name" data-astro-cid-bvue54al>
+<span data-astro-cid-bvue54al>爆裂队长NEXT</span>
+<span class="by__alias" lang="en" data-astro-cid-bvue54al>BLCaptain</span>
+</p>
+<dl class="by__list" data-astro-cid-bvue54al>
+<div data-astro-cid-bvue54al>
+<dt data-astro-cid-bvue54al>X / Twitter</dt>
+<dd data-astro-cid-bvue54al>
+<a href="https://x.com/thinkszyg" rel="me noopener noreferrer" target="_blank" data-astro-cid-bvue54al>@thinkszyg</a>
+</dd>
+</div>
+<div data-astro-cid-bvue54al>
+<dt data-astro-cid-bvue54al>GitHub</dt>
+<dd data-astro-cid-bvue54al>
+<a href="https://github.com/dososo" rel="me noopener noreferrer" target="_blank" data-astro-cid-bvue54al>github.com/dososo</a>
+</dd>
+</div>
+<div data-astro-cid-bvue54al>
+<dt data-astro-cid-bvue54al>Email</dt>
+<dd data-astro-cid-bvue54al>
+<a href="mailto:blteam2026@outlook.com" data-astro-cid-bvue54al>blteam2026@outlook.com</a>
+</dd>
+</div>
+</dl>
+</div>
+</footer>

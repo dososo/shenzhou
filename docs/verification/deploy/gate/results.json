@@ -1,0 +1,4355 @@
+{
+ "schema_version": 2,
+ "inputs": {
+  "base": "http://127.0.0.1:4321/",
+  "build_sha256": "5f0d20a2bfd8c98b1e96feccca2bdbcbd0d87cfcfec97aac0a463970bb8639dd",
+  "built": [
+   {
+    "path": "dist/_astro/index.BneFg1c5.css",
+    "sha256": "b3655dc7c9c18041f58f5599473ec0866f33f77f785d3467caa8fd33e983f57f"
+   },
+   {
+    "path": "dist/_astro/index.astro_astro_type_script_index_0_lang.DoOHDAna.js",
+    "sha256": "d735d4f536e5254d90ef1115c0205e464d2c8c632ad5dbc1b541b47c4fc5c93f"
+   },
+   {
+    "path": "dist/_astro/index.fOJvfYOR.css",
+    "sha256": "7156473bac2d1c3c3900b28d2d3bb052ca2d7291fec03288970a8d57405ab5a9"
+   },
+   {
+    "path": "dist/index.html",
+    "sha256": "48fa350ca9bd8e7f2fcb03f93dadb2c920d2bcf5d9d2522979bf6e290664b4b6"
+   }
+  ]
+ },
+ "thresholds": {
+  "clash_ratio": 0.1,
+  "clash_opacity": 0.25,
+  "ghost_opacity": 0.12,
+  "contrast_min": {
+   "normal": 4.5,
+   "large": 3
+  },
+  "contrast_background_percentile": 0.95,
+  "contrast_min_opacity": 0.12,
+  "craft_share": 0.02,
+  "craft_see_through": [
+   "target"
+  ],
+  "marks": ".tw-axis i, .tw-axis__line",
+  "mark_opacity": 0.25
+ },
+ "sources": {
+  "contrast": "https://www.w3.org/WAI/WCAG22/Understanding/contrast-minimum.html"
+ },
+ "viewports": [
+  {
+   "viewport": "1440x900",
+   "samples": 802,
+   "clashes": [],
+   "ghosts": [],
+   "marks": [],
+   "cut": [],
+   "contrast": {
+    "lines": 2192,
+    "worst": [
+     {
+      "key": "span.tw-alt__l|冲进大气层",
+      "where": "snap 30 (f 5.000)",
+      "txt": "冲进大气层",
+      "el": "span.tw-alt__l",
+      "fs": 12,
+      "large": false,
+      "alpha": 0.8,
+      "bg": [
+       68,
+       82,
+       98
+      ],
+      "ratio": 4.64,
+      "min": 4.5,
+      "pass": true,
+      "box": [
+       1224,
+       429,
+       1285,
+       443
+      ]
+     },
+     {
+      "key": "span.tw-alt__l|抛防热大底",
+      "where": "snap 33 (f 8.000)",
+      "txt": "抛防热大底",
+      "el": "span.tw-alt__l",
+      "fs": 12,
+      "large": false,
+      "alpha": 0.9,
+      "bg": [
+       76,
+       100,
+       138
+      ],
+      "ratio": 4.89,
+      "min": 4.5,
+      "pass": true,
+      "box": [
+       1240,
+       649,
+       1301,
+       663
+      ]
+     },
+     {
+      "key": "em.mono|指令长",
+      "where": "snap 8 (f 1.255)",
+      "txt": "指令长",
+      "el": "em.mono",
+      "fs": 12,
+      "large": false,
+      "alpha": 1,
+      "bg": [
+       2,
+       3,
+       6
+      ],
+      "ratio": 5.29,
+      "min": 4.5,
+      "pass": true,
+      "box": [
+       193,
+       573,
+       235,
+       586
+      ]
+     },
+     {
+      "key": "span.tw-alt__l|黑障区",
+      "where": "snap 33 (f 8.000)",
+      "txt": "黑障区",
+      "el": "span.tw-alt__l",
+      "fs": 12,
+      "large": false,
+      "alpha": 1,
+      "bg": [
+       77,
+       102,
+       144
+      ],
+      "ratio": 5.4,
+      "min": 4.5,
+      "pass": true,
+      "box": [
+       1227,
+       495,
+       1264,
+       508
+      ]
+     },
+     {
+      "key": "span.tw-alt__l|三级开伞",
+      "where": "snap 33 (f 8.000)",
+      "txt": "三级开伞",
+      "el": "span.tw-alt__l",
+      "fs": 12,
+      "large": false,
+      "alpha": 1,
+      "bg": [
+       78,
+       102,
+       143
+      ],
+      "ratio": 5.4,
+      "min": 4.5,
+      "pass": true,
+      "box": [
+       1244,
+       628,
+       1293,
+       642
+      ]
+     },
+     {
+      "key": "span.tw-alt__a|6 公里",
+      "where": "snap 33 (f 8.000)",
+      "txt": "6 公里",
+      "el": "span.tw-alt__a",
+      "fs": 12,
+      "large": false,
+      "alpha": 0.9,
+      "bg": [
+       70,
+       92,
+       130
+      ],
+      "ratio": 5.45,
+      "min": 4.5,
+      "pass": true,
+      "box": [
+       1311,
+       651,
+       1353,
+       664
+      ]
+     },
+     {
+      "key": "span.tw-alt__a|100 公里",
+      "where": "snap 30 (f 5.000)",
+      "txt": "100 公里",
+      "el": "span.tw-alt__a",
+      "fs": 12,
+      "large": false,
+      "alpha": 0.8,
+      "bg": [
+       61,
+       69,
+       78
+      ],
+      "ratio": 5.51,
+      "min": 4.5,
+      "pass": true,
+      "box": [
+       1295,
+       431,
+       1353,
+       444
+      ]
+     },
+     {
+      "key": "span.tw-nav__l|推返",
+      "where": "snap 0 (f 0.000)",
+      "txt": "推返",
+      "el": "span.tw-nav__l",
+      "fs": 13,
+      "large": false,
+      "alpha": 0.8,
+      "bg": [
+       62,
+       65,
+       71
+      ],
+      "ratio": 5.76,
+      "min": 4.5,
+      "pass": true,
+      "box": [
+       1003,
+       848,
+       1030,
+       864
+      ]
+     },
+     {
+      "key": "span.tw-alt__l|配平攻角",
+      "where": "snap 33 (f 8.000)",
+      "txt": "配平攻角",
+      "el": "span.tw-alt__l",
+      "fs": 12,
+      "large": false,
+      "alpha": 1,
+      "bg": [
+       74,
+       97,
+       140
+      ],
+      "ratio": 5.78,
+      "min": 4.5,
+      "pass": true,
+      "box": [
+       1236,
+       401,
+       1285,
+       415
+      ]
+     },
+     {
+      "key": "span.tw-alt__a|80—40 公里",
+      "where": "snap 33 (f 8.000)",
+      "txt": "80—40 公里",
+      "el": "span.tw-alt__a",
+      "fs": 12,
+      "large": false,
+      "alpha": 1,
+      "bg": [
+       73,
+       96,
+       137
+      ],
+      "ratio": 5.89,
+      "min": 4.5,
+      "pass": true,
+      "box": [
+       1274,
+       497,
+       1353,
+       509
+      ]
+     },
+     {
+      "key": "span.mono|06",
+      "where": "snap 0 (f 0.000)",
+      "txt": "06",
+      "el": "span.mono",
+      "fs": 10,
+      "large": false,
+      "alpha": 0.8,
+      "bg": [
+       58,
+       62,
+       66
+      ],
+      "ratio": 6.02,
+      "min": 4.5,
+      "pass": true,
+      "box": [
+       980,
+       853,
+       996,
+       863
+      ]
+     },
+     {
+      "key": "span.tw-alt__l|推返分离",
+      "where": "snap 33 (f 8.000)",
+      "txt": "推返分离",
+      "el": "span.tw-alt__l",
+      "fs": 12,
+      "large": false,
+      "alpha": 1,
+      "bg": [
+       71,
+       94,
+       137
+      ],
+      "ratio": 6.05,
+      "min": 4.5,
+      "pass": true,
+      "box": [
+       1236,
+       370,
+       1285,
+       383
+      ]
+     }
+    ],
+    "fails": []
+   },
+   "on_craft": [
+    {
+     "key": "对接口DOCKING PORT|target",
+     "where": "snap 29 (f 4.000)",
+     "txt": "对接口DOCKING PORT",
+     "kind": "target",
+     "area": 1673,
+     "share": 0.504,
+     "box": [
+      902,
+      89,
+      89,
+      37
+     ],
+     "subject": [
+      738,
+      108,
+      380,
+      296
+     ],
+     "fail": false
+    }
+   ],
+   "copy_ms": [
+    {
+     "stop": 0,
+     "f": 0,
+     "ms": 0,
+     "visible": "orbit"
+    },
+    {
+     "stop": 1,
+     "f": 1,
+     "ms": 1093,
+     "visible": "fleet"
+    },
+    {
+     "stop": 2,
+     "f": 1.027,
+     "ms": 0,
+     "visible": "fleet"
+    },
+    {
+     "stop": 3,
+     "f": 1.073,
+     "ms": 0,
+     "visible": "fleet"
+    },
+    {
+     "stop": 4,
+     "f": 1.109,
+     "ms": 0,
+     "visible": "fleet"
+    },
+    {
+     "stop": 5,
+     "f": 1.145,
+     "ms": 0,
+     "visible": "fleet"
+    },
+    {
+     "stop": 6,
+     "f": 1.182,
+     "ms": 0,
+     "visible": "fleet"
+    },
+    {
+     "stop": 7,
+     "f": 1.218,
+     "ms": 0,
+     "visible": "fleet"
+    },
+    {
+     "stop": 8,
+     "f": 1.255,
+     "ms": 0,
+     "visible": "fleet"
+    },
+    {
+     "stop": 9,
+     "f": 1.291,
+     "ms": 0,
+     "visible": "fleet"
+    },
+    {
+     "stop": 10,
+     "f": 1.327,
+     "ms": 0,
+     "visible": "fleet"
+    },
+    {
+     "stop": 11,
+     "f": 1.364,
+     "ms": 0,
+     "visible": "fleet"
+    },
+    {
+     "stop": 12,
+     "f": 1.4,
+     "ms": 0,
+     "visible": "fleet"
+    },
+    {
+     "stop": 13,
+     "f": 1.436,
+     "ms": 0,
+     "visible": "fleet"
+    },
+    {
+     "stop": 14,
+     "f": 1.473,
+     "ms": 0,
+     "visible": "fleet"
+    },
+    {
+     "stop": 15,
+     "f": 1.509,
+     "ms": 0,
+     "visible": "fleet"
+    },
+    {
+     "stop": 16,
+     "f": 1.545,
+     "ms": 0,
+     "visible": "fleet"
+    },
+    {
+     "stop": 17,
+     "f": 1.582,
+     "ms": 0,
+     "visible": "fleet"
+    },
+    {
+     "stop": 18,
+     "f": 1.618,
+     "ms": 0,
+     "visible": "fleet"
+    },
+    {
+     "stop": 19,
+     "f": 1.655,
+     "ms": 0,
+     "visible": "fleet"
+    },
+    {
+     "stop": 20,
+     "f": 1.691,
+     "ms": 0,
+     "visible": "fleet"
+    },
+    {
+     "stop": 21,
+     "f": 1.727,
+     "ms": 0,
+     "visible": "fleet"
+    },
+    {
+     "stop": 22,
+     "f": 1.764,
+     "ms": 0,
+     "visible": "fleet"
+    },
+    {
+     "stop": 23,
+     "f": 1.8,
+     "ms": 0,
+     "visible": "fleet"
+    },
+    {
+     "stop": 24,
+     "f": 1.836,
+     "ms": 0,
+     "visible": "fleet"
+    },
+    {
+     "stop": 25,
+     "f": 1.873,
+     "ms": 0,
+     "visible": "fleet"
+    },
+    {
+     "stop": 26,
+     "f": 1.909,
+     "ms": 0,
+     "visible": "fleet"
+    },
+    {
+     "stop": 27,
+     "f": 1.964,
+     "ms": 0,
+     "visible": "fleet"
+    },
+    {
+     "stop": 28,
+     "f": 3,
+     "ms": 1081,
+     "visible": "modules"
+    },
+    {
+     "stop": 29,
+     "f": 4,
+     "ms": 642,
+     "visible": "dock"
+    },
+    {
+     "stop": 30,
+     "f": 5,
+     "ms": 413,
+     "visible": "om-sep"
+    },
+    {
+     "stop": 31,
+     "f": 6,
+     "ms": 660,
+     "visible": "sm-sep"
+    },
+    {
+     "stop": 32,
+     "f": 7,
+     "ms": 538,
+     "visible": "reentry"
+    },
+    {
+     "stop": 33,
+     "f": 8,
+     "ms": 801,
+     "visible": "home"
+    }
+   ],
+   "errors": [],
+   "stuck": [
+    {
+     "y": 0,
+     "burst": 1
+    },
+    {
+     "y": 15957,
+     "burst": 29
+    },
+    {
+     "y": 17685,
+     "burst": 32
+    },
+    {
+     "y": 18675,
+     "burst": 34
+    },
+    {
+     "y": 19665,
+     "burst": 36
+    },
+    {
+     "y": 20565,
+     "burst": 38
+    },
+    {
+     "y": 21555,
+     "burst": 40
+    },
+    {
+     "y": 22725,
+     "burst": 42
+    },
+    {
+     "y": 23625,
+     "burst": 44
+    }
+   ]
+  },
+  {
+   "viewport": "1920x1080",
+   "samples": 834,
+   "clashes": [],
+   "ghosts": [],
+   "marks": [],
+   "cut": [],
+   "contrast": {
+    "lines": 2193,
+    "worst": [
+     {
+      "key": "em.mono|指令长",
+      "where": "snap 8 (f 1.255)",
+      "txt": "指令长",
+      "el": "em.mono",
+      "fs": 12,
+      "large": false,
+      "alpha": 1,
+      "bg": [
+       2,
+       3,
+       6
+      ],
+      "ratio": 5.29,
+      "min": 4.5,
+      "pass": true,
+      "box": [
+       193,
+       667,
+       235,
+       679
+      ]
+     },
+     {
+      "key": "span.tw-alt__l|抛防热大底",
+      "where": "snap 33 (f 8.000)",
+      "txt": "抛防热大底",
+      "el": "span.tw-alt__l",
+      "fs": 12,
+      "large": false,
+      "alpha": 0.9,
+      "bg": [
+       67,
+       89,
+       126
+      ],
+      "ratio": 5.7,
+      "min": 4.5,
+      "pass": true,
+      "box": [
+       1720,
+       810,
+       1781,
+       824
+      ]
+     },
+     {
+      "key": "span.tw-alt__a|6 公里",
+      "where": "snap 33 (f 8.000)",
+      "txt": "6 公里",
+      "el": "span.tw-alt__a",
+      "fs": 12,
+      "large": false,
+      "alpha": 0.9,
+      "bg": [
+       62,
+       83,
+       119
+      ],
+      "ratio": 6.22,
+      "min": 4.5,
+      "pass": true,
+      "box": [
+       1791,
+       812,
+       1833,
+       825
+      ]
+     },
+     {
+      "key": "span.tw-nav__l|推返",
+      "where": "snap 0 (f 0.000)",
+      "txt": "推返",
+      "el": "span.tw-nav__l",
+      "fs": 13,
+      "large": false,
+      "alpha": 0.8,
+      "bg": [
+       57,
+       59,
+       64
+      ],
+      "ratio": 6.23,
+      "min": 4.5,
+      "pass": true,
+      "box": [
+       1346,
+       1028,
+       1373,
+       1044
+      ]
+     },
+     {
+      "key": "span.tw-alt__l|黑障区",
+      "where": "snap 33 (f 8.000)",
+      "txt": "黑障区",
+      "el": "span.tw-alt__l",
+      "fs": 12,
+      "large": false,
+      "alpha": 1,
+      "bg": [
+       68,
+       92,
+       132
+      ],
+      "ratio": 6.28,
+      "min": 4.5,
+      "pass": true,
+      "box": [
+       1707,
+       616,
+       1744,
+       630
+      ]
+     },
+     {
+      "key": "span.tw-alt__l|三级开伞",
+      "where": "snap 33 (f 8.000)",
+      "txt": "三级开伞",
+      "el": "span.tw-alt__l",
+      "fs": 12,
+      "large": false,
+      "alpha": 1,
+      "bg": [
+       69,
+       91,
+       129
+      ],
+      "ratio": 6.37,
+      "min": 4.5,
+      "pass": true,
+      "box": [
+       1724,
+       784,
+       1773,
+       798
+      ]
+     },
+     {
+      "key": "span.mono|06",
+      "where": "snap 0 (f 0.000)",
+      "txt": "06",
+      "el": "span.mono",
+      "fs": 10,
+      "large": false,
+      "alpha": 0.8,
+      "bg": [
+       54,
+       57,
+       62
+      ],
+      "ratio": 6.41,
+      "min": 4.5,
+      "pass": true,
+      "box": [
+       1323,
+       1033,
+       1339,
+       1043
+      ]
+     },
+     {
+      "key": "span.tw-alt__l|冲进大气层",
+      "where": "snap 33 (f 8.000)",
+      "txt": "冲进大气层",
+      "el": "span.tw-alt__l",
+      "fs": 12,
+      "large": false,
+      "alpha": 1,
+      "bg": [
+       67,
+       90,
+       131
+      ],
+      "ratio": 6.45,
+      "min": 4.5,
+      "pass": true,
+      "box": [
+       1704,
+       533,
+       1765,
+       547
+      ]
+     },
+     {
+      "key": "span.tw-alt__a|80—40 公里",
+      "where": "snap 33 (f 8.000)",
+      "txt": "80—40 公里",
+      "el": "span.tw-alt__a",
+      "fs": 12,
+      "large": false,
+      "alpha": 1,
+      "bg": [
+       65,
+       87,
+       125
+      ],
+      "ratio": 6.78,
+      "min": 4.5,
+      "pass": true,
+      "box": [
+       1754,
+       618,
+       1833,
+       631
+      ]
+     },
+     {
+      "key": "span.tw-nav__l|再入",
+      "where": "snap 0 (f 0.000)",
+      "txt": "再入",
+      "el": "span.tw-nav__l",
+      "fs": 13,
+      "large": false,
+      "alpha": 0.8,
+      "bg": [
+       50,
+       52,
+       57
+      ],
+      "ratio": 6.82,
+      "min": 4.5,
+      "pass": true,
+      "box": [
+       1581,
+       1028,
+       1608,
+       1044
+      ]
+     },
+     {
+      "key": "span.mono|07",
+      "where": "snap 0 (f 0.000)",
+      "txt": "07",
+      "el": "span.mono",
+      "fs": 10,
+      "large": false,
+      "alpha": 0.8,
+      "bg": [
+       48,
+       52,
+       56
+      ],
+      "ratio": 6.86,
+      "min": 4.5,
+      "pass": true,
+      "box": [
+       1559,
+       1033,
+       1574,
+       1043
+      ]
+     },
+     {
+      "key": "span.tw-alt__l|配平攻角",
+      "where": "snap 33 (f 8.000)",
+      "txt": "配平攻角",
+      "el": "span.tw-alt__l",
+      "fs": 12,
+      "large": false,
+      "alpha": 1,
+      "bg": [
+       64,
+       86,
+       126
+      ],
+      "ratio": 6.86,
+      "min": 4.5,
+      "pass": true,
+      "box": [
+       1716,
+       498,
+       1765,
+       512
+      ]
+     }
+    ],
+    "fails": []
+   },
+   "on_craft": [],
+   "copy_ms": [
+    {
+     "stop": 0,
+     "f": 0,
+     "ms": 0,
+     "visible": "orbit"
+    },
+    {
+     "stop": 1,
+     "f": 1,
+     "ms": 1107,
+     "visible": "fleet"
+    },
+    {
+     "stop": 2,
+     "f": 1.027,
+     "ms": 0,
+     "visible": "fleet"
+    },
+    {
+     "stop": 3,
+     "f": 1.073,
+     "ms": 0,
+     "visible": "fleet"
+    },
+    {
+     "stop": 4,
+     "f": 1.109,
+     "ms": 0,
+     "visible": "fleet"
+    },
+    {
+     "stop": 5,
+     "f": 1.145,
+     "ms": 0,
+     "visible": "fleet"
+    },
+    {
+     "stop": 6,
+     "f": 1.182,
+     "ms": 0,
+     "visible": "fleet"
+    },
+    {
+     "stop": 7,
+     "f": 1.218,
+     "ms": 0,
+     "visible": "fleet"
+    },
+    {
+     "stop": 8,
+     "f": 1.255,
+     "ms": 0,
+     "visible": "fleet"
+    },
+    {
+     "stop": 9,
+     "f": 1.291,
+     "ms": 0,
+     "visible": "fleet"
+    },
+    {
+     "stop": 10,
+     "f": 1.327,
+     "ms": 0,
+     "visible": "fleet"
+    },
+    {
+     "stop": 11,
+     "f": 1.364,
+     "ms": 0,
+     "visible": "fleet"
+    },
+    {
+     "stop": 12,
+     "f": 1.4,
+     "ms": 0,
+     "visible": "fleet"
+    },
+    {
+     "stop": 13,
+     "f": 1.436,
+     "ms": 0,
+     "visible": "fleet"
+    },
+    {
+     "stop": 14,
+     "f": 1.473,
+     "ms": 0,
+     "visible": "fleet"
+    },
+    {
+     "stop": 15,
+     "f": 1.509,
+     "ms": 0,
+     "visible": "fleet"
+    },
+    {
+     "stop": 16,
+     "f": 1.545,
+     "ms": 0,
+     "visible": "fleet"
+    },
+    {
+     "stop": 17,
+     "f": 1.582,
+     "ms": 0,
+     "visible": "fleet"
+    },
+    {
+     "stop": 18,
+     "f": 1.618,
+     "ms": 0,
+     "visible": "fleet"
+    },
+    {
+     "stop": 19,
+     "f": 1.655,
+     "ms": 0,
+     "visible": "fleet"
+    },
+    {
+     "stop": 20,
+     "f": 1.691,
+     "ms": 0,
+     "visible": "fleet"
+    },
+    {
+     "stop": 21,
+     "f": 1.727,
+     "ms": 0,
+     "visible": "fleet"
+    },
+    {
+     "stop": 22,
+     "f": 1.764,
+     "ms": 0,
+     "visible": "fleet"
+    },
+    {
+     "stop": 23,
+     "f": 1.8,
+     "ms": 0,
+     "visible": "fleet"
+    },
+    {
+     "stop": 24,
+     "f": 1.836,
+     "ms": 0,
+     "visible": "fleet"
+    },
+    {
+     "stop": 25,
+     "f": 1.873,
+     "ms": 0,
+     "visible": "fleet"
+    },
+    {
+     "stop": 26,
+     "f": 1.909,
+     "ms": 0,
+     "visible": "fleet"
+    },
+    {
+     "stop": 27,
+     "f": 1.964,
+     "ms": 0,
+     "visible": "fleet"
+    },
+    {
+     "stop": 28,
+     "f": 3,
+     "ms": 1103,
+     "visible": "modules"
+    },
+    {
+     "stop": 29,
+     "f": 4,
+     "ms": 608,
+     "visible": "dock"
+    },
+    {
+     "stop": 30,
+     "f": 5,
+     "ms": 486,
+     "visible": "om-sep"
+    },
+    {
+     "stop": 31,
+     "f": 6,
+     "ms": 665,
+     "visible": "sm-sep"
+    },
+    {
+     "stop": 32,
+     "f": 7,
+     "ms": 518,
+     "visible": "reentry"
+    },
+    {
+     "stop": 33,
+     "f": 8,
+     "ms": 793,
+     "visible": "home"
+    }
+   ],
+   "errors": [],
+   "stuck": [
+    {
+     "y": 0,
+     "burst": 1
+    },
+    {
+     "y": 18144,
+     "burst": 28
+    },
+    {
+     "y": 19149,
+     "burst": 31
+    },
+    {
+     "y": 21222,
+     "burst": 36
+    },
+    {
+     "y": 22410,
+     "burst": 38
+    },
+    {
+     "y": 23598,
+     "burst": 40
+    },
+    {
+     "y": 24678,
+     "burst": 42
+    },
+    {
+     "y": 25866,
+     "burst": 44
+    },
+    {
+     "y": 27270,
+     "burst": 46
+    },
+    {
+     "y": 28350,
+     "burst": 48
+    }
+   ]
+  },
+  {
+   "viewport": "1280x720",
+   "samples": 762,
+   "clashes": [],
+   "ghosts": [],
+   "marks": [],
+   "cut": [],
+   "contrast": {
+    "lines": 2192,
+    "worst": [
+     {
+      "key": "span.tw-alt__l|抛防热大底",
+      "where": "snap 33 (f 8.000)",
+      "txt": "抛防热大底",
+      "el": "span.tw-alt__l",
+      "fs": 12,
+      "large": false,
+      "alpha": 0.9,
+      "bg": [
+       75,
+       98,
+       138
+      ],
+      "ratio": 5,
+      "min": 4.5,
+      "pass": true,
+      "box": [
+       1084,
+       487,
+       1145,
+       501
+      ]
+     },
+     {
+      "key": "span.tw-alt__l|反推着陆",
+      "where": "snap 33 (f 8.000)",
+      "txt": "反推着陆",
+      "el": "span.tw-alt__l",
+      "fs": 12,
+      "large": false,
+      "alpha": 0.9,
+      "bg": [
+       72,
+       96,
+       134
+      ],
+      "ratio": 5.17,
+      "min": 4.5,
+      "pass": true,
+      "box": [
+       1108,
+       539,
+       1157,
+       553
+      ]
+     },
+     {
+      "key": "span.tw-alt__l|黑障区",
+      "where": "snap 33 (f 8.000)",
+      "txt": "黑障区",
+      "el": "span.tw-alt__l",
+      "fs": 12,
+      "large": false,
+      "alpha": 1,
+      "bg": [
+       80,
+       104,
+       145
+      ],
+      "ratio": 5.24,
+      "min": 4.5,
+      "pass": true,
+      "box": [
+       1071,
+       373,
+       1108,
+       387
+      ]
+     },
+     {
+      "key": "span.tw-nav__l|推返",
+      "where": "snap 0 (f 0.000)",
+      "txt": "推返",
+      "el": "span.tw-nav__l",
+      "fs": 13,
+      "large": false,
+      "alpha": 0.8,
+      "bg": [
+       68,
+       72,
+       78
+      ],
+      "ratio": 5.25,
+      "min": 4.5,
+      "pass": true,
+      "box": [
+       892,
+       668,
+       919,
+       684
+      ]
+     },
+     {
+      "key": "em.mono|指令长",
+      "where": "snap 8 (f 1.255)",
+      "txt": "指令长",
+      "el": "em.mono",
+      "fs": 12,
+      "large": false,
+      "alpha": 1,
+      "bg": [
+       2,
+       3,
+       6
+      ],
+      "ratio": 5.29,
+      "min": 4.5,
+      "pass": true,
+      "box": [
+       185,
+       401,
+       227,
+       413
+      ]
+     },
+     {
+      "key": "span.tw-alt__l|三级开伞",
+      "where": "snap 33 (f 8.000)",
+      "txt": "三级开伞",
+      "el": "span.tw-alt__l",
+      "fs": 12,
+      "large": false,
+      "alpha": 1,
+      "bg": [
+       81,
+       103,
+       144
+      ],
+      "ratio": 5.29,
+      "min": 4.5,
+      "pass": true,
+      "box": [
+       1088,
+       472,
+       1137,
+       486
+      ]
+     },
+     {
+      "key": "span.tw-alt__l|冲进大气层",
+      "where": "snap 33 (f 8.000)",
+      "txt": "冲进大气层",
+      "el": "span.tw-alt__l",
+      "fs": 12,
+      "large": false,
+      "alpha": 1,
+      "bg": [
+       77,
+       101,
+       145
+      ],
+      "ratio": 5.45,
+      "min": 4.5,
+      "pass": true,
+      "box": [
+       1068,
+       325,
+       1129,
+       338
+      ]
+     },
+     {
+      "key": "span.tw-alt__a|6 公里",
+      "where": "snap 33 (f 8.000)",
+      "txt": "6 公里",
+      "el": "span.tw-alt__a",
+      "fs": 12,
+      "large": false,
+      "alpha": 0.9,
+      "bg": [
+       69,
+       91,
+       130
+      ],
+      "ratio": 5.52,
+      "min": 4.5,
+      "pass": true,
+      "box": [
+       1155,
+       489,
+       1197,
+       502
+      ]
+     },
+     {
+      "key": "span.mono|06",
+      "where": "snap 0 (f 0.000)",
+      "txt": "06",
+      "el": "span.mono",
+      "fs": 10,
+      "large": false,
+      "alpha": 0.8,
+      "bg": [
+       65,
+       68,
+       74
+      ],
+      "ratio": 5.53,
+      "min": 4.5,
+      "pass": true,
+      "box": [
+       869,
+       673,
+       885,
+       683
+      ]
+     },
+     {
+      "key": "span.tw-nav__l|再入",
+      "where": "snap 0 (f 0.000)",
+      "txt": "再入",
+      "el": "span.tw-nav__l",
+      "fs": 13,
+      "large": false,
+      "alpha": 0.8,
+      "bg": [
+       63,
+       65,
+       72
+      ],
+      "ratio": 5.74,
+      "min": 4.5,
+      "pass": true,
+      "box": [
+       1038,
+       668,
+       1065,
+       684
+      ]
+     },
+     {
+      "key": "span.tw-alt__l|配平攻角",
+      "where": "snap 33 (f 8.000)",
+      "txt": "配平攻角",
+      "el": "span.tw-alt__l",
+      "fs": 12,
+      "large": false,
+      "alpha": 1,
+      "bg": [
+       72,
+       98,
+       139
+      ],
+      "ratio": 5.75,
+      "min": 4.5,
+      "pass": true,
+      "box": [
+       1080,
+       304,
+       1129,
+       318
+      ]
+     },
+     {
+      "key": "span.tw-alt__a|1 米",
+      "where": "snap 33 (f 8.000)",
+      "txt": "1 米",
+      "el": "span.tw-alt__a",
+      "fs": 12,
+      "large": false,
+      "alpha": 0.9,
+      "bg": [
+       66,
+       87,
+       125
+      ],
+      "ratio": 5.85,
+      "min": 4.5,
+      "pass": true,
+      "box": [
+       1168,
+       541,
+       1197,
+       554
+      ]
+     }
+    ],
+    "fails": []
+   },
+   "on_craft": [],
+   "copy_ms": [
+    {
+     "stop": 0,
+     "f": 0,
+     "ms": 0,
+     "visible": "orbit"
+    },
+    {
+     "stop": 1,
+     "f": 1,
+     "ms": 1104,
+     "visible": "fleet"
+    },
+    {
+     "stop": 2,
+     "f": 1.027,
+     "ms": 0,
+     "visible": "fleet"
+    },
+    {
+     "stop": 3,
+     "f": 1.073,
+     "ms": 0,
+     "visible": "fleet"
+    },
+    {
+     "stop": 4,
+     "f": 1.109,
+     "ms": 0,
+     "visible": "fleet"
+    },
+    {
+     "stop": 5,
+     "f": 1.145,
+     "ms": 0,
+     "visible": "fleet"
+    },
+    {
+     "stop": 6,
+     "f": 1.182,
+     "ms": 0,
+     "visible": "fleet"
+    },
+    {
+     "stop": 7,
+     "f": 1.218,
+     "ms": 0,
+     "visible": "fleet"
+    },
+    {
+     "stop": 8,
+     "f": 1.255,
+     "ms": 0,
+     "visible": "fleet"
+    },
+    {
+     "stop": 9,
+     "f": 1.291,
+     "ms": 0,
+     "visible": "fleet"
+    },
+    {
+     "stop": 10,
+     "f": 1.327,
+     "ms": 0,
+     "visible": "fleet"
+    },
+    {
+     "stop": 11,
+     "f": 1.364,
+     "ms": 0,
+     "visible": "fleet"
+    },
+    {
+     "stop": 12,
+     "f": 1.4,
+     "ms": 0,
+     "visible": "fleet"
+    },
+    {
+     "stop": 13,
+     "f": 1.436,
+     "ms": 0,
+     "visible": "fleet"
+    },
+    {
+     "stop": 14,
+     "f": 1.473,
+     "ms": 0,
+     "visible": "fleet"
+    },
+    {
+     "stop": 15,
+     "f": 1.509,
+     "ms": 0,
+     "visible": "fleet"
+    },
+    {
+     "stop": 16,
+     "f": 1.545,
+     "ms": 0,
+     "visible": "fleet"
+    },
+    {
+     "stop": 17,
+     "f": 1.582,
+     "ms": 0,
+     "visible": "fleet"
+    },
+    {
+     "stop": 18,
+     "f": 1.618,
+     "ms": 0,
+     "visible": "fleet"
+    },
+    {
+     "stop": 19,
+     "f": 1.655,
+     "ms": 0,
+     "visible": "fleet"
+    },
+    {
+     "stop": 20,
+     "f": 1.691,
+     "ms": 0,
+     "visible": "fleet"
+    },
+    {
+     "stop": 21,
+     "f": 1.727,
+     "ms": 0,
+     "visible": "fleet"
+    },
+    {
+     "stop": 22,
+     "f": 1.764,
+     "ms": 0,
+     "visible": "fleet"
+    },
+    {
+     "stop": 23,
+     "f": 1.8,
+     "ms": 0,
+     "visible": "fleet"
+    },
+    {
+     "stop": 24,
+     "f": 1.836,
+     "ms": 0,
+     "visible": "fleet"
+    },
+    {
+     "stop": 25,
+     "f": 1.873,
+     "ms": 0,
+     "visible": "fleet"
+    },
+    {
+     "stop": 26,
+     "f": 1.909,
+     "ms": 0,
+     "visible": "fleet"
+    },
+    {
+     "stop": 27,
+     "f": 1.964,
+     "ms": 0,
+     "visible": "fleet"
+    },
+    {
+     "stop": 28,
+     "f": 3,
+     "ms": 1098,
+     "visible": "modules"
+    },
+    {
+     "stop": 29,
+     "f": 4,
+     "ms": 628,
+     "visible": "dock"
+    },
+    {
+     "stop": 30,
+     "f": 5,
+     "ms": 405,
+     "visible": "om-sep"
+    },
+    {
+     "stop": 31,
+     "f": 6,
+     "ms": 664,
+     "visible": "sm-sep"
+    },
+    {
+     "stop": 32,
+     "f": 7,
+     "ms": 540,
+     "visible": "reentry"
+    },
+    {
+     "stop": 33,
+     "f": 8,
+     "ms": 778,
+     "visible": "home"
+    }
+   ],
+   "errors": []
+  },
+  {
+   "viewport": "2560x1440",
+   "samples": 1066,
+   "clashes": [],
+   "ghosts": [],
+   "marks": [],
+   "cut": [],
+   "contrast": {
+    "lines": 2193,
+    "worst": [
+     {
+      "key": "em.mono|指令长",
+      "where": "snap 8 (f 1.255)",
+      "txt": "指令长",
+      "el": "em.mono",
+      "fs": 16.5,
+      "large": false,
+      "alpha": 1,
+      "bg": [
+       2,
+       3,
+       7
+      ],
+      "ratio": 5.29,
+      "min": 4.5,
+      "pass": true,
+      "box": [
+       266,
+       905,
+       323,
+       922
+      ]
+     },
+     {
+      "key": "span.tw-alt__l|抛防热大底",
+      "where": "snap 33 (f 8.000)",
+      "txt": "抛防热大底",
+      "el": "span.tw-alt__l",
+      "fs": 16.5,
+      "large": false,
+      "alpha": 0.9,
+      "bg": [
+       68,
+       90,
+       127
+      ],
+      "ratio": 5.62,
+      "min": 4.5,
+      "pass": true,
+      "box": [
+       2285,
+       1074,
+       2369,
+       1093
+      ]
+     },
+     {
+      "key": "span.tw-alt__a|6 公里",
+      "where": "snap 33 (f 8.000)",
+      "txt": "6 公里",
+      "el": "span.tw-alt__a",
+      "fs": 16.5,
+      "large": false,
+      "alpha": 0.9,
+      "bg": [
+       62,
+       85,
+       122
+      ],
+      "ratio": 6.06,
+      "min": 4.5,
+      "pass": true,
+      "box": [
+       2383,
+       1076,
+       2441,
+       1093
+      ]
+     },
+     {
+      "key": "span.tw-alt__l|黑障区",
+      "where": "snap 33 (f 8.000)",
+      "txt": "黑障区",
+      "el": "span.tw-alt__l",
+      "fs": 16.5,
+      "large": false,
+      "alpha": 1,
+      "bg": [
+       70,
+       92,
+       131
+      ],
+      "ratio": 6.27,
+      "min": 4.5,
+      "pass": true,
+      "box": [
+       2268,
+       817,
+       2318,
+       836
+      ]
+     },
+     {
+      "key": "span.tw-nav__l|推返",
+      "where": "snap 0 (f 0.000)",
+      "txt": "推返",
+      "el": "span.tw-nav__l",
+      "fs": 17.875,
+      "large": false,
+      "alpha": 0.8,
+      "bg": [
+       55,
+       58,
+       64
+      ],
+      "ratio": 6.32,
+      "min": 4.5,
+      "pass": true,
+      "box": [
+       1793,
+       1370,
+       1830,
+       1390
+      ]
+     },
+     {
+      "key": "span.tw-alt__l|冲进大气层",
+      "where": "snap 33 (f 8.000)",
+      "txt": "冲进大气层",
+      "el": "span.tw-alt__l",
+      "fs": 16.5,
+      "large": false,
+      "alpha": 1,
+      "bg": [
+       69,
+       91,
+       132
+      ],
+      "ratio": 6.34,
+      "min": 4.5,
+      "pass": true,
+      "box": [
+       2263,
+       708,
+       2347,
+       727
+      ]
+     },
+     {
+      "key": "span.tw-alt__l|三级开伞",
+      "where": "snap 33 (f 8.000)",
+      "txt": "三级开伞",
+      "el": "span.tw-alt__l",
+      "fs": 16.5,
+      "large": false,
+      "alpha": 1,
+      "bg": [
+       69,
+       91,
+       130
+      ],
+      "ratio": 6.36,
+      "min": 4.5,
+      "pass": true,
+      "box": [
+       2291,
+       1040,
+       2358,
+       1059
+      ]
+     },
+     {
+      "key": "span.mono|06",
+      "where": "snap 0 (f 0.000)",
+      "txt": "06",
+      "el": "span.mono",
+      "fs": 13.75,
+      "large": false,
+      "alpha": 0.8,
+      "bg": [
+       54,
+       56,
+       61
+      ],
+      "ratio": 6.48,
+      "min": 4.5,
+      "pass": true,
+      "box": [
+       1762,
+       1376,
+       1783,
+       1390
+      ]
+     },
+     {
+      "key": "span.tw-alt__a|80—40 公里",
+      "where": "snap 33 (f 8.000)",
+      "txt": "80—40 公里",
+      "el": "span.tw-alt__a",
+      "fs": 16.5,
+      "large": false,
+      "alpha": 1,
+      "bg": [
+       66,
+       88,
+       126
+      ],
+      "ratio": 6.67,
+      "min": 4.5,
+      "pass": true,
+      "box": [
+       2333,
+       819,
+       2441,
+       836
+      ]
+     },
+     {
+      "key": "span.tw-alt__l|配平攻角",
+      "where": "snap 33 (f 8.000)",
+      "txt": "配平攻角",
+      "el": "span.tw-alt__l",
+      "fs": 16.5,
+      "large": false,
+      "alpha": 1,
+      "bg": [
+       66,
+       87,
+       128
+      ],
+      "ratio": 6.72,
+      "min": 4.5,
+      "pass": true,
+      "box": [
+       2280,
+       661,
+       2347,
+       680
+      ]
+     },
+     {
+      "key": "span.tw-hint__sep|·",
+      "where": "snap 0 (f 0.000)",
+      "txt": "·",
+      "el": "span.tw-hint__sep",
+      "fs": 16.5,
+      "large": false,
+      "alpha": 0.66,
+      "bg": [
+       12,
+       14,
+       18
+      ],
+      "ratio": 6.89,
+      "min": 4.5,
+      "pass": true,
+      "box": [
+       210,
+       1236,
+       223,
+       1253
+      ]
+     },
+     {
+      "key": "span.tw-nav__l|轨返",
+      "where": "snap 0 (f 0.000)",
+      "txt": "轨返",
+      "el": "span.tw-nav__l",
+      "fs": 17.875,
+      "large": false,
+      "alpha": 0.8,
+      "bg": [
+       48,
+       51,
+       55
+      ],
+      "ratio": 6.93,
+      "min": 4.5,
+      "pass": true,
+      "box": [
+       1480,
+       1370,
+       1517,
+       1390
+      ]
+     }
+    ],
+    "fails": []
+   },
+   "on_craft": [],
+   "copy_ms": [
+    {
+     "stop": 0,
+     "f": 0,
+     "ms": 0,
+     "visible": "orbit"
+    },
+    {
+     "stop": 1,
+     "f": 1,
+     "ms": 1092,
+     "visible": "fleet"
+    },
+    {
+     "stop": 2,
+     "f": 1.027,
+     "ms": 0,
+     "visible": "fleet"
+    },
+    {
+     "stop": 3,
+     "f": 1.073,
+     "ms": 0,
+     "visible": "fleet"
+    },
+    {
+     "stop": 4,
+     "f": 1.109,
+     "ms": 0,
+     "visible": "fleet"
+    },
+    {
+     "stop": 5,
+     "f": 1.145,
+     "ms": 0,
+     "visible": "fleet"
+    },
+    {
+     "stop": 6,
+     "f": 1.182,
+     "ms": 0,
+     "visible": "fleet"
+    },
+    {
+     "stop": 7,
+     "f": 1.218,
+     "ms": 0,
+     "visible": "fleet"
+    },
+    {
+     "stop": 8,
+     "f": 1.255,
+     "ms": 0,
+     "visible": "fleet"
+    },
+    {
+     "stop": 9,
+     "f": 1.291,
+     "ms": 0,
+     "visible": "fleet"
+    },
+    {
+     "stop": 10,
+     "f": 1.327,
+     "ms": 0,
+     "visible": "fleet"
+    },
+    {
+     "stop": 11,
+     "f": 1.364,
+     "ms": 0,
+     "visible": "fleet"
+    },
+    {
+     "stop": 12,
+     "f": 1.4,
+     "ms": 0,
+     "visible": "fleet"
+    },
+    {
+     "stop": 13,
+     "f": 1.436,
+     "ms": 0,
+     "visible": "fleet"
+    },
+    {
+     "stop": 14,
+     "f": 1.473,
+     "ms": 0,
+     "visible": "fleet"
+    },
+    {
+     "stop": 15,
+     "f": 1.509,
+     "ms": 0,
+     "visible": "fleet"
+    },
+    {
+     "stop": 16,
+     "f": 1.545,
+     "ms": 0,
+     "visible": "fleet"
+    },
+    {
+     "stop": 17,
+     "f": 1.582,
+     "ms": 0,
+     "visible": "fleet"
+    },
+    {
+     "stop": 18,
+     "f": 1.618,
+     "ms": 0,
+     "visible": "fleet"
+    },
+    {
+     "stop": 19,
+     "f": 1.655,
+     "ms": 0,
+     "visible": "fleet"
+    },
+    {
+     "stop": 20,
+     "f": 1.691,
+     "ms": 0,
+     "visible": "fleet"
+    },
+    {
+     "stop": 21,
+     "f": 1.727,
+     "ms": 0,
+     "visible": "fleet"
+    },
+    {
+     "stop": 22,
+     "f": 1.764,
+     "ms": 0,
+     "visible": "fleet"
+    },
+    {
+     "stop": 23,
+     "f": 1.8,
+     "ms": 0,
+     "visible": "fleet"
+    },
+    {
+     "stop": 24,
+     "f": 1.836,
+     "ms": 0,
+     "visible": "fleet"
+    },
+    {
+     "stop": 25,
+     "f": 1.873,
+     "ms": 0,
+     "visible": "fleet"
+    },
+    {
+     "stop": 26,
+     "f": 1.909,
+     "ms": 0,
+     "visible": "fleet"
+    },
+    {
+     "stop": 27,
+     "f": 1.964,
+     "ms": 0,
+     "visible": "fleet"
+    },
+    {
+     "stop": 28,
+     "f": 3,
+     "ms": 1094,
+     "visible": "modules"
+    },
+    {
+     "stop": 29,
+     "f": 4,
+     "ms": 611,
+     "visible": "dock"
+    },
+    {
+     "stop": 30,
+     "f": 5,
+     "ms": 477,
+     "visible": "om-sep"
+    },
+    {
+     "stop": 31,
+     "f": 6,
+     "ms": 661,
+     "visible": "sm-sep"
+    },
+    {
+     "stop": 32,
+     "f": 7,
+     "ms": 525,
+     "visible": "reentry"
+    },
+    {
+     "stop": 33,
+     "f": 8,
+     "ms": 791,
+     "visible": "home"
+    }
+   ],
+   "errors": [],
+   "stuck": [
+    {
+     "y": 0,
+     "burst": 1
+    },
+    {
+     "y": 2542,
+     "burst": 5
+    },
+    {
+     "y": 3658,
+     "burst": 7
+    },
+    {
+     "y": 4550,
+     "burst": 9
+    },
+    {
+     "y": 5443,
+     "burst": 11
+    },
+    {
+     "y": 6336,
+     "burst": 13
+    },
+    {
+     "y": 7229,
+     "burst": 15
+    },
+    {
+     "y": 8122,
+     "burst": 17
+    },
+    {
+     "y": 9014,
+     "burst": 19
+    },
+    {
+     "y": 9907,
+     "burst": 21
+    },
+    {
+     "y": 10800,
+     "burst": 23
+    },
+    {
+     "y": 11693,
+     "burst": 25
+    },
+    {
+     "y": 12586,
+     "burst": 27
+    },
+    {
+     "y": 13478,
+     "burst": 29
+    },
+    {
+     "y": 14371,
+     "burst": 31
+    },
+    {
+     "y": 15264,
+     "burst": 33
+    },
+    {
+     "y": 16157,
+     "burst": 35
+    },
+    {
+     "y": 17050,
+     "burst": 37
+    },
+    {
+     "y": 17942,
+     "burst": 39
+    },
+    {
+     "y": 18835,
+     "burst": 41
+    },
+    {
+     "y": 19728,
+     "burst": 43
+    },
+    {
+     "y": 20621,
+     "burst": 45
+    },
+    {
+     "y": 21514,
+     "burst": 47
+    },
+    {
+     "y": 22406,
+     "burst": 49
+    },
+    {
+     "y": 23299,
+     "burst": 51
+    },
+    {
+     "y": 24192,
+     "burst": 53
+    },
+    {
+     "y": 25531,
+     "burst": 55
+    },
+    {
+     "y": 28296,
+     "burst": 61
+    },
+    {
+     "y": 29880,
+     "burst": 64
+    },
+    {
+     "y": 31464,
+     "burst": 66
+    },
+    {
+     "y": 32904,
+     "burst": 68
+    },
+    {
+     "y": 34488,
+     "burst": 70
+    },
+    {
+     "y": 36360,
+     "burst": 73
+    },
+    {
+     "y": 37800,
+     "burst": 75
+    }
+   ]
+  },
+  {
+   "viewport": "1366x657",
+   "samples": 762,
+   "clashes": [],
+   "ghosts": [],
+   "marks": [],
+   "cut": [],
+   "contrast": {
+    "lines": 2190,
+    "worst": [
+     {
+      "key": "span.tw-nav__l|推返",
+      "where": "snap 0 (f 0.000)",
+      "txt": "推返",
+      "el": "span.tw-nav__l",
+      "fs": 13,
+      "large": false,
+      "alpha": 0.8,
+      "bg": [
+       71,
+       74,
+       81
+      ],
+      "ratio": 5.09,
+      "min": 4.5,
+      "pass": true,
+      "box": [
+       951,
+       605,
+       978,
+       621
+      ]
+     },
+     {
+      "key": "em.mono|指令长",
+      "where": "snap 8 (f 1.255)",
+      "txt": "指令长",
+      "el": "em.mono",
+      "fs": 12,
+      "large": false,
+      "alpha": 1,
+      "bg": [
+       2,
+       3,
+       7
+      ],
+      "ratio": 5.29,
+      "min": 4.5,
+      "pass": true,
+      "box": [
+       189,
+       393,
+       231,
+       405
+      ]
+     },
+     {
+      "key": "span.mono|06",
+      "where": "snap 0 (f 0.000)",
+      "txt": "06",
+      "el": "span.mono",
+      "fs": 10,
+      "large": false,
+      "alpha": 0.8,
+      "bg": [
+       68,
+       70,
+       76
+      ],
+      "ratio": 5.37,
+      "min": 4.5,
+      "pass": true,
+      "box": [
+       929,
+       610,
+       944,
+       620
+      ]
+     },
+     {
+      "key": "span.tw-alt__l|三级开伞",
+      "where": "snap 31 (f 6.000)",
+      "txt": "三级开伞",
+      "el": "span.tw-alt__l",
+      "fs": 12,
+      "large": false,
+      "alpha": 0.8,
+      "bg": [
+       61,
+       70,
+       82
+      ],
+      "ratio": 5.43,
+      "min": 4.5,
+      "pass": true,
+      "box": [
+       1173,
+       417,
+       1222,
+       431
+      ]
+     },
+     {
+      "key": "span.tw-alt__l|抛防热大底",
+      "where": "snap 33 (f 8.000)",
+      "txt": "抛防热大底",
+      "el": "span.tw-alt__l",
+      "fs": 12,
+      "large": false,
+      "alpha": 0.9,
+      "bg": [
+       70,
+       92,
+       130
+      ],
+      "ratio": 5.45,
+      "min": 4.5,
+      "pass": true,
+      "box": [
+       1169,
+       431,
+       1230,
+       445
+      ]
+     },
+     {
+      "key": "span in .tw-hero__lead|1999 年 11 月 20 日，第一艘神舟升空；",
+      "where": "snap 0 (f 0.000)",
+      "txt": "1999 年 11 月 20 日，第一艘神舟升空；",
+      "el": "span in .tw-hero__lead",
+      "fs": 21.856,
+      "large": false,
+      "alpha": 1,
+      "bg": [
+       79,
+       90,
+       102
+      ],
+      "ratio": 5.46,
+      "min": 4.5,
+      "pass": true,
+      "box": [
+       68,
+       293,
+       449,
+       317
+      ]
+     },
+     {
+      "key": "span.tw-alt__l|反推着陆",
+      "where": "snap 33 (f 8.000)",
+      "txt": "反推着陆",
+      "el": "span.tw-alt__l",
+      "fs": 12,
+      "large": false,
+      "alpha": 0.9,
+      "bg": [
+       67,
+       90,
+       127
+      ],
+      "ratio": 5.63,
+      "min": 4.5,
+      "pass": true,
+      "box": [
+       1194,
+       477,
+       1243,
+       490
+      ]
+     },
+     {
+      "key": "span.tw-alt__l|黑障区",
+      "where": "snap 30 (f 5.000)",
+      "txt": "黑障区",
+      "el": "span.tw-alt__l",
+      "fs": 12,
+      "large": false,
+      "alpha": 0.8,
+      "bg": [
+       52,
+       67,
+       87
+      ],
+      "ratio": 5.67,
+      "min": 4.5,
+      "pass": true,
+      "box": [
+       1157,
+       331,
+       1194,
+       344
+      ]
+     },
+     {
+      "key": "span.tw-nav__l|再入",
+      "where": "snap 0 (f 0.000)",
+      "txt": "再入",
+      "el": "span.tw-nav__l",
+      "fs": 13,
+      "large": false,
+      "alpha": 0.8,
+      "bg": [
+       63,
+       66,
+       72
+      ],
+      "ratio": 5.68,
+      "min": 4.5,
+      "pass": true,
+      "box": [
+       1109,
+       605,
+       1136,
+       621
+      ]
+     },
+     {
+      "key": "span.tw-nav__l|轨返",
+      "where": "snap 0 (f 0.000)",
+      "txt": "轨返",
+      "el": "span.tw-nav__l",
+      "fs": 13,
+      "large": false,
+      "alpha": 0.8,
+      "bg": [
+       62,
+       66,
+       71
+      ],
+      "ratio": 5.7,
+      "min": 4.5,
+      "pass": true,
+      "box": [
+       794,
+       605,
+       821,
+       621
+      ]
+     },
+     {
+      "key": "span.mono|07",
+      "where": "snap 0 (f 0.000)",
+      "txt": "07",
+      "el": "span.mono",
+      "fs": 10,
+      "large": false,
+      "alpha": 0.8,
+      "bg": [
+       61,
+       64,
+       70
+      ],
+      "ratio": 5.84,
+      "min": 4.5,
+      "pass": true,
+      "box": [
+       1086,
+       610,
+       1102,
+       620
+      ]
+     },
+     {
+      "key": "span.tw-alt__l|冲进大气层",
+      "where": "snap 33 (f 8.000)",
+      "txt": "冲进大气层",
+      "el": "span.tw-alt__l",
+      "fs": 12,
+      "large": false,
+      "alpha": 1,
+      "bg": [
+       71,
+       95,
+       136
+      ],
+      "ratio": 5.99,
+      "min": 4.5,
+      "pass": true,
+      "box": [
+       1154,
+       288,
+       1214,
+       302
+      ]
+     }
+    ],
+    "fails": []
+   },
+   "on_craft": [],
+   "copy_ms": [
+    {
+     "stop": 0,
+     "f": 0,
+     "ms": 0,
+     "visible": "orbit"
+    },
+    {
+     "stop": 1,
+     "f": 1,
+     "ms": 1110,
+     "visible": "fleet"
+    },
+    {
+     "stop": 2,
+     "f": 1.027,
+     "ms": 0,
+     "visible": "fleet"
+    },
+    {
+     "stop": 3,
+     "f": 1.073,
+     "ms": 0,
+     "visible": "fleet"
+    },
+    {
+     "stop": 4,
+     "f": 1.109,
+     "ms": 0,
+     "visible": "fleet"
+    },
+    {
+     "stop": 5,
+     "f": 1.145,
+     "ms": 0,
+     "visible": "fleet"
+    },
+    {
+     "stop": 6,
+     "f": 1.182,
+     "ms": 0,
+     "visible": "fleet"
+    },
+    {
+     "stop": 7,
+     "f": 1.218,
+     "ms": 0,
+     "visible": "fleet"
+    },
+    {
+     "stop": 8,
+     "f": 1.255,
+     "ms": 0,
+     "visible": "fleet"
+    },
+    {
+     "stop": 9,
+     "f": 1.291,
+     "ms": 0,
+     "visible": "fleet"
+    },
+    {
+     "stop": 10,
+     "f": 1.327,
+     "ms": 0,
+     "visible": "fleet"
+    },
+    {
+     "stop": 11,
+     "f": 1.364,
+     "ms": 0,
+     "visible": "fleet"
+    },
+    {
+     "stop": 12,
+     "f": 1.4,
+     "ms": 0,
+     "visible": "fleet"
+    },
+    {
+     "stop": 13,
+     "f": 1.436,
+     "ms": 0,
+     "visible": "fleet"
+    },
+    {
+     "stop": 14,
+     "f": 1.473,
+     "ms": 0,
+     "visible": "fleet"
+    },
+    {
+     "stop": 15,
+     "f": 1.509,
+     "ms": 0,
+     "visible": "fleet"
+    },
+    {
+     "stop": 16,
+     "f": 1.545,
+     "ms": 0,
+     "visible": "fleet"
+    },
+    {
+     "stop": 17,
+     "f": 1.582,
+     "ms": 0,
+     "visible": "fleet"
+    },
+    {
+     "stop": 18,
+     "f": 1.618,
+     "ms": 0,
+     "visible": "fleet"
+    },
+    {
+     "stop": 19,
+     "f": 1.655,
+     "ms": 0,
+     "visible": "fleet"
+    },
+    {
+     "stop": 20,
+     "f": 1.691,
+     "ms": 0,
+     "visible": "fleet"
+    },
+    {
+     "stop": 21,
+     "f": 1.727,
+     "ms": 0,
+     "visible": "fleet"
+    },
+    {
+     "stop": 22,
+     "f": 1.764,
+     "ms": 0,
+     "visible": "fleet"
+    },
+    {
+     "stop": 23,
+     "f": 1.8,
+     "ms": 0,
+     "visible": "fleet"
+    },
+    {
+     "stop": 24,
+     "f": 1.836,
+     "ms": 0,
+     "visible": "fleet"
+    },
+    {
+     "stop": 25,
+     "f": 1.873,
+     "ms": 0,
+     "visible": "fleet"
+    },
+    {
+     "stop": 26,
+     "f": 1.909,
+     "ms": 0,
+     "visible": "fleet"
+    },
+    {
+     "stop": 27,
+     "f": 1.964,
+     "ms": 0,
+     "visible": "fleet"
+    },
+    {
+     "stop": 28,
+     "f": 3,
+     "ms": 1101,
+     "visible": "modules"
+    },
+    {
+     "stop": 29,
+     "f": 4,
+     "ms": 639,
+     "visible": "dock"
+    },
+    {
+     "stop": 30,
+     "f": 5,
+     "ms": 412,
+     "visible": "om-sep"
+    },
+    {
+     "stop": 31,
+     "f": 6,
+     "ms": 664,
+     "visible": "sm-sep"
+    },
+    {
+     "stop": 32,
+     "f": 7,
+     "ms": 521,
+     "visible": "reentry"
+    },
+    {
+     "stop": 33,
+     "f": 8,
+     "ms": 799,
+     "visible": "home"
+    }
+   ],
+   "errors": []
+  },
+  {
+   "viewport": "768x1024",
+   "samples": 898,
+   "clashes": [],
+   "ghosts": [],
+   "marks": [],
+   "cut": [],
+   "contrast": {
+    "lines": 2149,
+    "worst": [
+     {
+      "key": "span in .tw-kick|1999—2026",
+      "where": "snap 0 (f 0.000)",
+      "txt": "1999—2026",
+      "el": "span in .tw-kick",
+      "fs": 12,
+      "large": false,
+      "alpha": 0.8,
+      "bg": [
+       73,
+       77,
+       84
+      ],
+      "ratio": 4.9,
+      "min": 4.5,
+      "pass": true,
+      "box": [
+       128,
+       453,
+       213,
+       466
+      ]
+     },
+     {
+      "key": "span in .tw-kick|ORBITAL MODULE SEPARATION",
+      "where": "snap 30 (f 5.000)",
+      "txt": "ORBITAL MODULE SEPARATION",
+      "el": "span in .tw-kick",
+      "fs": 12,
+      "large": false,
+      "alpha": 0.8,
+      "bg": [
+       59,
+       72,
+       92
+      ],
+      "ratio": 5.28,
+      "min": 4.5,
+      "pass": true,
+      "box": [
+       128,
+       595,
+       351,
+       608
+      ]
+     },
+     {
+      "key": "em.mono|指令长",
+      "where": "snap 8 (f 1.255)",
+      "txt": "指令长",
+      "el": "em.mono",
+      "fs": 12,
+      "large": false,
+      "alpha": 1,
+      "bg": [
+       2,
+       3,
+       7
+      ],
+      "ratio": 5.29,
+      "min": 4.5,
+      "pass": true,
+      "box": [
+       159,
+       753,
+       202,
+       766
+      ]
+     },
+     {
+      "key": "span in .tw-kick|SERVICE MODULE SEPARATION",
+      "where": "snap 31 (f 6.000)",
+      "txt": "SERVICE MODULE SEPARATION",
+      "el": "span in .tw-kick",
+      "fs": 12,
+      "large": false,
+      "alpha": 0.8,
+      "bg": [
+       54,
+       68,
+       89
+      ],
+      "ratio": 5.57,
+      "min": 4.5,
+      "pass": true,
+      "box": [
+       128,
+       595,
+       351,
+       608
+      ]
+     },
+     {
+      "key": "span.tw-nav__l|回家",
+      "where": "snap 28 (f 3.000)",
+      "txt": "回家",
+      "el": "span.tw-nav__l",
+      "fs": 13,
+      "large": false,
+      "alpha": 0.8,
+      "bg": [
+       63,
+       64,
+       67
+      ],
+      "ratio": 5.82,
+      "min": 4.5,
+      "pass": true,
+      "box": [
+       699,
+       972,
+       726,
+       988
+      ]
+     },
+     {
+      "key": "span.mono|08",
+      "where": "snap 28 (f 3.000)",
+      "txt": "08",
+      "el": "span.mono",
+      "fs": 10,
+      "large": false,
+      "alpha": 0.8,
+      "bg": [
+       61,
+       62,
+       63
+      ],
+      "ratio": 5.99,
+      "min": 4.5,
+      "pass": true,
+      "box": [
+       676,
+       977,
+       692,
+       987
+      ]
+     },
+     {
+      "key": "span in .tw-kick|RENDEZVOUS & DOCKING",
+      "where": "snap 29 (f 4.000)",
+      "txt": "RENDEZVOUS & DOCKING",
+      "el": "span in .tw-kick",
+      "fs": 12,
+      "large": false,
+      "alpha": 0.8,
+      "bg": [
+       47,
+       59,
+       76
+      ],
+      "ratio": 6.29,
+      "min": 4.5,
+      "pass": true,
+      "box": [
+       128,
+       595,
+       307,
+       608
+      ]
+     },
+     {
+      "key": "span.tw-nav__l|推返",
+      "where": "snap 29 (f 4.000)",
+      "txt": "推返",
+      "el": "span.tw-nav__l",
+      "fs": 13,
+      "large": false,
+      "alpha": 0.8,
+      "bg": [
+       57,
+       58,
+       62
+      ],
+      "ratio": 6.3,
+      "min": 4.5,
+      "pass": true,
+      "box": [
+       537,
+       972,
+       564,
+       988
+      ]
+     },
+     {
+      "key": "span.mono|06",
+      "where": "snap 29 (f 4.000)",
+      "txt": "06",
+      "el": "span.mono",
+      "fs": 10,
+      "large": false,
+      "alpha": 0.8,
+      "bg": [
+       53,
+       54,
+       57
+      ],
+      "ratio": 6.64,
+      "min": 4.5,
+      "pass": true,
+      "box": [
+       514,
+       977,
+       530,
+       987
+      ]
+     },
+     {
+      "key": "span.mono|07",
+      "where": "snap 29 (f 4.000)",
+      "txt": "07",
+      "el": "span.mono",
+      "fs": 10,
+      "large": false,
+      "alpha": 0.8,
+      "bg": [
+       52,
+       54,
+       56
+      ],
+      "ratio": 6.67,
+      "min": 4.5,
+      "pass": true,
+      "box": [
+       595,
+       977,
+       611,
+       987
+      ]
+     },
+     {
+      "key": "span.tw-brand__s|SHENZHOU 1—24",
+      "where": "snap 32 (f 7.000)",
+      "txt": "SHENZHOU 1—24",
+      "el": "span.tw-brand__s",
+      "fs": 12,
+      "large": false,
+      "alpha": 0.66,
+      "bg": [
+       32,
+       14,
+       3
+      ],
+      "ratio": 6.74,
+      "min": 4.5,
+      "pass": true,
+      "box": [
+       113,
+       40,
+       234,
+       52
+      ]
+     },
+     {
+      "key": "span in .tw-count|08",
+      "where": "snap 0 (f 0.000)",
+      "txt": "08",
+      "el": "span in .tw-count",
+      "fs": 12,
+      "large": false,
+      "alpha": 0.66,
+      "bg": [
+       4,
+       13,
+       23
+      ],
+      "ratio": 6.91,
+      "min": 4.5,
+      "pass": true,
+      "box": [
+       578,
+       40,
+       597,
+       52
+      ]
+     }
+    ],
+    "fails": []
+   },
+   "on_craft": [],
+   "copy_ms": [
+    {
+     "stop": 0,
+     "f": 0,
+     "ms": 0,
+     "visible": "orbit"
+    },
+    {
+     "stop": 1,
+     "f": 1,
+     "ms": 1085,
+     "visible": "fleet"
+    },
+    {
+     "stop": 2,
+     "f": 1.027,
+     "ms": 0,
+     "visible": "fleet"
+    },
+    {
+     "stop": 3,
+     "f": 1.073,
+     "ms": 0,
+     "visible": "fleet"
+    },
+    {
+     "stop": 4,
+     "f": 1.109,
+     "ms": 0,
+     "visible": "fleet"
+    },
+    {
+     "stop": 5,
+     "f": 1.145,
+     "ms": 0,
+     "visible": "fleet"
+    },
+    {
+     "stop": 6,
+     "f": 1.182,
+     "ms": 0,
+     "visible": "fleet"
+    },
+    {
+     "stop": 7,
+     "f": 1.218,
+     "ms": 0,
+     "visible": "fleet"
+    },
+    {
+     "stop": 8,
+     "f": 1.255,
+     "ms": 0,
+     "visible": "fleet"
+    },
+    {
+     "stop": 9,
+     "f": 1.291,
+     "ms": 0,
+     "visible": "fleet"
+    },
+    {
+     "stop": 10,
+     "f": 1.327,
+     "ms": 0,
+     "visible": "fleet"
+    },
+    {
+     "stop": 11,
+     "f": 1.364,
+     "ms": 0,
+     "visible": "fleet"
+    },
+    {
+     "stop": 12,
+     "f": 1.4,
+     "ms": 0,
+     "visible": "fleet"
+    },
+    {
+     "stop": 13,
+     "f": 1.436,
+     "ms": 0,
+     "visible": "fleet"
+    },
+    {
+     "stop": 14,
+     "f": 1.473,
+     "ms": 0,
+     "visible": "fleet"
+    },
+    {
+     "stop": 15,
+     "f": 1.509,
+     "ms": 0,
+     "visible": "fleet"
+    },
+    {
+     "stop": 16,
+     "f": 1.545,
+     "ms": 0,
+     "visible": "fleet"
+    },
+    {
+     "stop": 17,
+     "f": 1.582,
+     "ms": 0,
+     "visible": "fleet"
+    },
+    {
+     "stop": 18,
+     "f": 1.618,
+     "ms": 0,
+     "visible": "fleet"
+    },
+    {
+     "stop": 19,
+     "f": 1.655,
+     "ms": 0,
+     "visible": "fleet"
+    },
+    {
+     "stop": 20,
+     "f": 1.691,
+     "ms": 0,
+     "visible": "fleet"
+    },
+    {
+     "stop": 21,
+     "f": 1.727,
+     "ms": 0,
+     "visible": "fleet"
+    },
+    {
+     "stop": 22,
+     "f": 1.764,
+     "ms": 0,
+     "visible": "fleet"
+    },
+    {
+     "stop": 23,
+     "f": 1.8,
+     "ms": 0,
+     "visible": "fleet"
+    },
+    {
+     "stop": 24,
+     "f": 1.836,
+     "ms": 0,
+     "visible": "fleet"
+    },
+    {
+     "stop": 25,
+     "f": 1.873,
+     "ms": 0,
+     "visible": "fleet"
+    },
+    {
+     "stop": 26,
+     "f": 1.909,
+     "ms": 0,
+     "visible": "fleet"
+    },
+    {
+     "stop": 27,
+     "f": 1.964,
+     "ms": 0,
+     "visible": "fleet"
+    },
+    {
+     "stop": 28,
+     "f": 3,
+     "ms": 1101,
+     "visible": "modules"
+    },
+    {
+     "stop": 29,
+     "f": 4,
+     "ms": 332,
+     "visible": "dock"
+    },
+    {
+     "stop": 30,
+     "f": 5,
+     "ms": 439,
+     "visible": "om-sep"
+    },
+    {
+     "stop": 31,
+     "f": 6,
+     "ms": 666,
+     "visible": "sm-sep"
+    },
+    {
+     "stop": 32,
+     "f": 7,
+     "ms": 423,
+     "visible": "reentry"
+    },
+    {
+     "stop": 33,
+     "f": 8,
+     "ms": 761,
+     "visible": "home"
+    }
+   ],
+   "errors": [],
+   "stuck": [
+    {
+     "y": 0,
+     "burst": 1
+    },
+    {
+     "y": 17203,
+     "burst": 28
+    },
+    {
+     "y": 18156,
+     "burst": 31
+    },
+    {
+     "y": 20122,
+     "burst": 36
+    },
+    {
+     "y": 21248,
+     "burst": 38
+    },
+    {
+     "y": 22375,
+     "burst": 41
+    },
+    {
+     "y": 23398,
+     "burst": 43
+    },
+    {
+     "y": 24525,
+     "burst": 45
+    },
+    {
+     "y": 25856,
+     "burst": 47
+    },
+    {
+     "y": 26880,
+     "burst": 49
+    }
+   ]
+  },
+  {
+   "viewport": "390x844",
+   "samples": 866,
+   "clashes": [],
+   "ghosts": [],
+   "marks": [],
+   "cut": [],
+   "contrast": {
+    "lines": 876,
+    "worst": [
+     {
+      "key": "em.mono|指令长",
+      "where": "snap 25 (f 1.873)",
+      "txt": "指令长",
+      "el": "em.mono",
+      "fs": 12,
+      "large": false,
+      "alpha": 1,
+      "bg": [
+       1,
+       4,
+       6
+      ],
+      "ratio": 5.28,
+      "min": 4.5,
+      "pass": true,
+      "box": [
+       141,
+       559,
+       183,
+       571
+      ]
+     },
+     {
+      "key": "span in .tw-kick|1999—2026",
+      "where": "snap 0 (f 0.000)",
+      "txt": "1999—2026",
+      "el": "span in .tw-kick",
+      "fs": 12,
+      "large": false,
+      "alpha": 0.8,
+      "bg": [
+       59,
+       63,
+       69
+      ],
+      "ratio": 5.93,
+      "min": 4.5,
+      "pass": true,
+      "box": [
+       110,
+       364,
+       194,
+       377
+      ]
+     },
+     {
+      "key": "span.mono|声音 · 关",
+      "where": "snap 33 (f 8.000)",
+      "txt": "声音 · 关",
+      "el": "span.mono",
+      "fs": 12,
+      "large": false,
+      "alpha": 0.9,
+      "bg": [
+       51,
+       83,
+       144
+      ],
+      "ratio": 6.05,
+      "min": 4.5,
+      "pass": true,
+      "box": [
+       302,
+       32,
+       370,
+       44
+      ]
+     },
+     {
+      "key": "span.tw-hint__sep|·",
+      "where": "snap 0 (f 0.000)",
+      "txt": "·",
+      "el": "span.tw-hint__sep",
+      "fs": 12,
+      "large": false,
+      "alpha": 0.66,
+      "bg": [
+       17,
+       15,
+       12
+      ],
+      "ratio": 6.86,
+      "min": 4.5,
+      "pass": true,
+      "box": [
+       101,
+       731,
+       111,
+       744
+      ]
+     },
+     {
+      "key": "span.tw-axis__year|1999",
+      "where": "snap 1 (f 1.000)",
+      "txt": "1999",
+      "el": "span.tw-axis__year",
+      "fs": 12,
+      "large": false,
+      "alpha": 0.66,
+      "bg": [
+       1,
+       3,
+       6
+      ],
+      "ratio": 7.02,
+      "min": 4.5,
+      "pass": true,
+      "box": [
+       20,
+       737,
+       54,
+       750
+      ]
+     },
+     {
+      "key": "span.tw-axis__year|2026",
+      "where": "snap 1 (f 1.000)",
+      "txt": "2026",
+      "el": "span.tw-axis__year",
+      "fs": 12,
+      "large": false,
+      "alpha": 0.66,
+      "bg": [
+       1,
+       3,
+       7
+      ],
+      "ratio": 7.02,
+      "min": 4.5,
+      "pass": true,
+      "box": [
+       336,
+       737,
+       370,
+       750
+      ]
+     },
+     {
+      "key": "dt.mono|发射",
+      "where": "snap 3 (f 1.073)",
+      "txt": "发射",
+      "el": "dt.mono",
+      "fs": 12,
+      "large": false,
+      "alpha": 0.66,
+      "bg": [
+       1,
+       4,
+       6
+      ],
+      "ratio": 7.02,
+      "min": 4.5,
+      "pass": true,
+      "box": [
+       20,
+       530,
+       48,
+       543
+      ]
+     },
+     {
+      "key": "dt.mono|返回",
+      "where": "snap 3 (f 1.073)",
+      "txt": "返回",
+      "el": "dt.mono",
+      "fs": 12,
+      "large": false,
+      "alpha": 0.66,
+      "bg": [
+       1,
+       4,
+       6
+      ],
+      "ratio": 7.02,
+      "min": 4.5,
+      "pass": true,
+      "box": [
+       20,
+       559,
+       48,
+       572
+      ]
+     },
+     {
+      "key": "dt.mono|飞行",
+      "where": "snap 4 (f 1.109)",
+      "txt": "飞行",
+      "el": "dt.mono",
+      "fs": 12,
+      "large": false,
+      "alpha": 0.66,
+      "bg": [
+       1,
+       3,
+       6
+      ],
+      "ratio": 7.02,
+      "min": 4.5,
+      "pass": true,
+      "box": [
+       20,
+       617,
+       48,
+       630
+      ]
+     },
+     {
+      "key": "dt.mono|航天员",
+      "where": "snap 7 (f 1.218)",
+      "txt": "航天员",
+      "el": "dt.mono",
+      "fs": 12,
+      "large": false,
+      "alpha": 0.66,
+      "bg": [
+       1,
+       3,
+       6
+      ],
+      "ratio": 7.02,
+      "min": 4.5,
+      "pass": true,
+      "box": [
+       20,
+       588,
+       62,
+       601
+      ]
+     },
+     {
+      "key": "dt.mono|驻留",
+      "where": "snap 14 (f 1.473)",
+      "txt": "驻留",
+      "el": "dt.mono",
+      "fs": 12,
+      "large": false,
+      "alpha": 0.66,
+      "bg": [
+       1,
+       3,
+       7
+      ],
+      "ratio": 7.02,
+      "min": 4.5,
+      "pass": true,
+      "box": [
+       20,
+       588,
+       48,
+       601
+      ]
+     },
+     {
+      "key": "dt.mono|乘组返回",
+      "where": "snap 22 (f 1.764)",
+      "txt": "乘组返回",
+      "el": "dt.mono",
+      "fs": 12,
+      "large": false,
+      "alpha": 0.66,
+      "bg": [
+       1,
+       3,
+       7
+      ],
+      "ratio": 7.02,
+      "min": 4.5,
+      "pass": true,
+      "box": [
+       20,
+       588,
+       75,
+       601
+      ]
+     }
+    ],
+    "fails": []
+   },
+   "on_craft": [],
+   "copy_ms": [
+    {
+     "stop": 0,
+     "f": 0,
+     "ms": 0,
+     "visible": "orbit"
+    },
+    {
+     "stop": 1,
+     "f": 1,
+     "ms": 1096,
+     "visible": "fleet"
+    },
+    {
+     "stop": 2,
+     "f": 1.027,
+     "ms": 0,
+     "visible": "fleet"
+    },
+    {
+     "stop": 3,
+     "f": 1.073,
+     "ms": 0,
+     "visible": "fleet"
+    },
+    {
+     "stop": 4,
+     "f": 1.109,
+     "ms": 0,
+     "visible": "fleet"
+    },
+    {
+     "stop": 5,
+     "f": 1.145,
+     "ms": 0,
+     "visible": "fleet"
+    },
+    {
+     "stop": 6,
+     "f": 1.182,
+     "ms": 0,
+     "visible": "fleet"
+    },
+    {
+     "stop": 7,
+     "f": 1.218,
+     "ms": 0,
+     "visible": "fleet"
+    },
+    {
+     "stop": 8,
+     "f": 1.255,
+     "ms": 0,
+     "visible": "fleet"
+    },
+    {
+     "stop": 9,
+     "f": 1.291,
+     "ms": 0,
+     "visible": "fleet"
+    },
+    {
+     "stop": 10,
+     "f": 1.327,
+     "ms": 0,
+     "visible": "fleet"
+    },
+    {
+     "stop": 11,
+     "f": 1.364,
+     "ms": 0,
+     "visible": "fleet"
+    },
+    {
+     "stop": 12,
+     "f": 1.4,
+     "ms": 0,
+     "visible": "fleet"
+    },
+    {
+     "stop": 13,
+     "f": 1.436,
+     "ms": 0,
+     "visible": "fleet"
+    },
+    {
+     "stop": 14,
+     "f": 1.473,
+     "ms": 0,
+     "visible": "fleet"
+    },
+    {
+     "stop": 15,
+     "f": 1.509,
+     "ms": 0,
+     "visible": "fleet"
+    },
+    {
+     "stop": 16,
+     "f": 1.545,
+     "ms": 0,
+     "visible": "fleet"
+    },
+    {
+     "stop": 17,
+     "f": 1.582,
+     "ms": 0,
+     "visible": "fleet"
+    },
+    {
+     "stop": 18,
+     "f": 1.618,
+     "ms": 0,
+     "visible": "fleet"
+    },
+    {
+     "stop": 19,
+     "f": 1.655,
+     "ms": 0,
+     "visible": "fleet"
+    },
+    {
+     "stop": 20,
+     "f": 1.691,
+     "ms": 0,
+     "visible": "fleet"
+    },
+    {
+     "stop": 21,
+     "f": 1.727,
+     "ms": 0,
+     "visible": "fleet"
+    },
+    {
+     "stop": 22,
+     "f": 1.764,
+     "ms": 0,
+     "visible": "fleet"
+    },
+    {
+     "stop": 23,
+     "f": 1.8,
+     "ms": 0,
+     "visible": "fleet"
+    },
+    {
+     "stop": 24,
+     "f": 1.836,
+     "ms": 0,
+     "visible": "fleet"
+    },
+    {
+     "stop": 25,
+     "f": 1.873,
+     "ms": 0,
+     "visible": "fleet"
+    },
+    {
+     "stop": 26,
+     "f": 1.909,
+     "ms": 0,
+     "visible": "fleet"
+    },
+    {
+     "stop": 27,
+     "f": 1.964,
+     "ms": 0,
+     "visible": "fleet"
+    },
+    {
+     "stop": 28,
+     "f": 3,
+     "ms": 1105,
+     "visible": "modules"
+    },
+    {
+     "stop": 29,
+     "f": 4,
+     "ms": 305,
+     "visible": "dock"
+    },
+    {
+     "stop": 30,
+     "f": 5,
+     "ms": 415,
+     "visible": "om-sep"
+    },
+    {
+     "stop": 31,
+     "f": 6,
+     "ms": 659,
+     "visible": "sm-sep"
+    },
+    {
+     "stop": 32,
+     "f": 7,
+     "ms": 626,
+     "visible": "reentry"
+    },
+    {
+     "stop": 33,
+     "f": 8,
+     "ms": 777,
+     "visible": "home"
+    }
+   ],
+   "errors": [],
+   "stuck": [
+    {
+     "y": 0,
+     "burst": 1
+    },
+    {
+     "y": 14964,
+     "burst": 29
+    },
+    {
+     "y": 16585,
+     "burst": 33
+    },
+    {
+     "y": 17513,
+     "burst": 35
+    },
+    {
+     "y": 19285,
+     "burst": 38
+    },
+    {
+     "y": 20214,
+     "burst": 40
+    },
+    {
+     "y": 22155,
+     "burst": 43
+    }
+   ]
+  },
+  {
+   "viewport": "390x664",
+   "samples": 826,
+   "clashes": [],
+   "ghosts": [],
+   "marks": [],
+   "cut": [],
+   "contrast": {
+    "lines": 876,
+    "worst": [
+     {
+      "key": "em.mono|指令长",
+      "where": "snap 8 (f 1.255)",
+      "txt": "指令长",
+      "el": "em.mono",
+      "fs": 12,
+      "large": false,
+      "alpha": 1,
+      "bg": [
+       1,
+       4,
+       6
+      ],
+      "ratio": 5.28,
+      "min": 4.5,
+      "pass": true,
+      "box": [
+       141,
+       408,
+       183,
+       420
+      ]
+     },
+     {
+      "key": "span.mono|声音 · 关",
+      "where": "snap 33 (f 8.000)",
+      "txt": "声音 · 关",
+      "el": "span.mono",
+      "fs": 12,
+      "large": false,
+      "alpha": 0.9,
+      "bg": [
+       58,
+       90,
+       152
+      ],
+      "ratio": 5.47,
+      "min": 4.5,
+      "pass": true,
+      "box": [
+       302,
+       32,
+       370,
+       44
+      ]
+     },
+     {
+      "key": "span in .tw-kick|1999—2026",
+      "where": "snap 0 (f 0.000)",
+      "txt": "1999—2026",
+      "el": "span in .tw-kick",
+      "fs": 12,
+      "large": false,
+      "alpha": 0.8,
+      "bg": [
+       58,
+       63,
+       70
+      ],
+      "ratio": 5.94,
+      "min": 4.5,
+      "pass": true,
+      "box": [
+       110,
+       215,
+       194,
+       227
+      ]
+     },
+     {
+      "key": "span.tw-brand__n|神舟",
+      "where": "snap 33 (f 8.000)",
+      "txt": "神舟",
+      "el": "span.tw-brand__n",
+      "fs": 15,
+      "large": false,
+      "alpha": 1,
+      "bg": [
+       57,
+       89,
+       149
+      ],
+      "ratio": 6.43,
+      "min": 4.5,
+      "pass": true,
+      "box": [
+       41,
+       30,
+       82,
+       46
+      ]
+     },
+     {
+      "key": "span.tw-hint__sep|·",
+      "where": "snap 0 (f 0.000)",
+      "txt": "·",
+      "el": "span.tw-hint__sep",
+      "fs": 12,
+      "large": false,
+      "alpha": 0.66,
+      "bg": [
+       21,
+       19,
+       14
+      ],
+      "ratio": 6.76,
+      "min": 4.5,
+      "pass": true,
+      "box": [
+       101,
+       551,
+       111,
+       564
+      ]
+     },
+     {
+      "key": "span in .tw-kick|SERVICE MODULE SEPARATION",
+      "where": "snap 31 (f 6.000)",
+      "txt": "SERVICE MODULE SEPARATION",
+      "el": "span in .tw-kick",
+      "fs": 12,
+      "large": false,
+      "alpha": 0.8,
+      "bg": [
+       46,
+       51,
+       60
+      ],
+      "ratio": 6.93,
+      "min": 4.5,
+      "pass": true,
+      "box": [
+       110,
+       331,
+       333,
+       344
+      ]
+     },
+     {
+      "key": "span.tw-axis__year|1999",
+      "where": "snap 1 (f 1.000)",
+      "txt": "1999",
+      "el": "span.tw-axis__year",
+      "fs": 12,
+      "large": false,
+      "alpha": 0.66,
+      "bg": [
+       1,
+       3,
+       6
+      ],
+      "ratio": 7.02,
+      "min": 4.5,
+      "pass": true,
+      "box": [
+       20,
+       557,
+       54,
+       570
+      ]
+     },
+     {
+      "key": "span.tw-axis__year|2026",
+      "where": "snap 1 (f 1.000)",
+      "txt": "2026",
+      "el": "span.tw-axis__year",
+      "fs": 12,
+      "large": false,
+      "alpha": 0.66,
+      "bg": [
+       1,
+       3,
+       6
+      ],
+      "ratio": 7.02,
+      "min": 4.5,
+      "pass": true,
+      "box": [
+       336,
+       557,
+       370,
+       570
+      ]
+     },
+     {
+      "key": "dt.mono|发射",
+      "where": "snap 3 (f 1.073)",
+      "txt": "发射",
+      "el": "dt.mono",
+      "fs": 12,
+      "large": false,
+      "alpha": 0.66,
+      "bg": [
+       1,
+       4,
+       6
+      ],
+      "ratio": 7.02,
+      "min": 4.5,
+      "pass": true,
+      "box": [
+       20,
+       350,
+       48,
+       363
+      ]
+     },
+     {
+      "key": "dt.mono|返回",
+      "where": "snap 3 (f 1.073)",
+      "txt": "返回",
+      "el": "dt.mono",
+      "fs": 12,
+      "large": false,
+      "alpha": 0.66,
+      "bg": [
+       1,
+       4,
+       6
+      ],
+      "ratio": 7.02,
+      "min": 4.5,
+      "pass": true,
+      "box": [
+       20,
+       379,
+       48,
+       392
+      ]
+     },
+     {
+      "key": "dt.mono|飞行",
+      "where": "snap 3 (f 1.073)",
+      "txt": "飞行",
+      "el": "dt.mono",
+      "fs": 12,
+      "large": false,
+      "alpha": 0.66,
+      "bg": [
+       1,
+       3,
+       7
+      ],
+      "ratio": 7.02,
+      "min": 4.5,
+      "pass": true,
+      "box": [
+       20,
+       408,
+       48,
+       421
+      ]
+     },
+     {
+      "key": "dt.mono|航天员",
+      "where": "snap 7 (f 1.218)",
+      "txt": "航天员",
+      "el": "dt.mono",
+      "fs": 12,
+      "large": false,
+      "alpha": 0.66,
+      "bg": [
+       1,
+       3,
+       7
+      ],
+      "ratio": 7.02,
+      "min": 4.5,
+      "pass": true,
+      "box": [
+       20,
+       408,
+       62,
+       421
+      ]
+     }
+    ],
+    "fails": []
+   },
+   "on_craft": [],
+   "copy_ms": [
+    {
+     "stop": 0,
+     "f": 0,
+     "ms": 0,
+     "visible": "orbit"
+    },
+    {
+     "stop": 1,
+     "f": 1,
+     "ms": 1092,
+     "visible": "fleet"
+    },
+    {
+     "stop": 2,
+     "f": 1.027,
+     "ms": 0,
+     "visible": "fleet"
+    },
+    {
+     "stop": 3,
+     "f": 1.073,
+     "ms": 0,
+     "visible": "fleet"
+    },
+    {
+     "stop": 4,
+     "f": 1.109,
+     "ms": 0,
+     "visible": "fleet"
+    },
+    {
+     "stop": 5,
+     "f": 1.145,
+     "ms": 0,
+     "visible": "fleet"
+    },
+    {
+     "stop": 6,
+     "f": 1.182,
+     "ms": 0,
+     "visible": "fleet"
+    },
+    {
+     "stop": 7,
+     "f": 1.218,
+     "ms": 0,
+     "visible": "fleet"
+    },
+    {
+     "stop": 8,
+     "f": 1.255,
+     "ms": 0,
+     "visible": "fleet"
+    },
+    {
+     "stop": 9,
+     "f": 1.291,
+     "ms": 0,
+     "visible": "fleet"
+    },
+    {
+     "stop": 10,
+     "f": 1.327,
+     "ms": 0,
+     "visible": "fleet"
+    },
+    {
+     "stop": 11,
+     "f": 1.364,
+     "ms": 0,
+     "visible": "fleet"
+    },
+    {
+     "stop": 12,
+     "f": 1.4,
+     "ms": 0,
+     "visible": "fleet"
+    },
+    {
+     "stop": 13,
+     "f": 1.436,
+     "ms": 0,
+     "visible": "fleet"
+    },
+    {
+     "stop": 14,
+     "f": 1.473,
+     "ms": 0,
+     "visible": "fleet"
+    },
+    {
+     "stop": 15,
+     "f": 1.509,
+     "ms": 0,
+     "visible": "fleet"
+    },
+    {
+     "stop": 16,
+     "f": 1.545,
+     "ms": 0,
+     "visible": "fleet"
+    },
+    {
+     "stop": 17,
+     "f": 1.582,
+     "ms": 0,
+     "visible": "fleet"
+    },
+    {
+     "stop": 18,
+     "f": 1.618,
+     "ms": 0,
+     "visible": "fleet"
+    },
+    {
+     "stop": 19,
+     "f": 1.655,
+     "ms": 0,
+     "visible": "fleet"
+    },
+    {
+     "stop": 20,
+     "f": 1.691,
+     "ms": 0,
+     "visible": "fleet"
+    },
+    {
+     "stop": 21,
+     "f": 1.727,
+     "ms": 0,
+     "visible": "fleet"
+    },
+    {
+     "stop": 22,
+     "f": 1.764,
+     "ms": 0,
+     "visible": "fleet"
+    },
+    {
+     "stop": 23,
+     "f": 1.8,
+     "ms": 0,
+     "visible": "fleet"
+    },
+    {
+     "stop": 24,
+     "f": 1.836,
+     "ms": 0,
+     "visible": "fleet"
+    },
+    {
+     "stop": 25,
+     "f": 1.873,
+     "ms": 0,
+     "visible": "fleet"
+    },
+    {
+     "stop": 26,
+     "f": 1.909,
+     "ms": 0,
+     "visible": "fleet"
+    },
+    {
+     "stop": 27,
+     "f": 1.964,
+     "ms": 0,
+     "visible": "fleet"
+    },
+    {
+     "stop": 28,
+     "f": 3,
+     "ms": 1089,
+     "visible": "modules"
+    },
+    {
+     "stop": 29,
+     "f": 4,
+     "ms": 311,
+     "visible": "dock"
+    },
+    {
+     "stop": 30,
+     "f": 5,
+     "ms": 414,
+     "visible": "om-sep"
+    },
+    {
+     "stop": 31,
+     "f": 6,
+     "ms": 665,
+     "visible": "sm-sep"
+    },
+    {
+     "stop": 32,
+     "f": 7,
+     "ms": 628,
+     "visible": "reentry"
+    },
+    {
+     "stop": 33,
+     "f": 8,
+     "ms": 784,
+     "visible": "home"
+    }
+   ],
+   "errors": []
+  }
+ ],
+ "summary": {
+  "clashes": 0,
+  "ghosts": 0,
+  "marks_on_text": 0,
+  "cut": 0,
+  "contrast_fails": 0,
+  "contrast_lines": 14861,
+  "labels_on_craft": 0,
+  "page_errors": 0,
+  "samples": 6816
+ },
+ "status": "PASS"
+}

@@ -1,0 +1,80 @@
+---
+import '../styles/global.css';
+import Countdown from '../components/Countdown.astro';
+import Twin from '../components/Twin.astro';
+import Sources from '../components/Sources.astro';
+import Maintainer from '../components/Maintainer.astro';
+import { twinMeta } from '../data/twin-copy';
+
+const title = `神舟 · ${twinMeta.firstYear}—${twinMeta.lastYear}`;
+const description = `从神舟一号到神舟二十四号：${twinMeta.firstYear}—${twinMeta.lastYear}，二十四次飞行的完整回顾。`;
+const canonical = new URL('/', Astro.site).href;
+const ogImage = new URL('/og.jpg', Astro.site).href;
+const ogAlt = `${title}：从神舟一号到神舟二十四号，二十四次飞行的三维回顾`;
+---
+<!doctype html>
+<html lang="zh-CN" class="no-js">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>{title}</title>
+    <meta name="description" content={description} />
+    <meta name="color-scheme" content="dark" />
+    <meta name="theme-color" content="#01070d" />
+    <link rel="canonical" href={canonical} />
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="神舟" />
+    <meta property="og:locale" content="zh_CN" />
+    <meta property="og:url" content={canonical} />
+    <meta property="og:title" content={title} />
+    <meta property="og:description" content={description} />
+    <meta property="og:image" content={ogImage} />
+    <meta property="og:image:type" content="image/jpeg" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content={ogAlt} />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content={title} />
+    <meta name="twitter:description" content={description} />
+    <meta name="twitter:image" content={ogImage} />
+    <meta name="twitter:image:alt" content={ogAlt} />
+    <link rel="preload" href="/fonts/sz-sans-sc.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="preload" href="/fonts/barlow-condensed-100.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="preload" href="/tex/earth-day.webp" as="image" type="image/webp" crossorigin="anonymous" />
+    <script is:inline>
+      (function () {
+        var d = document.documentElement;
+        d.classList.remove('no-js');
+        if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) d.classList.add('reduced-motion');
+      })();
+    </script>
+  </head>
+  <body>
+    <Countdown />
+    <canvas id="gl" class="gl js-only" aria-hidden="true"></canvas>
+    <main>
+      <Twin />
+      <Sources />
+    </main>
+    <Maintainer />
+    <script>
+      import '../scripts/main';
+    </script>
+  </body>
+</html>
+
+<style is:global>
+  .gl {
+    position: fixed;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    z-index: 0;
+    background: var(--ink);
+  }
+  .no-webgl .gl {
+    display: none;
+  }
+</style>

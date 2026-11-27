@@ -1,0 +1,72 @@
+# 门禁自测 · scripts/verify-layout.mjs · 2026-11-27 12:10 北京时间
+#
+# 目的：确认本轮新增的「刻度压字」检查能抓到它要抓的缺陷，修正后的文字裁切不再产生误报，再把同一脚本用于正式门禁。
+# 做法：把 dist/ 复制一份（dist-bad），只把手机时间轴首尾年份的规则改回首版（年份在轴线上方），
+#       用 python3 -m http.server 在 127.0.0.1:4322 提供；正式构建仍由 npm run preview 在 127.0.0.1:4321 提供。
+#       两次运行用同一条命令（只换 --base 和 --out）：390x844，逐站走法，不测对比度。
+#       下文的 <scratch> 是本次会话的临时目录，结果文件和截图写在那里，不随包分发；这里摘录的是完整的控制台输出。
+#
+# 两份产物只差一个文件（html / css / js 逐个 SHA-256 对比）：
+#   1c1
+#   < d98b9fba09f9f0f8cc6a3eaf1948e6dd2cb4db1bea5812caf9df3aa4896f60f3  ./_astro/index.B2jSuWdN.css
+#   ---
+#   > 16450096c256e97426af4d1fea120763d26daa78952ecdddaaa31df1d4f2bfd9  ./_astro/index.B2jSuWdN.css
+#
+# 差异的 CSS 规则（- 正式构建，+ 自测副本）：
+#   -.tw-axis__line[data-astro-cid-np2yik4b]{left:2.625rem;right:2.625rem}
+#   -.tw-axis__year[data-astro-cid-np2yik4b][data-end]{display:block;top:0}
+#   -.tw-axis__year[data-astro-cid-np2yik4b][data-end=first]{left:-.5rem;transform:translate(-100%,-50%)}
+#   -.tw-axis__year[data-astro-cid-np2yik4b][data-end=last]{left:calc(100% + .5rem);transform:translateY(-50%)}
+#   +.tw-axis__line[data-astro-cid-np2yik4b]{}
+#   +.tw-axis__year[data-astro-cid-np2yik4b][data-end]{display:block;top:-1.05rem}
+#   +.tw-axis__year[data-astro-cid-np2yik4b][data-end=first]{transform:none}
+#   +.tw-axis__year[data-astro-cid-np2yik4b][data-end=last]{transform:translate(-100%)}
+#
+# 注意：门禁打印的 build 指纹取自本地 dist/，不是被测端口上的文件。自测副本的指纹另算如下：
+#   dist/      3b886f6792d63d53758747cd0abddf8cea81897cde353522c58828fcaf9ffb0d
+#   dist-bad/  3e890944afff55f26a1da4c28c4ed8ee5cc4d432e63e5bf8e740a9df3f373560
+
+## 运行 1：自测副本（期望：刻度压字 2 处 = 「1999」「2026」；硬重叠 0）
+$ node scripts/verify-layout.mjs --base http://127.0.0.1:4322/ --viewports 390x844 --passes stops --no-contrast --out <scratch>/selftest-bad2
+build 3b886f6792d63d53758747cd0abddf8cea81897cde353522c58828fcaf9ffb0d (4 html/css/js files under dist/)
+
+== 390x844: 274 samples · 0 clashes · 0 ghosts · 2 axis marks on text · 0 cut · contrast 0 fails / 0 lines · 0 labels on the craft · 0 page errors · copy after 317–1103 ms (median 657)
+  MARK  tick ×424  [stops snap 1 (f 1.000) +2201ms fleet]  「1999」 span.tw-axis__year (0.26) box 20,731,54,743 · tick 31,740,32,749  → <scratch>/selftest-bad2/evidence/shots/390x844-mark-01.png
+  MARK  tick ×1484  [stops snap 1 (f 1.000) +2201ms fleet]  「2026」 span.tw-axis__year (0.26) box 324,731,358,743 · tick 325,740,326,749  → <scratch>/selftest-bad2/evidence/shots/390x844-mark-02.png
+
+layout FAIL: {"clashes":0,"ghosts":0,"marks_on_text":2,"cut":0,"contrast_fails":0,"contrast_lines":0,"labels_on_craft":0,"page_errors":0,"samples":274}
+exit 1
+
+## 运行 2：正式构建（期望：各项都是 0）
+$ node scripts/verify-layout.mjs --base http://127.0.0.1:4321/ --viewports 390x844 --passes stops --no-contrast --out <scratch>/selftest-real
+build 3b886f6792d63d53758747cd0abddf8cea81897cde353522c58828fcaf9ffb0d (4 html/css/js files under dist/)
+
+== 390x844: 274 samples · 0 clashes · 0 ghosts · 0 axis marks on text · 0 cut · contrast 0 fails / 0 lines · 0 labels on the craft · 0 page errors · copy after 311–1106 ms (median 657)
+
+layout PASS: {"clashes":0,"ghosts":0,"marks_on_text":0,"cut":0,"contrast_fails":0,"contrast_lines":0,"labels_on_craft":0,"page_errors":0,"samples":274}
+exit 0
+
+## 对照：修正文字裁切之前（脚本已含刻度压字），同一份自测副本上的结果
+# 旧脚本取一行文字的可见部分时只按祖先元素裁切，漏了文字所在元素自身的 overflow，
+# 手机导航为读屏保留的章号（1 × 1 px、overflow: hidden）被当成整行可见文字，与章名算作硬重叠 8 处（误报）。
+$ （同运行 1 的命令，--out <scratch>/selftest-bad；裁切修正之前的脚本）
+build 3b886f6792d63d53758747cd0abddf8cea81897cde353522c58828fcaf9ffb0d (4 html/css/js files under dist/)
+== 390x844: 274 samples · 8 clashes · 0 ghosts · 2 axis marks on text · 0 cut · contrast 0 fails / 0 lines · 0 labels on the craft · 0 page errors · copy after 316–1093 ms (median 658)
+  CLASH 100% ×272  [stops snap 0 (f 0.000) +62ms orbit]  「01」 span.mono (1)  ⟂  「在轨」 span.tw-nav__l (1)  → <scratch>/selftest-bad/evidence/shots/390x844-clash-01.png
+  CLASH 100% ×272  [stops snap 0 (f 0.000) +62ms orbit]  「02」 span.mono (1)  ⟂  「历程」 span.tw-nav__l (1)  → <scratch>/selftest-bad/evidence/shots/390x844-clash-02.png
+  CLASH 100% ×272  [stops snap 0 (f 0.000) +62ms orbit]  「03」 span.mono (1)  ⟂  「构造」 span.tw-nav__l (1)  → <scratch>/selftest-bad/evidence/shots/390x844-clash-03.png
+  CLASH 100% ×272  [stops snap 0 (f 0.000) +62ms orbit]  「04」 span.mono (1)  ⟂  「对接」 span.tw-nav__l (1)  → <scratch>/selftest-bad/evidence/shots/390x844-clash-04.png
+  CLASH 100% ×272  [stops snap 0 (f 0.000) +62ms orbit]  「05」 span.mono (1)  ⟂  「轨返」 span.tw-nav__l (1)  → <scratch>/selftest-bad/evidence/shots/390x844-clash-05.png
+  CLASH 100% ×272  [stops snap 0 (f 0.000) +62ms orbit]  「06」 span.mono (1)  ⟂  「推返」 span.tw-nav__l (1)  → <scratch>/selftest-bad/evidence/shots/390x844-clash-06.png
+  CLASH 100% ×272  [stops snap 0 (f 0.000) +62ms orbit]  「07」 span.mono (1)  ⟂  「再入」 span.tw-nav__l (1)  → <scratch>/selftest-bad/evidence/shots/390x844-clash-07.png
+  CLASH 100% ×272  [stops snap 0 (f 0.000) +62ms orbit]  「08」 span.mono (1)  ⟂  「回家」 span.tw-nav__l (1)  → <scratch>/selftest-bad/evidence/shots/390x844-clash-08.png
+  MARK  tick ×424  [stops snap 1 (f 1.000) +2201ms fleet]  「1999」 span.tw-axis__year (0.26) box 20,731,54,743 · tick 31,740,32,749  → <scratch>/selftest-bad/evidence/shots/390x844-mark-01.png
+  MARK  tick ×1484  [stops snap 1 (f 1.000) +2201ms fleet]  「2026」 span.tw-axis__year (0.26) box 324,731,358,743 · tick 325,740,326,749  → <scratch>/selftest-bad/evidence/shots/390x844-mark-02.png
+layout FAIL: {"clashes":8,"ghosts":0,"marks_on_text":2,"cut":0,"contrast_fails":0,"contrast_lines":0,"labels_on_craft":0,"page_errors":0,"samples":274}
+exit 1
+
+# 说明：MARK 行括号里的数是「刻度与文字两者中较低的不透明度」，记录的是第一次判不通过的那个采样
+# （历程总览状态，刻度调暗到 0.4 × 颜色 alpha）；×N 是同一处在本次运行里被命中的采样次数。
+# 另：--no-contrast 同时跳过「标注压舱体」（两项在同一个定格帧里测，见 scripts/verify-layout.mjs contrastAt），
+# 所以上面两次运行汇总行里的「0 labels on the craft」「contrast 0 fails / 0 lines」都表示没测，不是测了 0 处。
+# 这两项只看正式门禁（results.json）。

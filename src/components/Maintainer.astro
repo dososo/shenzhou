@@ -1,0 +1,122 @@
+---
+// The sign-off at the very end of the page: who keeps the site and where to reach them. It follows the
+// sources section's grammar: a full-width hairline, the red-marked mono kicker, and the notes' two-column
+// grid (7rem labels), so its values line up under the notes above. The name is set in --font-num: Han
+// falls back to SZ Sans SC, the Latin takes Barlow Condensed, the display face of the page's numbers.
+const links = [
+  { label: 'X / Twitter', text: '@thinkszyg', href: 'https://x.com/thinkszyg', external: true },
+  { label: 'GitHub', text: 'github.com/dososo', href: 'https://github.com/dososo', external: true },
+  { label: 'Email', text: 'blteam2026@outlook.com', href: 'mailto:blteam2026@outlook.com', external: false },
+];
+---
+<footer class="by" aria-labelledby="by-title">
+  <div class="by__in">
+    <h2 id="by-title" class="by__kick"><span class="by__mark" aria-hidden="true"></span>维护者 · Maintainer</h2>
+    <p class="by__name"><span>爆裂队长NEXT</span><span class="by__alias" lang="en">BLCaptain</span></p>
+    <dl class="by__list">
+      {links.map((l) => (
+        <div>
+          <dt>{l.label}</dt>
+          <dd>
+            {l.external ? (
+              <a href={l.href} rel="me noopener noreferrer" target="_blank">{l.text}</a>
+            ) : (
+              <a href={l.href}>{l.text}</a>
+            )}
+          </dd>
+        </div>
+      ))}
+    </dl>
+  </div>
+</footer>
+
+<style>
+  .by {
+    position: relative;
+    z-index: 2;
+    background: var(--ink);
+    color: var(--paper);
+    padding: clamp(4rem, 9vh, 6rem) var(--gutter) clamp(4.5rem, 11vh, 7rem);
+    border-top: 1px solid rgb(221 227 239 / 0.1);
+  }
+  .by__in {
+    max-width: 52rem;
+  }
+  .by__kick {
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+    font-family: var(--font-mono);
+    font-size: var(--fs-hud);
+    font-weight: 400;
+    line-height: 1.5;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+    color: var(--steel-2);
+  }
+  .by__mark {
+    width: 0.4rem;
+    height: 0.4rem;
+    background: var(--red);
+  }
+  .by__name {
+    margin-top: 1.75rem;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: baseline;
+    column-gap: 0.5em;
+    row-gap: 0.1em;
+    font-family: var(--font-num);
+    font-size: clamp(1.625rem, 2.6vw, 2.375rem);
+    font-weight: 300;
+    line-height: 1.25;
+    letter-spacing: 0.06em;
+  }
+  .by__name span {
+    white-space: nowrap;
+  }
+  .by__alias {
+    color: var(--steel-2);
+    letter-spacing: 0.04em;
+  }
+  .by__list {
+    margin-top: 2.25rem;
+    display: grid;
+    gap: 0.8rem;
+  }
+  .by__list div {
+    display: grid;
+    grid-template-columns: 7rem 1fr;
+    gap: 1.5rem;
+    align-items: baseline;
+  }
+  .by__list dt {
+    font-family: var(--font-mono);
+    font-size: var(--fs-hud);
+    letter-spacing: 0.06em;
+    color: var(--steel-2);
+  }
+  .by__list dd {
+    font-size: 0.9375rem;
+    font-weight: 300;
+    line-height: 1.6;
+  }
+  .by__list a {
+    color: rgb(221 227 239 / 0.85);
+    white-space: nowrap;
+    text-decoration-color: rgb(221 227 239 / 0.32);
+    transition:
+      color 0.2s linear,
+      text-decoration-color 0.2s linear;
+  }
+  .by__list a:hover {
+    color: var(--paper);
+    text-decoration-color: currentColor;
+  }
+  @media (max-width: 760px) {
+    .by__list div {
+      grid-template-columns: 1fr;
+      gap: 0.15rem;
+    }
+  }
+</style>

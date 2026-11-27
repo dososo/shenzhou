@@ -1,0 +1,26 @@
+# 修改前的门禁数字（第一轮 r1 与第一次对比度探针 q1）
+#
+# 来源：本会话的工具输出记录（Claude Code 会话 1a21f855，transcript 的 tool_result），原样摘录。
+# 原始的 results.json / layout.log 写在当时会话的临时目录（scratchpad/layout-r1、layout-q1.log），
+# 该目录已被系统清理，文件不可再取，所以这里只能给出摘录的汇总行，没有逐条明细和截图（见报告「已知限制」K5）。
+#
+# 口径差异（如实说明）：
+# - r1 用的是第一版探针：只有硬重叠、残影（当时叫 faint overlaps）、裁切、页面错误，没有对比度和
+#   「标注压舱体」两项；逐站 / 滚轮 / 倒序三种走法都跑了。
+# - r1 与 q1 的「裁切」用旧口径：没有先按舞台内祖先裁切，也没有「高度不到 max(2 px, 0.15 em) 不算一行」，
+#   滚动数字窗口有意遮住的相邻数字也被算作裁切，所以这两轮的裁切数偏高。该口径在 q1 之后
+#   改为现行口径。修改前的构建已不存在（仓库无提交记录），无法在新口径下复测。
+# - q1 只跑了 1280x720 的逐站走法，构建 SHA-256 424cbadb…，此时文字重叠已修完、对比度尚未修。
+
+## r1  2026-11-26 14:30 北京时间（tool_result 时间戳 2026-11-26T06:30:24Z），三种走法
+== 1440x900: 802 samples · 1 clashes · 43 faint overlaps · 36 cut by the edge · 0 page errors
+== 1280x720: 778 samples · 34 clashes · 58 faint overlaps · 46 cut by the edge · 0 page errors
+== 390x844: 866 samples · 0 clashes · 41 faint overlaps · 35 cut by the edge · 0 page errors
+exit 1
+
+## q1  2026-11-26 15:09 北京时间（tool_result 时间戳 2026-11-26T07:09Z），只跑逐站
+build 424cbadb01dc966ebdbd2409138f6cd401f95bcc02fb50aef3307d0c13111075 (4 html/css/js files under dist/)
+== 1280x720: 274 samples · 0 clashes · 0 ghosts · 7 cut · contrast 67 fails / 1572 lines · 0 page errors · copy after 771–771 ms (median 771)
+
+## 标注压舱体（门禁加这一项之前，用临时探针 head-probe.mjs 在 6 个视口的章节停驻点实测）
+# 7 处：768x1024 构造；1366x657、1280x720、2560x1440 对接；1920x1080、2560x1440 推返分离；2560x1440 回家

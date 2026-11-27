@@ -1,0 +1,228 @@
+---
+import { store } from '../lib/store';
+import { groupSources, isLabel, type SourceItem } from '../lib/sources-list';
+
+// Every page cited by a verified fact on this page, once each, grouped by the primary publisher; the
+// syndication detail ("来源：…", "转载…") stays on the item. Each group shows its first few items
+// and folds the rest into a native <details>, so the full list is one click away without JS.
+const ids = ['program', ...Array.from({ length: 24 }, (_, i) => `sz${i + 1}`)];
+const { groups, total } = groupSources(store.sourcesFor(ids).map(([, s]) => s));
+const SHOWN = 5;
+const labelled = groups.some((g) => g.items.some((s) => isLabel(s.title)));
+---
+<section class="src" id="sources" aria-labelledby="src-title">
+  <div class="src__in">
+    <p class="src__kick mono"><span class="src__mark" aria-hidden="true"></span>出处 · SOURCES</p>
+    <h2 id="src-title" class="src__title">本页的文字与数据</h2>
+    <p class="src__lead">页面上的日期、时刻、人名与数字均摘自下列 {total} 条公开资料，构建时逐条检查出处；没有核实的内容不会出现在页面上。{labelled && '〔〕内为本站所加说明，非原标题。'}</p>
+
+    <div class="src__groups">
+      {groups.map(({ publisher, items: list }) => {
+        const item = (s: SourceItem) => (
+          <li>
+            <a href={s.url} rel="noopener noreferrer" target="_blank">{s.title}</a>
+            {(s.date || s.via) && <span class="src__meta mono">{[s.date, s.via].filter(Boolean).join(' · ')}</span>}
+          </li>
+        );
+        return (
+          <div class="src__group">
+            <h3 class="src__pub">{publisher}<span class="mono">{list.length}</span></h3>
+            <ol class="src__list">{list.slice(0, SHOWN).map(item)}</ol>
+            {list.length > SHOWN && (
+              <details class="src__more">
+                <summary class="mono">其余 {list.length - SHOWN} 条</summary>
+                <ol class="src__list">{list.slice(SHOWN).map(item)}</ol>
+              </details>
+            )}
+          </div>
+        );
+      })}
+    </div>
+
+    <dl class="src__notes">
+      <div>
+        <dt class="mono">说明</dt>
+        <dd>本站是非官方科普作品，与中国载人航天工程办公室及任何官方机构无隶属关系。</dd>
+      </div>
+      <div>
+        <dt class="mono">飞船模型</dt>
+        <dd>依据公开资料制作的三维示意模型，非工程图纸；比例与细节与真实飞船存在差异。</dd>
+      </div>
+      <div>
+        <dt class="mono">地球影像</dt>
+        <dd>
+          NASA Earth Observatory「<a href="https://science.nasa.gov/earth/earth-observatory/blue-marble-next-generation/base-topography-bathymetry/" rel="noopener noreferrer" target="_blank">Blue Marble: Next Generation with Topography and Bathymetry</a>」（2004 年 11 月）与「<a href="https://science.nasa.gov/earth/earth-observatory/the-blue-marble-true-color-global-imagery-at-1km-resolution/" rel="noopener noreferrer" target="_blank">The Blue Marble (2002)</a>」云层图，依 <a href="https://www.nasa.gov/nasa-brand-center/images-and-media/" rel="noopener noreferrer" target="_blank">NASA Images and Media Usage Guidelines</a> 使用，来源：NASA。
+        </dd>
+      </div>
+      <div>
+        <dt class="mono">配乐与音效</dt>
+        <dd>由浏览器实时合成，未使用任何录音素材。</dd>
+      </div>
+      <div>
+        <dt class="mono">字体</dt>
+        <dd>Noto Sans SC、Barlow Condensed、JetBrains Mono 的子集，均以 SIL Open Font License 1.1 授权；中文字体子集更名为 SZ Sans SC。</dd>
+      </div>
+      <div>
+        <dt class="mono">源代码</dt>
+        <dd>
+          以 Apache License 2.0 开源：<a class="src__nowrap" href="https://github.com/dososo/shenzhou" rel="noopener noreferrer" target="_blank">github.com/dososo/shenzhou</a>。三维与动效库、字体的许可证全文见 <a class="src__nowrap" href="/THIRD-PARTY-NOTICES.txt">THIRD-PARTY-NOTICES.txt</a>。内容有误或需要下架，请在仓库提交 Issue。
+        </dd>
+      </div>
+    </dl>
+  </div>
+</section>
+
+<style>
+  .src {
+    position: relative;
+    z-index: 2;
+    background: var(--ink);
+    color: var(--paper);
+    padding: clamp(6rem, 14vh, 10rem) var(--gutter) clamp(5rem, 10vh, 8rem);
+    border-top: 1px solid rgb(221 227 239 / 0.1);
+  }
+  .src__in {
+    max-width: 72rem;
+  }
+  .mono {
+    font-family: var(--font-mono);
+    font-size: var(--fs-hud);
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+  }
+  .src__kick {
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+    color: var(--steel-2);
+  }
+  .src__mark {
+    width: 0.4rem;
+    height: 0.4rem;
+    background: var(--red);
+  }
+  .src__title {
+    margin-top: 1.5rem;
+    font-size: var(--fs-h2);
+    font-weight: 300;
+    letter-spacing: 0.08em;
+  }
+  .src__lead {
+    margin-top: 1.25rem;
+    max-width: 38em;
+    font-size: 0.9375rem;
+    font-weight: 300;
+    line-height: 1.9;
+    color: rgb(221 227 239 / 0.7);
+  }
+  .src__groups {
+    margin-top: 4rem;
+    columns: 3 20rem;
+    column-gap: 4rem;
+  }
+  .src__group {
+    break-inside: avoid;
+    margin-bottom: 3rem;
+  }
+  .src__pub {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    padding-bottom: 0.75rem;
+    border-bottom: 1px solid rgb(221 227 239 / 0.14);
+    font-size: 0.9375rem;
+    font-weight: 500;
+    letter-spacing: 0.06em;
+  }
+  .src__pub .mono {
+    color: var(--steel-3);
+  }
+  .src__list {
+    margin-top: 0.9rem;
+    display: grid;
+    gap: 0.7rem;
+  }
+  .src__list li {
+    display: grid;
+    gap: 0.1rem;
+    font-size: 0.8125rem;
+    line-height: 1.55;
+  }
+  .src__list a {
+    color: rgb(221 227 239 / 0.78);
+    text-decoration: none;
+    transition: color 0.2s linear;
+  }
+  .src__list a:hover {
+    color: var(--paper);
+    text-decoration: underline;
+  }
+  .src__meta {
+    color: var(--steel-3);
+    letter-spacing: 0.06em;
+    text-transform: none;
+  }
+  .src__more {
+    margin-top: 0.7rem;
+  }
+  .src__more summary {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    color: var(--steel-2);
+    cursor: pointer;
+    list-style: none;
+    transition: color 0.2s linear;
+  }
+  .src__more summary::-webkit-details-marker {
+    display: none;
+  }
+  .src__more summary::after {
+    content: '+';
+    font-size: 0.875rem;
+    line-height: 1;
+  }
+  .src__more[open] summary::after {
+    content: '−';
+  }
+  .src__more summary:hover,
+  .src__more summary:focus-visible {
+    color: var(--paper);
+  }
+  .src__more[open] summary {
+    margin-bottom: 0.2rem;
+  }
+  .src__notes {
+    margin-top: 5rem;
+    padding-top: 2rem;
+    border-top: 1px solid rgb(221 227 239 / 0.1);
+    display: grid;
+    gap: 1rem;
+    max-width: 52rem;
+  }
+  .src__notes div {
+    display: grid;
+    grid-template-columns: 7rem 1fr;
+    gap: 1.5rem;
+    font-size: 0.8125rem;
+    line-height: 1.8;
+    color: rgb(221 227 239 / 0.66);
+  }
+  .src__notes dt {
+    color: var(--steel-2);
+    padding-top: 0.2em;
+  }
+  .src__notes a {
+    color: rgb(221 227 239 / 0.85);
+  }
+  @media (max-width: 760px) {
+    .src__notes div {
+      grid-template-columns: 1fr;
+      gap: 0.2rem;
+    }
+  }
+  /* a file name or an address is not broken at its hyphens or slashes */
+  .src__nowrap {
+    white-space: nowrap;
+  }
+</style>

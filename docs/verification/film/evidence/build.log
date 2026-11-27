@@ -1,0 +1,10 @@
+# node film/build.mjs · 2026-11-27 20:19:44 北京时间 · the build the delivery cuts were rendered from (film/hf tree sha256 prefix ff27e6bc35678cd3, unchanged by this rebuild)
+facts: 55 lines, 35 cut from facts, 7 numbers, 9 own, 2 restated · all pass
+film/hf/assets/fonts/sz-film-sans.ttf	133452 bytes	227 chars	missing none
+film/hf/assets/fonts/sz-film-numerals-100.ttf	18204 bytes	25 chars	missing none
+film/hf/assets/fonts/sz-film-numerals-300.ttf	18400 bytes	25 chars	missing none
+film/hf built · 86 s = 2580 frames · 24 beats
+slots: cover 0–3.6 s (frames 0–107) · fleet 5.6–44.05 s (frames 168–1321) · turn 44.05–46.25 s (frames 1322–1387) · ret 46.25–73.85 s (frames 1388–2215) · payoff 73.85–80.85 s (frames 2216–2425) · endcard 80.85–86 s (frames 2426–2579)
+beats: 1@6.8 2@9.2 3@10.6 4@11.9 5@13.2 6@15.8 7@17.3 8@19.2 9@20.6 10@22 11@23.9 12@25.2 13@27.4 14@28.6 15@29.8 16@30.95 17@32.1 18@33.2 19@34.3 20@35.35 21@36.4 22@37.4 23@38.4 24@40.25
+steps: om 46.5–50.55 · sm 51.15–55.05 · v 57–59.25 · bo 59.3–63.05 · chute 64.95–67.15 · area 67.35–69.75 · retro 69.95–72.85
+type glyphs: 227 · score events: 892 (pre-roll 2 s)

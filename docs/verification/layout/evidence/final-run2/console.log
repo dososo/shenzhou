@@ -1,0 +1,96 @@
+# 最终门禁第二次运行 · 构建 e907fb6596afb1fb0b9b92cd44d6caf2d86215539684d3c9fbc17cf1bda0eacf（第五批之后）
+# gate start 2026-11-27 13:06:04 北京时间
+# gate stopped 2026-11-27 13:23 北京时间（执行方中止，跑完 1440×900、1920×1080、1280×720 三个视口，第四个 2560×1440 进行中）
+# 命令：node scripts/verify-layout.mjs --out docs/verification/layout（8 个视口、三种走法、测对比度）
+# 结论：判不通过。1280×720 对比度 2 处不达标：轨道头标注「神舟十号」「神舟十八号」在门禁定格时正淡出换位（不透明度 0.36、0.48）。
+#   原因：定格钩子 __sz.hold 停掉渲染循环，标注的淡入淡出由这个循环驱动，于是停在半途；门禁定格后只等 CSS 过渡走完。
+#   第六批让定格先把标注的淡入淡出走完（只影响检查工具，读者看到的页面不变），重新构建、重跑（见 VERIFICATION_REPORT.md）。
+# 门禁只在跑完时写 results.json、layout.log，中止的运行没有这两个文件；本目录：shots/（这次运行写下的 4 张截图，原样挪来）和下面的控制台输出原文（截图路径为挪动前的位置）。
+
+build e907fb6596afb1fb0b9b92cd44d6caf2d86215539684d3c9fbc17cf1bda0eacf (4 html/css/js files under dist/)
+  wheel pass met resistance at y 0, 15957, 17685, 18675, 19665, 20565, 21555, 22725, 23625
+
+== 1440x900: 794 samples · 0 clashes · 0 ghosts · 0 axis marks on text · 0 cut · contrast 0 fails / 2192 lines · 0 labels on the craft · 0 page errors · copy after 418–1101 ms (median 652)
+  craft 50.4% of target (1673 px²)  [snap 29 (f 4.000)]  「对接口DOCKING PORT」 box 902,89,89,37 on 738,108,380,296
+  lowest 4.63 (min 4.5)  「冲进大气层」 span.tw-alt__l [snap 30 (f 5.000)]
+  lowest 4.89 (min 4.5)  「抛防热大底」 span.tw-alt__l [snap 33 (f 8.000)]
+  lowest 5.29 (min 4.5)  「指令长」 em.mono [snap 8 (f 1.255)]
+  lowest 5.40 (min 4.5)  「黑障区」 span.tw-alt__l [snap 33 (f 8.000)]
+  wheel pass met resistance at y 0, 18144, 19148, 21222, 22410, 23598, 24678, 25866, 27270, 28350
+
+== 1920x1080: 810 samples · 0 clashes · 0 ghosts · 0 axis marks on text · 0 cut · contrast 0 fails / 2193 lines · 0 labels on the craft · 0 page errors · copy after 470–1097 ms (median 668)
+  lowest 5.29 (min 4.5)  「指令长」 em.mono [snap 8 (f 1.255)]
+  lowest 5.70 (min 4.5)  「抛防热大底」 span.tw-alt__l [snap 33 (f 8.000)]
+  lowest 6.21 (min 4.5)  「6 公里」 span.tw-alt__a [snap 33 (f 8.000)]
+  lowest 6.23 (min 4.5)  「推返」 span.tw-nav__l [snap 0 (f 0.000)]
+
+== 1280x720: 746 samples · 0 clashes · 0 ghosts · 0 axis marks on text · 0 cut · contrast 2 fails / 2192 lines · 0 labels on the craft · 0 page errors · copy after 398–1095 ms (median 668)
+  LOW   2.04 < 4.5  [snap 12 (f 1.400)]  「神舟十号」 span in .tw-headtag 13px α0.36 on rgb(84,90,101)  → docs/verification/layout/evidence/shots/1280x720-contrast-01.png
+  LOW   4.04 < 4.5  [snap 20 (f 1.691)]  「神舟十八号」 span in .tw-headtag 13px α0.48 on rgb(2,6,11)  → docs/verification/layout/evidence/shots/1280x720-contrast-02.png
+  lowest 2.04 (min 4.5)  「神舟十号」 span in .tw-headtag [snap 12 (f 1.400)]
+  lowest 4.04 (min 4.5)  「神舟十八号」 span in .tw-headtag [snap 20 (f 1.691)]
+  lowest 4.97 (min 4.5)  「抛防热大底」 span.tw-alt__l [snap 33 (f 8.000)]
+  lowest 5.16 (min 4.5)  「反推着陆」 span.tw-alt__l [snap 33 (f 8.000)]
+node:internal/modules/run_main:107
+    triggerUncaughtException(
+    ^
+
+mouse.wheel: Target page, context or browser has been closed
+Browser logs:
+
+<launching> /Applications/Google Chrome.app/Contents/MacOS/Google Chrome --disable-field-trial-config --disable-background-networking --disable-background-timer-throttling --disable-backgrounding-occluded-windows --disable-back-forward-cache --disable-breakpad --disable-component-extensions-with-background-pages --disable-component-update --no-default-browser-check --disable-default-apps --disable-dev-shm-usage --disable-edgeupdater --disable-extensions --disable-features=AvoidUnnecessaryBeforeUnloadCheckSync,DestroyProfileOnBrowserClose,HttpsUpgrades,HttpsFirstBalancedModeAutoEnable,LensOverlay,MediaRouter,PaintHolding,ThirdPartyStoragePartitioning,AvoidCorsURLLoaderRestartOnRedirect,TcpPortRandomizationWin,OptimizationHints,NetworkTimeServiceQuerying,AimEnabled,PreconnectToSearch,msForceBrowserSignIn,msEdgeUpdateLaunchServicesPreferredVersion --enable-features=CDPScreenshotNewSurface,SkipListAccountsWithoutGaiaCookies --allow-pre-commit-input --disable-hang-monitor --disable-ipc-flooding-protection --disable-popup-blocking --disable-prompt-on-repost --disable-renderer-backgrounding --disable-updater-scheduler --force-color-profile=srgb --metrics-recording-only --no-first-run --password-store=basic --use-mock-keychain --no-service-autorun --disable-search-engine-choice-screen --unsafely-disable-devtools-self-xss-warnings --enable-unsafe-swiftshader --edge-skip-compat-layer-relaunch --disable-stack-profiler --disable-infobars --disable-sync --do-not-de-elevate --headless --hide-scrollbars --mute-audio --blink-settings=primaryHoverType=2,availableHoverTypes=2,primaryPointerType=4,availablePointerTypes=4 --no-sandbox --use-angle=metal --enable-gpu --ignore-gpu-blocklist --autoplay-policy=no-user-gesture-required --user-data-dir=<tmpdir>/playwright_chromiumdev_profile-xcJZUl --remote-debugging-pipe --no-startup-window
+<launched> pid=3054
+[pid=3054][err] Trying to load the allocator multiple times. This is *not* supported.
+[pid=3054][err] [3069:871008:1126/210605.065268:ERROR:ui/display/mac/cv_display_link_mac.mm:191] CVDisplayLinkCreateWithCGDisplay failed. CVReturn: -6670
+[pid=3054][err] [3069:871071:1126/210605.065585:ERROR:ui/display/mac/cv_display_link_mac.mm:191] CVDisplayLinkCreateWithCGDisplay failed. CVReturn: -6670
+[pid=3054][err] [3069:871008:1126/210605.067654:ERROR:ui/display/mac/cv_display_link_mac.mm:191] CVDisplayLinkCreateWithCGDisplay failed. CVReturn: -6670
+[pid=3054][err] [3069:871071:1126/210605.067722:ERROR:ui/display/mac/cv_display_link_mac.mm:191] CVDisplayLinkCreateWithCGDisplay failed. CVReturn: -6670
+[pid=3054][err] [3069:871008:1126/210605.067843:ERROR:ui/display/mac/cv_display_link_mac.mm:191] CVDisplayLinkCreateWithCGDisplay failed. CVReturn: -6670
+[pid=3054][err] [3069:871071:1126/210605.067893:ERROR:ui/display/mac/cv_display_link_mac.mm:191] CVDisplayLinkCreateWithCGDisplay failed. CVReturn: -6670
+[pid=3054][err] [3069:871008:1126/210605.571326:ERROR:ui/display/mac/cv_display_link_mac.mm:191] CVDisplayLinkCreateWithCGDisplay failed. CVReturn: -6670
+[pid=3054][err] [3069:871071:1126/210605.571411:ERROR:ui/display/mac/cv_display_link_mac.mm:191] CVDisplayLinkCreateWithCGDisplay failed. CVReturn: -6670
+[pid=3054][err] Trying to load the allocator multiple times. This is *not* supported.
+[pid=3054][err] WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+[pid=3054][err] I0000 00:00:1795756144.868088  897630 environment.cc:553] Selected adapter: Apple M4 Pro, arch=metal-3, vendor=apple, backend=Metal, adapterType=Integrated GPU
+[pid=3054][err] I0000 00:00:1795756144.870918  897640 environment.cc:553] Selected adapter: Apple M4 Pro, arch=metal-3, vendor=apple, backend=Metal, adapterType=Integrated GPU
+[pid=3054][err] [3069:871008:1126/211024.792689:ERROR:ui/display/mac/cv_display_link_mac.mm:191] CVDisplayLinkCreateWithCGDisplay failed. CVReturn: -6670
+[pid=3054][err] [3069:871071:1126/211024.792794:ERROR:ui/display/mac/cv_display_link_mac.mm:191] CVDisplayLinkCreateWithCGDisplay failed. CVReturn: -6670
+[pid=3054][err] [3054:870927:1126/211030.447364:ERROR:chrome/browser/ui/views/user_education/impl/browser_user_education_interface_impl.cc:186] Attempting to show IPH IPH_ExtensionsZeroStatePromo before browser initialization complete; IPH will not be shown.
+[pid=3054][err] [3069:871008:1126/211030.458876:ERROR:ui/display/mac/cv_display_link_mac.mm:191] CVDisplayLinkCreateWithCGDisplay failed. CVReturn: -6670
+[pid=3054][err] [3069:871071:1126/211030.458947:ERROR:ui/display/mac/cv_display_link_mac.mm:191] CVDisplayLinkCreateWithCGDisplay failed. CVReturn: -6670
+[pid=3054][err] [3069:871008:1126/211030.459150:ERROR:ui/display/mac/cv_display_link_mac.mm:191] CVDisplayLinkCreateWithCGDisplay failed. CVReturn: -6670
+[pid=3054][err] [3069:871071:1126/211030.459193:ERROR:ui/display/mac/cv_display_link_mac.mm:191] CVDisplayLinkCreateWithCGDisplay failed. CVReturn: -6670
+[pid=3054][err] [3069:871008:1126/211030.459296:ERROR:ui/display/mac/cv_display_link_mac.mm:191] CVDisplayLinkCreateWithCGDisplay failed. CVReturn: -6670
+[pid=3054][err] [3069:871071:1126/211030.459333:ERROR:ui/display/mac/cv_display_link_mac.mm:191] CVDisplayLinkCreateWithCGDisplay failed. CVReturn: -6670
+[pid=3054][err] [3069:871008:1126/211030.847714:ERROR:ui/display/mac/cv_display_link_mac.mm:191] CVDisplayLinkCreateWithCGDisplay failed. CVReturn: -6670
+[pid=3054][err] [3069:871071:1126/211030.847772:ERROR:ui/display/mac/cv_display_link_mac.mm:191] CVDisplayLinkCreateWithCGDisplay failed. CVReturn: -6670
+[pid=3054][err] [3069:871008:1126/211506.861135:ERROR:ui/display/mac/cv_display_link_mac.mm:191] CVDisplayLinkCreateWithCGDisplay failed. CVReturn: -6670
+[pid=3054][err] [3069:871071:1126/211506.861246:ERROR:ui/display/mac/cv_display_link_mac.mm:191] CVDisplayLinkCreateWithCGDisplay failed. CVReturn: -6670
+[pid=3054][err] [3054:870927:1126/211512.780684:ERROR:chrome/browser/ui/views/user_education/impl/browser_user_education_interface_impl.cc:186] Attempting to show IPH IPH_ExtensionsZeroStatePromo before browser initialization complete; IPH will not be shown.
+[pid=3054][err] [3069:871008:1126/211512.792375:ERROR:ui/display/mac/cv_display_link_mac.mm:191] CVDisplayLinkCreateWithCGDisplay failed. CVReturn: -6670
+[pid=3054][err] [3069:871071:1126/211512.792435:ERROR:ui/display/mac/cv_display_link_mac.mm:191] CVDisplayLinkCreateWithCGDisplay failed. CVReturn: -6670
+[pid=3054][err] [3069:871008:1126/211512.792700:ERROR:ui/display/mac/cv_display_link_mac.mm:191] CVDisplayLinkCreateWithCGDisplay failed. CVReturn: -6670
+[pid=3054][err] [3069:871071:1126/211512.792741:ERROR:ui/display/mac/cv_display_link_mac.mm:191] CVDisplayLinkCreateWithCGDisplay failed. CVReturn: -6670
+[pid=3054][err] [3069:871008:1126/211512.793943:ERROR:ui/display/mac/cv_display_link_mac.mm:191] CVDisplayLinkCreateWithCGDisplay failed. CVReturn: -6670
+[pid=3054][err] [3069:871071:1126/211512.793990:ERROR:ui/display/mac/cv_display_link_mac.mm:191] CVDisplayLinkCreateWithCGDisplay failed. CVReturn: -6670
+[pid=3054][err] [3069:871008:1126/211513.195253:ERROR:ui/display/mac/cv_display_link_mac.mm:191] CVDisplayLinkCreateWithCGDisplay failed. CVReturn: -6670
+[pid=3054][err] [3069:871071:1126/211513.195311:ERROR:ui/display/mac/cv_display_link_mac.mm:191] CVDisplayLinkCreateWithCGDisplay failed. CVReturn: -6670
+[pid=3054][err] [3069:871008:1126/211746.336354:ERROR:ui/display/mac/cv_display_link_mac.mm:191] CVDisplayLinkCreateWithCGDisplay failed. CVReturn: -6670
+[pid=3054][err] [3069:871071:1126/211746.336419:ERROR:ui/display/mac/cv_display_link_mac.mm:191] CVDisplayLinkCreateWithCGDisplay failed. CVReturn: -6670
+[pid=3054][err] [3069:871008:1126/211914.480474:ERROR:ui/display/mac/cv_display_link_mac.mm:191] CVDisplayLinkCreateWithCGDisplay failed. CVReturn: -6670
+[pid=3054][err] [3069:871071:1126/211914.480553:ERROR:ui/display/mac/cv_display_link_mac.mm:191] CVDisplayLinkCreateWithCGDisplay failed. CVReturn: -6670
+[pid=3054][err] [3054:870927:1126/211919.567633:ERROR:chrome/browser/ui/views/user_education/impl/browser_user_education_interface_impl.cc:186] Attempting to show IPH IPH_ExtensionsZeroStatePromo before browser initialization complete; IPH will not be shown.
+[pid=3054][err] [3069:871008:1126/211919.579720:ERROR:ui/display/mac/cv_display_link_mac.mm:191] CVDisplayLinkCreateWithCGDisplay failed. CVReturn: -6670
+[pid=3054][err] [3069:871071:1126/211919.579787:ERROR:ui/display/mac/cv_display_link_mac.mm:191] CVDisplayLinkCreateWithCGDisplay failed. CVReturn: -6670
+[pid=3054][err] [3069:871008:1126/211919.580033:ERROR:ui/display/mac/cv_display_link_mac.mm:191] CVDisplayLinkCreateWithCGDisplay failed. CVReturn: -6670
+[pid=3054][err] [3069:871071:1126/211919.580093:ERROR:ui/display/mac/cv_display_link_mac.mm:191] CVDisplayLinkCreateWithCGDisplay failed. CVReturn: -6670
+[pid=3054][err] [3069:871008:1126/211919.581155:ERROR:ui/display/mac/cv_display_link_mac.mm:191] CVDisplayLinkCreateWithCGDisplay failed. CVReturn: -6670
+[pid=3054][err] [3069:871071:1126/211919.581202:ERROR:ui/display/mac/cv_display_link_mac.mm:191] CVDisplayLinkCreateWithCGDisplay failed. CVReturn: -6670
+[pid=3054][err] [3069:871008:1126/211919.958163:ERROR:ui/display/mac/cv_display_link_mac.mm:191] CVDisplayLinkCreateWithCGDisplay failed. CVReturn: -6670
+[pid=3054][err] [3069:871071:1126/211919.958237:ERROR:ui/display/mac/cv_display_link_mac.mm:191] CVDisplayLinkCreateWithCGDisplay failed. CVReturn: -6670
+[pid=3054] <gracefully close start>
+    at <repo>/scripts/verify-layout.mjs:529:26 {
+  log: []
+}
+
+Node.js v24.18.0

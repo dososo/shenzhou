@@ -1,0 +1,6 @@
+audio module src/scripts/audio.ts sha256 1026c022d613f42743850263b8a5433cc61170a2d972bbe889c451e43fc674f3
+OfflineAudioContext 48000 Hz stereo, 145 s, 2882 suspension points; render 11096 / 10586 / 11105 ms (full / without bells / without effects)
+float render: sample peak -2.16 dBFS, RMS -21.40 dBFS, DC -6.43e-7, samples ≥ 1.0: 0, max sample step 0.661
+16-bit WAV (TPDF dither): 27840044 bytes, clipped samples 0, sha256 fd60a5419d71e41ccb49e0e819cd2f5d559735cc98fc5ba5b11bd9f420f328d5 (kept at <tmpdir>/sz-verify-audio/tour.wav, not in the repo)
+component WAVs (mono mid, for loudness margins): <tmpdir>/sz-verify-audio/bells.wav, <tmpdir>/sz-verify-audio/bed_bells.wav, <tmpdir>/sz-verify-audio/sfx.wav, <tmpdir>/sz-verify-audio/bed_sfx.wav
+method check: max |full − without bells| before the first bell (16.26 s) = 4.92e-7 (one 16-bit step = 3.05e-5)

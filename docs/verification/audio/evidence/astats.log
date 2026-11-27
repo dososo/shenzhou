@@ -1,0 +1,20 @@
+Overall
+DC offset: -0.000001
+Min level: -24916.000000
+Max level: 25540.000000
+Min difference: 0.000000
+Max difference: 21650.000000
+Mean difference: 179.542362
+RMS difference: 385.945864
+Peak level dB: -2.164316
+RMS level dB: -21.402811
+RMS peak dB: -12.071367
+RMS through dB: -66.266857
+Flat factor: 0.000000
+Peak count: 2.000000
+Abs Peak count: 1.000000
+Noise floor dB: -52.807508
+Noise floor count: 105.500000
+Entropy: 0.805029
+Bit depth: 15/16/16/16
+Number of samples: 6960000

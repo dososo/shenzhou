@@ -1,0 +1,17 @@
+{
+  "schema_version": 1,
+  "base": "http://127.0.0.1:4321/",
+  "build_sha256": "5f0d20a2bfd8c98b1e96feccca2bdbcbd0d87cfcfec97aac0a463970bb8639dd",
+  "settle_ms": 2600,
+  "frames": [
+    "end"
+  ],
+  "viewports": [
+    "1440x900",
+    "390x844"
+  ],
+  "log": [
+    "1440x900 end       f end   settled",
+    "390x844 end       f end   settled"
+  ]
+}

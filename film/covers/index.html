@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <!-- Covers: the film's own 3D layer (film/hf/assets/scene.js, the site's Stage and Twin) framed per aspect
+         ratio, with the cover type set over it. make.mjs drives it; every path below is served by make.mjs. -->
+    <base href="/film/hf/" />
+    <title>神舟 · 封面</title>
+    <style>
+      @font-face { font-family: 'Cover Sans'; src: url('/vendor/fonts/noto/NotoSansSC%5Bwght%5D.ttf') format('truetype'); font-weight: 100 900; }
+      @font-face { font-family: 'Cover Num'; src: url('/vendor/fonts/barlow/BarlowCondensed-Thin.ttf') format('truetype'); font-weight: 100; }
+      @font-face { font-family: 'Cover Num'; src: url('/vendor/fonts/barlow/BarlowCondensed-Light.ttf') format('truetype'); font-weight: 300; }
+      * { margin: 0; padding: 0; box-sizing: border-box; }
+      html, body { width: 100%; height: 100%; overflow: hidden; background: #010204; }
+      #gl { position: absolute; left: 0; top: 0; width: 1920px; height: 1080px; display: block; transform-origin: 0 0; }
+      #scrim { position: absolute; inset: 0; pointer-events: none; }
+      #ov { position: absolute; inset: 0; color: #dde3ef; font-family: 'Cover Sans', sans-serif; font-kerning: normal;
+        -webkit-font-smoothing: antialiased; text-rendering: geometricPrecision; }
+      .t { position: absolute; white-space: nowrap; line-height: 1; }
+      .t.num { font-family: 'Cover Num', 'Cover Sans', sans-serif; font-variant-numeric: lining-nums; }
+      /* the film's and the site's red (film/build.mjs C.red, the site's --red-ink) */
+      .acc { color: var(--acc, #ed403a); }
+    </style>
+  </head>
+  <body>
+    <canvas id="gl" width="3840" height="2160"></canvas>
+    <div id="scrim"></div>
+    <div id="ov"></div>
+    <script src="assets/scene.js"></script>
+  </body>
+</html>

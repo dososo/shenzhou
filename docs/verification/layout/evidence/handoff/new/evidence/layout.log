@@ -1,0 +1,22 @@
+build 88252b0182e2736a2d67dcbc4a3e5bf69456131ef7f3fc3ce240e3ca466a37c6 (4 html/css/js files under dist/)
+
+== 1440x900: 2670 samples · 0 clashes · 0 ghosts · 0 axis marks on text · 0 cut · contrast 0 fails / 0 lines · 0 labels on the craft · 0 page errors · copy after 1107–1107 ms (median 1107)
+  wheel pass met resistance at y 18144
+
+== 1920x1080: 2700 samples · 0 clashes · 0 ghosts · 0 axis marks on text · 0 cut · contrast 0 fails / 0 lines · 0 labels on the craft · 0 page errors · copy after 1102–1102 ms (median 1102)
+
+== 1280x720: 2670 samples · 0 clashes · 0 ghosts · 0 axis marks on text · 0 cut · contrast 0 fails / 0 lines · 0 labels on the craft · 0 page errors · copy after 1085–1085 ms (median 1085)
+  wheel pass met resistance at y 2542, 3658, 4550, 5443, 6336, 7229, 8122, 9014, 9907, 10800, 11693, 12586, 13478, 14371, 15264, 16157, 17050, 17942, 18835, 19728, 20621, 21514, 22406, 23299, 24192
+
+== 2560x1440: 3420 samples · 0 clashes · 0 ghosts · 0 axis marks on text · 0 cut · contrast 0 fails / 0 lines · 0 labels on the craft · 0 page errors · copy after 1107–1107 ms (median 1107)
+
+== 1366x657: 2670 samples · 0 clashes · 0 ghosts · 0 axis marks on text · 0 cut · contrast 0 fails / 0 lines · 0 labels on the craft · 0 page errors · copy after 1105–1105 ms (median 1105)
+  wheel pass met resistance at y 17203
+
+== 768x1024: 2700 samples · 0 clashes · 0 ghosts · 0 axis marks on text · 0 cut · contrast 0 fails / 0 lines · 0 labels on the craft · 0 page errors · copy after 1099–1099 ms (median 1099)
+
+== 390x844: 2670 samples · 0 clashes · 0 ghosts · 0 axis marks on text · 0 cut · contrast 0 fails / 0 lines · 0 labels on the craft · 0 page errors · copy after 1099–1099 ms (median 1099)
+
+== 390x664: 2670 samples · 0 clashes · 0 ghosts · 0 axis marks on text · 0 cut · contrast 0 fails / 0 lines · 0 labels on the craft · 0 page errors · copy after 1092–1092 ms (median 1092)
+
+layout PASS: {"clashes":0,"ghosts":0,"marks_on_text":0,"cut":0,"contrast_fails":0,"contrast_lines":0,"labels_on_craft":0,"page_errors":0,"samples":22170}

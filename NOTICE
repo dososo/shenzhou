@@ -1,0 +1,39 @@
+神舟 · 1999—2026
+Copyright 2026 BLCaptain
+
+This product is licensed under the Apache License, Version 2.0 (see LICENSE).
+It includes or is made with the third-party works below. Full list, with what was read to verify each: CREDITS.md
+
+An unofficial, independent work. It is not affiliated with, or endorsed by, the China Manned Space Agency
+or any other body named on the page.
+
+1. Fonts under the SIL Open Font License 1.1 (subsets)
+   Noto Sans SC, Copyright 2014-2021 Adobe, with Reserved Font Name 'Source': public/fonts/sz-sans-sc.woff2,
+     renamed SZ Sans SC. public/fonts/LICENSES/NotoSansSC-OFL.txt
+   Barlow Condensed, Copyright 2017 The Barlow Project Authors: public/fonts/barlow-condensed-*.woff2.
+     public/fonts/LICENSES/BarlowCondensed-OFL.txt
+   JetBrains Mono, Copyright 2020 The JetBrains Mono Project Authors: public/fonts/jetbrains-mono.woff2.
+     public/fonts/LICENSES/JetBrainsMono-OFL.txt
+
+2. Earth imagery: NASA Earth Observatory
+   "Blue Marble: Next Generation with Topography and Bathymetry" (November 2004) and the clouds of
+   "The Blue Marble (2002)": public/tex/earth-day.webp, public/tex/earth-clouds.webp (originals in
+   cg/assets/nasa/, sources and hashes in public/tex/SOURCES.md). Used under the NASA Images and Media
+   Usage Guidelines. Credit: NASA. NASA does not endorse this work.
+
+3. Libraries bundled into the built page (npm dependencies, not stored in this repository)
+   three.js, MIT, Copyright 2010-2026 three.js authors
+   GSAP and ScrollTrigger, Standard "No Charge" GSAP License (https://gsap.com/standard-license),
+     Copyright 2008-2026, GreenSock
+   Lenis, MIT, Copyright 2024 darkroom.engineering
+   The built page keeps each library's own license comment; their notices are also served at
+   /THIRD-PARTY-NOTICES.txt.
+
+4. Facts
+   Dates, times, names, numbers and one-line summaries are quoted or condensed from the public sources
+   listed in src/data/sources.json and in the 出处 section of the page. No image, audio or video from those
+   sources is used. The spacecraft is a schematic model built in code from public information.
+
+5. Promo film (release assets)
+   Rendered frame by frame from this code; its Earth imagery is NASA's (item 2), its type uses the font
+   subsets of item 1, and its score is synthesized by src/scripts/audio.ts. No footage, photo or recording.

@@ -1,0 +1,96 @@
+{
+  "schema_version": 1,
+  "fixed_at": "2026-11-25T22:20:00+08:00",
+  "audit_results": {
+    "path": "docs/verification/data-audit/results.json",
+    "sha256": "a7bd5afcd9b96cb94de5b16bc2a3796bcbd5b377af21d384499632b7a52381d8"
+  },
+  "data_after_fix": {
+    "path": "src/data/missions.json",
+    "sha256": "8c2f4f32d853c13f7ae0496d3dc314b38f03391a52f51414c3367a4376cf6ac7"
+  },
+  "fixes": [
+    {
+      "finding": "F-01",
+      "level": "P1",
+      "mission": "sz24",
+      "key": "launch_to_dock",
+      "before": "页面导语「神舟二十四号发射后约 3.5 小时，对接天和核心舱前向端口。」；大数字标签「发射到对接」",
+      "after": "导语「神舟二十四号入轨后约 3.5 小时，对接天和核心舱前向端口。」；大数字标签「入轨到对接」；fact note 写明官方原文与推算值 3 小时 38 分（推算不上页面）",
+      "files": [
+        "src/data/twin-copy.ts",
+        "src/data/missions.json"
+      ],
+      "reverified_by_main_session": "人民日报 2026-11-26 第 01 版原文直读：「神舟二十四号载人飞船入轨后……整个对接过程历时约3.5小时」",
+      "locked_by": [
+        "tests/unit/twin-copy.test.ts › the docking chapter counts the 3.5 hours from orbit insertion, as the official text does"
+      ]
+    },
+    {
+      "finding": "F-02",
+      "level": "P1",
+      "mission": "sz12",
+      "key": "duration",
+      "before": "卡片「飞行 90天」",
+      "after": "卡片「驻留 90天」（fact.label = 驻留；值仍为 S7 原文的 90天）",
+      "deviation_from_audit_suggestion": "审计建议把值改成「在空间站组合体工作生活了90天」；为保持卡片栏位简短，改为保留值、换标签，note 写明理由与推算飞行时长 92 天 4 小时 12 分（不上页面）",
+      "files": [
+        "src/data/missions.json",
+        "src/lib/facts.ts",
+        "src/data/twin-copy.ts",
+        "src/components/Twin.astro"
+      ],
+      "reverified_by_main_session": "未直读 S7（cmse 与 Wayback 在主线程浏览器中打不开）；依据审计证据（Wayback 快照 20260613090812）",
+      "locked_by": [
+        "tests/unit/twin-copy.test.ts › card labels say what each number counts",
+        "tests/unit/missions24.test.ts › a fact label is at most 4 characters and explained in its note"
+      ]
+    },
+    {
+      "finding": "F-12",
+      "level": "P1",
+      "mission": "sz5",
+      "key": "story",
+      "before": "火箭在上升段意外出现了8赫兹左右的低频振动，与人体内脏产生共振，持续了26秒",
+      "after": "火箭在上升段意外出现了低频振动，与人体内脏产生共振，持续了26秒（只删字；未渲染的 sz5.resonance 同步删去频率）",
+      "files": [
+        "src/data/missions.json"
+      ],
+      "reverified_by_main_session": "否；依据审计证据（S8 光明网直连）",
+      "locked_by": [
+        "tests/unit/missions24.test.ts › sz5 names no resonance frequency: 「8赫兹左右」 has no authoritative source (data audit F-12)",
+        "tests/unit/missions24.test.ts › every story is verified, at most 48 characters, and cut from its quote by deletion only"
+      ]
+    },
+    {
+      "finding": "N-01/N-02",
+      "level": "P2",
+      "mission": "sz20, sz21",
+      "key": "landing_bjt, duration, return_note",
+      "before": "卡片「返回」「飞行」，换乘返回说明 return_note 不渲染",
+      "after": "卡片「乘组返回」「乘组在轨」，return_note 显示在返回行下方（sz22 同样显示其 return_note）",
+      "files": [
+        "src/data/missions.json",
+        "src/data/twin-copy.ts",
+        "src/components/Twin.astro"
+      ],
+      "locked_by": [
+        "tests/unit/twin-copy.test.ts › card labels say what each number counts"
+      ]
+    },
+    {
+      "finding": "consistency",
+      "level": "P2",
+      "mission": "sz17–sz21",
+      "key": "duration",
+      "before": "值带动词（「在轨飞行187天」「在轨驻留时间达到204天」），与卡片标签「飞行」重复",
+      "after": "值只留数量（187天、192天、183天、204天、210天），官方原句移入 quote（只删字可得）",
+      "files": [
+        "src/data/missions.json"
+      ],
+      "locked_by": [
+        "tests/unit/missions24.test.ts › a verified duration is a bare quantity, cut from its quote when it has one"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,51 @@
+# 响应头与证书 2026-11-27 19:43:05 北京时间（curl 8.7.1）
+
+## https://shenzhou.win/
+HTTP/1.1 200 Connection established
+HTTP/2 200 
+cache-control: public, max-age=0, must-revalidate
+content-security-policy: frame-ancestors 'none'; object-src 'none'; base-uri 'self'
+content-type: text/html; charset=utf-8
+permissions-policy: camera=(), microphone=(), geolocation=(), payment=(), usb=()
+referrer-policy: strict-origin-when-cross-origin
+strict-transport-security: max-age=63072000
+x-content-type-options: nosniff
+x-frame-options: DENY
+content-length: 154353
+
+## https://shenzhou.win/og.jpg
+HTTP/1.1 200 Connection established
+HTTP/2 200 
+cache-control: public, max-age=0, must-revalidate
+content-security-policy: frame-ancestors 'none'; object-src 'none'; base-uri 'self'
+content-type: image/jpeg
+permissions-policy: camera=(), microphone=(), geolocation=(), payment=(), usb=()
+referrer-policy: strict-origin-when-cross-origin
+strict-transport-security: max-age=63072000
+x-content-type-options: nosniff
+x-frame-options: DENY
+content-length: 82410
+
+## https://www.shenzhou.win/
+HTTP/1.1 200 Connection established
+HTTP/2 308 
+cache-control: public, max-age=0, must-revalidate
+content-type: text/plain
+location: https://shenzhou.win/
+strict-transport-security: max-age=63072000
+
+## TLS shenzhou.win
+SSL connection using TLSv1.3 / AEAD-CHACHA20-POLY1305-SHA256 / [blank] / UNDEF
+subject: CN=shenzhou.win
+start date: Nov 27 09:35:03 2026 GMT
+expire date: Feb 25 09:35:02 2027 GMT
+subjectAltName: host "shenzhou.win" matched cert's "shenzhou.win"
+issuer: C=US; O=Let's Encrypt; CN=YR2
+
+## TLS www.shenzhou.win
+SSL connection using TLSv1.3 / AEAD-CHACHA20-POLY1305-SHA256 / [blank] / UNDEF
+subject: CN=www.shenzhou.win
+start date: Nov 27 09:35:03 2026 GMT
+expire date: Feb 25 09:35:02 2027 GMT
+subjectAltName: host "www.shenzhou.win" matched cert's "www.shenzhou.win"
+issuer: C=US; O=Let's Encrypt; CN=YR2

@@ -1,0 +1,119 @@
+# 2026-11-27 17:23:59 北京时间 · Vercel CLI 54.14.0 · project <scope>/shenzhou
+## POST /v10/projects/shenzhou/domains name=shenzhou.win
+<claude-code-hint v="1" type="plugin" value="vercel@claude-plugins-official" />
+Vercel CLI 54.14.0 (Node.js 22.17.1) | api is in beta — https://vercel.com/feedback
+{
+  "name": "shenzhou.win",
+  "apexName": "shenzhou.win",
+  "projectId": "prj_…",
+  "redirect": null,
+  "redirectStatusCode": null,
+  "gitBranch": null,
+  "customEnvironmentId": null,
+  "updatedAt": 1795771441537,
+  "createdAt": 1795771441537,
+  "verified": true
+}
+
+## POST /v10/projects/shenzhou/domains name=www.shenzhou.win redirect=shenzhou.win redirectStatusCode=308
+<claude-code-hint v="1" type="plugin" value="vercel@claude-plugins-official" />
+Vercel CLI 54.14.0 (Node.js 22.17.1) | api is in beta — https://vercel.com/feedback
+{
+  "name": "www.shenzhou.win",
+  "apexName": "shenzhou.win",
+  "projectId": "prj_…",
+  "redirect": "shenzhou.win",
+  "redirectStatusCode": 308,
+  "gitBranch": null,
+  "customEnvironmentId": null,
+  "updatedAt": 1795771442808,
+  "createdAt": 1795771442808,
+  "verified": true
+}
+
+## GET /v6/domains/shenzhou.win/config
+<claude-code-hint v="1" type="plugin" value="vercel@claude-plugins-official" />
+Vercel CLI 54.14.0 (Node.js 22.17.1) | api is in beta — https://vercel.com/feedback
+{
+  "configuredBy": null,
+  "nameservers": [
+    "adam.ns.cloudflare.com",
+    "indie.ns.cloudflare.com"
+  ],
+  "serviceType": "external",
+  "cnames": [],
+  "aValues": [],
+  "conflicts": [],
+  "acceptedChallenges": [],
+  "recommendedIPv4": [
+    {
+      "rank": 1,
+      "value": [
+        "216.150.1.1",
+        "216.150.16.1"
+      ]
+    },
+    {
+      "rank": 2,
+      "value": [
+        "76.76.21.21"
+      ]
+    }
+  ],
+  "recommendedCNAME": [
+    {
+      "rank": 1,
+      "value": "42ece7c6e4df5316.vercel-dns-016.com."
+    },
+    {
+      "rank": 2,
+      "value": "cname.vercel-dns.com."
+    }
+  ],
+  "ipStatus": null,
+  "misconfigured": true
+}
+
+## GET /v6/domains/www.shenzhou.win/config
+<claude-code-hint v="1" type="plugin" value="vercel@claude-plugins-official" />
+Vercel CLI 54.14.0 (Node.js 22.17.1) | api is in beta — https://vercel.com/feedback
+{
+  "configuredBy": null,
+  "nameservers": [
+    "indie.ns.cloudflare.com",
+    "adam.ns.cloudflare.com"
+  ],
+  "serviceType": "external",
+  "cnames": [],
+  "aValues": [],
+  "conflicts": [],
+  "acceptedChallenges": [],
+  "recommendedIPv4": [
+    {
+      "rank": 1,
+      "value": [
+        "216.150.1.1",
+        "216.150.16.1"
+      ]
+    },
+    {
+      "rank": 2,
+      "value": [
+        "76.76.21.21"
+      ]
+    }
+  ],
+  "recommendedCNAME": [
+    {
+      "rank": 1,
+      "value": "42ece7c6e4df5316.vercel-dns-016.com."
+    },
+    {
+      "rank": 2,
+      "value": "cname.vercel-dns.com."
+    }
+  ],
+  "ipStatus": null,
+  "misconfigured": true
+}
+

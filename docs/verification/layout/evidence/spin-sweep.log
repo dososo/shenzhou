@@ -1,0 +1,71 @@
+# 首屏转台扫描 · 第七批（scripts/check-spin.mjs，不属于门禁）
+# 量法：飞船每个部件取三维包围盒 8 个角投影后的凸包，量它到文字（text-node 的 client rect，不透明度 ≥ 0.3）的最近距离。凸包比实物大，量出的距离只会比像素更近；-1 表示相交。
+# copy 是本章的标题和导语（与 scripts/probe-layout.mjs 的取法相同）；other text 是其他文字，不含贴着舱体的标注。
+
+## 改前 · 构建 2823e7d8a48eebce61e50d0b5fae4000d5ad23c0afcfbbd7b97c3f219e0db398（最终门禁第三次运行的构建）
+# 当时的脚本直接设转台角度：每 5° 一个，转满一圈共 72 个角度；by angle 一行从 0° 起依次列出。转台改成摆动后这一版不再适用，仓库里的 scripts/check-spin.mjs 是改后的版本。
+# spin sweep start 2026-11-27 14:31:51
+1024x768   copy: closest -1 px at 0° (mesh ↔ 「舟」) · median -1 px · overlapping at 0,5,10,15,20,25,65,70,75,80,85,90,95,100,105,110,115,120,125,130,135,140,145,150,155,160,165,170,175,180,185,190,195,200,205,210,215,220,225,230,235,240,245,250,255,260,265,270,275,280,285,290,295,300,305,310,315,320,325,330,335,340,345,350,355° · 63 meshes, 13 copy rects · spin 1.00
+           other text: closest -1 px at 85° (OrbitalModule ↔ 「乘组」)
+           by angle: -1 -1 -1 -1 -1 -1 0 3 8 14 10 2 4 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1
+1440x900   copy: closest -1 px at 0° (mesh ↔ 「舟」) · median -1 px · overlapping at 0,5,10,15,20,85,90,95,100,105,110,115,120,125,130,135,140,145,150,155,160,165,170,175,180,280,285,290,295,300,305,310,315,320,325,330,335,340,345,350,355° · 63 meshes, 13 copy rects · spin 1.00
+           other text: closest 44 px at 75° (DockingMechanism ↔ 「乘组」)
+           by angle: -1 -1 -1 -1 -1 46 95 123 119 118 119 123 120 113 76 40 5 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 17 72 101 87 74 64 57 52 50 49 46 48 41 40 47 55 69 60 26 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1
+1920x1080  copy: closest -1 px at 0° (mesh ↔ 「舟」) · median 89 px · overlapping at 0,5,100,105,110,115,120,125,130,135,140,145,150,155,160,165,300,305,310,315,320,325,330,335,340,345,350,355° · 63 meshes, 13 copy rects · spin 1.00
+           other text: closest 116 px at 190° (mesh ↔ 「乘组」)
+           by angle: -1 -1 12 64 127 199 278 310 311 314 313 310 310 274 228 184 141 100 61 25 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 14 54 106 168 239 255 238 223 210 201 195 193 193 193 196 203 214 229 248 252 209 167 127 89 54 21 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1
+1280x720   copy: closest -1 px at 0° (mesh ↔ 「1999 年 11 月 20」) · median 25 px · overlapping at 0,5,100,105,110,115,120,125,130,135,140,145,150,155,160,165,170,295,300,305,310,315,320,325,330,335,340,345,350,355° · 63 meshes, 13 copy rects · spin 1.00
+           other text: closest -1 px at 0° (mesh ↔ 「乘组」)
+           by angle: -1 -1 1 26 56 92 106 104 104 106 107 105 104 106 109 105 77 50 25 1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 19 42 71 87 78 67 57 48 42 33 26 25 25 25 30 36 45 58 74 93 94 68 43 20 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1
+2560x1440  copy: closest -1 px at 0° (mesh ↔ 「舟」) · median 115 px · overlapping at 0,5,10,100,105,110,115,120,125,130,135,140,145,150,155,160,165,170,300,305,310,315,320,325,330,335,340,345,350,355° · 63 meshes, 13 copy rects · spin 1.00
+           other text: closest 144 px at 190° (mesh ↔ 「乘组」)
+           by angle: -1 -1 -1 67 153 250 356 410 411 416 414 410 410 360 299 241 184 129 79 31 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 53 123 207 302 337 314 294 278 265 258 254 254 255 258 267 282 302 328 331 273 218 165 115 68 25 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1
+1366x657   copy: closest -1 px at 115° (mesh ↔ 「1999 年 11 月 20」) · median 70 px · overlapping at 115,120,125,130,135,140,145,150,155,315,320,325,330,335,340,345,350,355° · 63 meshes, 13 copy rects · spin 1.00
+           other text: closest 17 px at 350° (mesh ↔ 「乘组」)
+           by angle: 9 28 50 77 108 144 152 151 151 152 153 151 150 152 131 108 87 70 56 43 31 18 7 -1 -1 -1 -1 -1 -1 -1 -1 -1 2 19 38 59 89 124 132 119 108 98 90 83 79 77 78 77 79 83 89 99 111 126 118 97 77 61 50 40 29 20 8 -1 -1 -1 -1 -1 -1 -1 -1 -1
+768x1024   copy: closest 122 px at 30° (mesh ↔ 「1999—2026」) · median 161 px · overlapping at no angle · 63 meshes, 13 copy rects · spin 1.00
+           other text: closest 90 px at 50° (mesh ↔ 「SHENZHOU 1—24」)
+           by angle: 147 140 134 128 127 125 122 123 134 145 164 162 161 161 162 164 166 166 165 164 162 161 161 162 165 167 170 174 179 176 169 160 149 141 134 128 122 123 126 127 132 142 155 174 181 175 170 165 161 157 154 152 152 154 155 154 153 152 153 156 160 164 169 177 186 197 198 190 182 175 165 155
+390x844    copy: closest 82 px at 50° (mesh ↔ 「1999—2026」) · median 104 px · overlapping at no angle · 63 meshes, 13 copy rects · spin 1.00
+           other text: closest 69 px at 255° (mesh ↔ 「神舟」)
+           by angle: 115 106 101 98 97 90 88 87 85 83 82 83 89 103 112 110 108 107 106 105 104 104 104 105 106 107 106 105 105 104 104 105 105 107 101 96 93 92 85 83 82 83 85 87 88 95 110 127 125 123 121 116 111 107 105 103 102 101 100 101 101 101 101 100 100 100 101 104 107 112 118 123
+390x664    copy: closest 36 px at 45° (mesh ↔ 「1999—2026」) · median 50 px · overlapping at no angle · 63 meshes, 13 copy rects · spin 1.00
+           other text: closest 21 px at 60° (mesh ↔ 「神舟」)
+           by angle: 59 58 55 47 43 41 40 39 38 36 36 36 42 53 55 54 53 52 51 50 50 50 50 51 52 52 52 51 50 50 50 50 51 53 55 52 43 40 38 37 36 36 38 39 40 47 58 67 64 61 58 56 54 52 51 49 48 48 48 48 48 48 48 47 47 47 48 50 53 57 62 61
+exit 0
+# spin sweep end 2026-11-27 14:33:34
+
+## 改后 · 构建 88252b0182e2736a2d67dcbc4a3e5bf69456131ef7f3fc3ce240e3ca466a37c6（本包的构建）
+# 命令：node scripts/check-spin.mjs <截图目录> 1440x900,1920x1080,1280x720,2560x1440,1366x657,768x1024,390x844,390x664,1024x768
+# 执行方跑的是这个脚本在临时目录里的副本，只有 Playwright 的导入路径不同。转台时钟从 0 秒走到 60 秒，每 0.5 秒一次，共 121 个时刻。
+# 第八批之后在本包的构建上重跑。量出的每一行与第七批构建 7c5455a7… 上的那次逐行相同（第八批只改历程章标签的过渡，不碰首屏）。
+# spin sweep (after) start 2026-11-27 15:30:49
+1440x900   yaw 38°–62° · copy: closest 118 px at 48.5° (ServiceModule ↔ 「1999 年 11 月 20」) · clear at all 121 steps · 63 meshes, 13 copy rects
+           other text: closest 48 px at 61.9° (OrbitalModule ↔ 「乘组」)
+           copy distance by yaw (2° bins): 38°:120 40°:119 42°:118 44°:118 46°:118 48°:118 50°:119 52°:120 54°:122 56°:122 58°:121 60°:119 62°:119
+1920x1080  yaw 38°–62° · copy: closest 302 px at 62° (mesh ↔ 「舟」) · clear at all 121 steps · 63 meshes, 13 copy rects
+           other text: closest 135 px at 45.7° (OrbitalModule ↔ 「乘组」)
+           copy distance by yaw (2° bins): 38°:310 40°:310 42°:311 44°:312 46°:315 48°:314 50°:313 52°:311 54°:310 56°:310 58°:310 60°:310 62°:302
+1280x720   yaw 38°–62° · copy: closest 104 px at 55.7° (ServiceModule ↔ 「1999 年 11 月 20」) · clear at all 121 steps · 63 meshes, 13 copy rects
+           other text: closest -1 px at 61.3° (OrbitalModule ↔ 「乘组」)
+           copy distance by yaw (2° bins): 38°:104 40°:104 42°:105 44°:105 46°:107 48°:108 50°:107 52°:105 54°:105 56°:104 58°:104 60°:104 62°:104
+2560x1440  yaw 38°–62° · copy: closest 397 px at 62° (mesh ↔ 「舟」) · clear at all 121 steps · 63 meshes, 13 copy rects
+           other text: closest 166 px at 47° (OrbitalModule ↔ 「乘组」)
+           copy distance by yaw (2° bins): 38°:410 40°:411 42°:412 44°:414 46°:417 48°:416 50°:414 52°:412 54°:411 56°:410 58°:410 60°:410 62°:397
+1366x657   yaw 38°–62° · copy: closest 150 px at 56.9° (ServiceModule ↔ 「1999 年 11 月 20」) · clear at all 121 steps · 63 meshes, 13 copy rects
+           other text: closest 19 px at 58° (OrbitalModule ↔ 「乘组」)
+           copy distance by yaw (2° bins): 38°:150 40°:151 42°:151 44°:152 46°:153 48°:154 50°:153 52°:152 54°:151 56°:150 58°:150 60°:150 62°:151
+768x1024   yaw 38°–62° · copy: closest 129 px at 38.3° (mesh ↔ 「1999—2026」) · clear at all 121 steps · 63 meshes, 13 copy rects
+           other text: closest 90 px at 50.1° (mesh ↔ 「SHENZHOU 1—24」)
+           copy distance by yaw (2° bins): 38°:129 40°:132 42°:135 44°:140 46°:147 48°:151 50°:163 52°:163 54°:163 56°:162 58°:161 60°:161 62°:161
+390x844    yaw 38°–62° · copy: closest 82 px at 50.1° (mesh ↔ 「1999—2026」) · clear at all 121 steps · 63 meshes, 13 copy rects
+           other text: closest 69 px at 48.5° (mesh ↔ 「神舟」)
+           copy distance by yaw (2° bins): 38°:85 40°:85 42°:84 44°:83 46°:83 48°:83 50°:82 52°:82 54°:83 56°:83 58°:85 60°:87 62°:92
+390x664    yaw 38°–62° · copy: closest 36 px at 50.1° (mesh ↔ 「1999—2026」) · clear at all 121 steps · 63 meshes, 13 copy rects
+           other text: closest 21 px at 59.9° (mesh ↔ 「神舟」)
+           copy distance by yaw (2° bins): 38°:38 40°:38 42°:37 44°:37 46°:36 48°:36 50°:36 52°:36 54°:36 56°:36 58°:39 60°:40 62°:45
+1024x768   yaw 38°–62° · copy: closest 2 px at 55.7° (ServiceModule ↔ 「1999 年 11 月 20」) · clear at all 121 steps · 63 meshes, 13 copy rects
+           other text: closest 12 px at 61.3° (OrbitalModule ↔ 「汤洪波、武毅、穆罕默德·齐尚」)
+           copy distance by yaw (2° bins): 38°:5 40°:7 42°:9 44°:11 46°:15 48°:12 50°:10 52°:6 54°:4 56°:2 58°:2 60°:3 62°:3
+exit 0
+# spin sweep (after) end 2026-11-27 15:32:45

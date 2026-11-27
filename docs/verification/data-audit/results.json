@@ -1,0 +1,1491 @@
+{
+  "schema_version": "1.0",
+  "checked_at": "2026-11-26T13:01:15+08:00",
+  "items": [
+    {
+      "mission": "sz24",
+      "key": "launch_bjt",
+      "displayed": "2026-11-25 08:18",
+      "status": "confirmed",
+      "evidence_url": "https://www.news.cn/20261125/4490bcf4b2474c998305a12a98db0291/c.html",
+      "evidence_text": "电（记者李国利、刘艺、黄一宸）11月25日08时18分，搭载神舟二十四号载人飞船的长征二号F遥二十四运载火箭在酒泉卫星发",
+      "note": "取证：直连。"
+    },
+    {
+      "mission": "sz24",
+      "key": "docking_bjt",
+      "displayed": "2026-11-25 11:56",
+      "status": "confirmed",
+      "evidence_url": "https://paper.people.com.cn/rmrb/pc/content/202611/26/content_30193186.html",
+      "evidence_text": "飞船入轨后，于北京时间2026年11月25日11时56分，成功对接于空间站天和核心舱前向端口，整个对接过程历时约3.5小",
+      "note": "S4 为人民日报 2026-11-26 版面，S2 为发布会计划口径。取证：直连。"
+    },
+    {
+      "mission": "sz24",
+      "key": "docking_port",
+      "displayed": "天和核心舱前向端口",
+      "status": "confirmed",
+      "evidence_url": "https://paper.people.com.cn/rmrb/pc/content/202611/26/content_30193186.html",
+      "evidence_text": "026年11月25日11时56分，成功对接于空间站天和核心舱前向端口，整个对接过程历时约3.5小时。在载人飞船与空间站组",
+      "note": "取证：直连。"
+    },
+    {
+      "mission": "sz24",
+      "key": "launch_to_dock",
+      "displayed": "约 3.5 小时",
+      "status": "mismatch",
+      "evidence_url": "https://paper.people.com.cn/rmrb/pc/content/202611/26/content_30193186.html",
+      "evidence_text": "1月25日11时56分，成功对接于空间站天和核心舱前向端口，整个对接过程历时约3.5小时。在载人飞船与空间站组合体成功交",
+      "note": "页面写「神舟二十四号发射后约 3.5 小时，对接天和核心舱前向端口」，大数字标签「发射到对接 3.5 小时」。S4 原文是「入轨后……整个对接过程历时约3.5小时」，S2 是计划口径「入轨后，优先采用3.5小时自主快速交会对接策略」，起点都是入轨，不是发射。按已核验的发射 08:18、对接 11:56 推算，发射到对接为 3 小时 38 分。取证：直连。"
+    },
+    {
+      "mission": "sz24",
+      "key": "crew",
+      "displayed": "汤洪波、武毅、穆罕默德·齐尚·阿里",
+      "status": "confirmed",
+      "evidence_url": "https://www.cmse.gov.cn/xwzx/202611/t20261124_57876.html",
+      "evidence_text": "四号载人飞船，飞行乘组由汤洪波、武毅和巴基斯坦航天员穆罕默德·齐尚·阿里组成，汤洪波担任指令长，3名航天员分别为航天驾驶",
+      "note": "S2 为 2026-11-24 发布会实录。取证：Wayback 快照 20261125181218。"
+    },
+    {
+      "mission": "sz1",
+      "key": "launch_bjt",
+      "displayed": "1999-11-20 06:30",
+      "status": "confirmed",
+      "evidence_url": "https://www.cnsa.gov.cn/n6758824/n6759009/n6759042/n6759059/c6780594/content.html",
+      "evidence_text": "【中】【小】发射时间：1999年11月20日6时30分7秒运载火箭：新型长征二号F捆绑式火箭发射地点：酒泉卫星发射中心任",
+      "note": "S5（中国新闻网）写「凌晨6点」，是约数，不构成冲突。取证：Wayback 快照 20220302140902。"
+    },
+    {
+      "mission": "sz1",
+      "key": "landing_bjt",
+      "displayed": "1999-11-21 03:41",
+      "status": "confirmed",
+      "evidence_url": "https://www.cnsa.gov.cn/n6758824/n6759008/n6759014/c6794326/content.html",
+      "evidence_text": "行了测试。北京时间1999年11月21日凌晨3时41分，神舟一号飞船顺利降落在内蒙古中部地区的着陆场。飞船在太空中共飞行",
+      "note": "取证：Wayback 快照 20260305173327。"
+    },
+    {
+      "mission": "sz1",
+      "key": "duration",
+      "displayed": "21小时",
+      "status": "confirmed",
+      "evidence_url": "https://www.cnsa.gov.cn/n6758824/n6759008/n6759014/c6794326/content.html",
+      "evidence_text": "降落在内蒙古中部地区的着陆场。飞船在太空中共飞行了21个小时。飞船由轨道舱、返回舱和推进舱组成。轨道舱是航天员生活和工作",
+      "note": "原文「共飞行了21个小时」，显示值删去「个」。S7 为 cmse 2019 文章，无法打开（无快照），其余出处已核。取证：Wayback 快照 20260305173327。"
+    },
+    {
+      "mission": "sz1",
+      "key": "headline",
+      "displayed": "中国载人航天工程的首次飞行",
+      "status": "confirmed",
+      "evidence_url": "https://www.cnsa.gov.cn/n6758824/n6759008/n6759014/c6794326/content.html",
+      "evidence_text": "创新技术。它是中国载人航天工程的首次飞行，标志着中国在载人航天飞行技术上有了重大突破，是中国航天史上的重要里程碑。这次发",
+      "note": "删字所得，意思未变。取证：Wayback 快照 20260305173327。"
+    },
+    {
+      "mission": "sz1",
+      "key": "story",
+      "displayed": "发射场测试中发生飞船液浮陀螺马达电子箱综合控制板故障后…拉开了飞船返回舱大底，取出综合控制板",
+      "status": "confirmed",
+      "evidence_url": "https://www.cmse.gov.cn/art/2009/9/25/art_1355_22296.html",
+      "evidence_text": "，特别是发生飞船液浮陀螺马达电子箱综合控制板故障后，发射场区指挥部力排众议，深入技术人员和操作工人当中，与大家一起研究，",
+      "note": "删字所得（中间以「…」省略），意思未变。取证：Wayback 快照 20260922153529。"
+    },
+    {
+      "mission": "sz2",
+      "key": "launch_bjt",
+      "displayed": "2001-01-10 01:00",
+      "status": "confirmed",
+      "evidence_url": "https://www.chinanews.com.cn/gn/2011/09-27/3356599.shtml",
+      "evidence_text": "-神舟二号发射时间：2001年1月10日1时0分3秒发射火箭：新型长征二号F捆绑式火箭，此次发射是长征系列运载火箭第六十",
+      "note": "取证：直连。"
+    },
+    {
+      "mission": "sz2",
+      "key": "landing_bjt",
+      "displayed": "2001-01-16 19:22",
+      "status": "confirmed",
+      "evidence_url": "https://www.chinanews.com.cn/gn/2011/09-27/3356599.shtml",
+      "evidence_text": "(0)【字体：↑大↓小】2001年1月16日19时22分，我国神舟二号飞船在内蒙古中部地区成功着陆。至此，飞船按预定计划",
+      "note": "取证：直连。"
+    },
+    {
+      "mission": "sz2",
+      "key": "duration",
+      "displayed": "6天零18小时",
+      "status": "confirmed",
+      "evidence_url": "https://www.chinanews.com.cn/gn/2011/09-27/3356599.shtml",
+      "evidence_text": "陆地点：内蒙古自治区中部地区飞行时间/圈数：6天零18小时/108圈试验项目：我国第一艘正样无人飞船。飞船由轨道舱、返回",
+      "note": "取证：直连。"
+    },
+    {
+      "mission": "sz2",
+      "key": "headline",
+      "displayed": "我国首次在飞船上进行空间生命科学等领域的实验",
+      "status": "confirmed",
+      "evidence_url": "https://www.chinanews.com.cn/gn/2011/09-27/3356599.shtml",
+      "evidence_text": "介绍，我国首次在飞船上进行了微重力环境下空间生命科学、空间材料、空间天文和物理等领域的实验，其中包括：进行半导体光电子材",
+      "note": "由 S4「我国首次在飞船上进行了微重力环境下空间生命科学、空间材料、空间天文和物理等领域的实验」删字所得，意思未变。取证：直连。"
+    },
+    {
+      "mission": "sz2",
+      "key": "story",
+      "displayed": "测试发射准备中发生了活动发射平台误启动而造成运载火箭被撞的严重操作差错",
+      "status": "confirmed",
+      "evidence_url": "https://www.cmse.gov.cn/art/2009/9/25/art_1355_22296.html",
+      "evidence_text": "量问题，特别是发生了活动发射平台误启动而造成运载火箭被撞的严重操作差错。这些问题的发生对航天产品的质量管理以及发射场测试",
+      "note": "取证：Wayback 快照 20260922153529。"
+    },
+    {
+      "mission": "sz3",
+      "key": "launch_bjt",
+      "displayed": "2002-03-25 22:15",
+      "status": "confirmed",
+      "evidence_url": "https://www.cnsa.gov.cn/n6758824/n6759009/n6759042/n6759059/c6780597/content.html",
+      "evidence_text": "名称：神舟三号发射时间：2002年3月25日22时15分运载火箭：新型长征二号F捆绑式火箭发射地点：酒泉卫星发射中心任务",
+      "note": "取证：Wayback 快照 20220302140819。"
+    },
+    {
+      "mission": "sz3",
+      "key": "landing_date",
+      "displayed": "2002-04-01",
+      "status": "confirmed",
+      "evidence_url": "https://www.cmse.gov.cn/art/2009/9/25/art_1355_22296.html",
+      "evidence_text": "后，返回舱于4月1日16时54分安全返回内蒙古苏尼特右旗赛汉塔拉主着陆场。此次飞行试验获得圆满成功，扭转了“神舟二号”飞",
+      "note": "着陆时刻 16:54 / 16:51 两说冲突（见 REPORT 冲突一节），页面只显示日期，两说日期一致。取证：Wayback 快照 20260922153529。"
+    },
+    {
+      "mission": "sz3",
+      "key": "duration",
+      "displayed": "6天零18小时",
+      "status": "confirmed",
+      "evidence_url": "https://www.chinanews.com.cn/gn/2011/09-27/3356602.shtml",
+      "evidence_text": "心着陆地点内蒙古自治区中部地区飞行时间/圈数6天零18小时/108圈搭载物品处于休眠状态的乌鸡蛋；进行空间试验的有效载荷",
+      "note": "取证：直连。"
+    },
+    {
+      "mission": "sz3",
+      "key": "headline",
+      "displayed": "飞船技术状态与载人状态完全一致",
+      "status": "confirmed",
+      "evidence_url": "https://www.cnsa.gov.cn/n6758824/n6759008/n6759014/c6794324/content.html",
+      "evidence_text": "艘正样无人飞船，飞船技术状态与载人状态完全一致。与第二次飞行试验相比，主要是增加了逃逸和应急救生功能。飞船具备待发段和上",
+      "note": "取证：Wayback 快照 20251228030050。"
+    },
+    {
+      "mission": "sz3",
+      "key": "story",
+      "displayed": "在飞船总装测试中，发生了Y27和Y35型穿舱插座批次性质量问题…此故障导致发射任务中止两个月时间",
+      "status": "confirmed",
+      "evidence_url": "https://www.cmse.gov.cn/art/2009/9/25/art_1355_22296.html",
+      "evidence_text": "场，在飞船总装测试中，发生了Y27和Y35型穿舱插座批次性质量问题。在这关键时刻，江主席做出了“要绝对保证安全。既然发现",
+      "note": "删字所得（中间以「…」省略），意思未变。取证：Wayback 快照 20260922153529。"
+    },
+    {
+      "mission": "sz4",
+      "key": "launch_bjt",
+      "displayed": "2002-12-30 00:40",
+      "status": "confirmed",
+      "evidence_url": "https://www.cnsa.gov.cn/n6758824/n6759009/n6759042/n6759059/c6780598/content.html",
+      "evidence_text": "称：神舟四号发射时间：2002年12月30日0时40分运载火箭：新型长征二号F捆绑式火箭发射地点：酒泉卫星发射中心任务概",
+      "note": "取证：Wayback 快照 20260513073853。"
+    },
+    {
+      "mission": "sz4",
+      "key": "landing_date",
+      "displayed": "2003-01-05",
+      "status": "confirmed",
+      "evidence_url": "https://www.cmse.gov.cn/art/2009/9/25/art_1355_22296.html",
+      "evidence_text": "返回舱于2003年1月5日19时18分30秒安全着陆于内蒙古苏尼特右旗赛汉塔拉主着陆场，飞行试验取得圆满成功。“神舟四号",
+      "note": "着陆时刻 19:18:30 / 19:16 两说冲突，页面只显示日期，两说日期一致。取证：Wayback 快照 20260922153529。"
+    },
+    {
+      "mission": "sz4",
+      "key": "duration",
+      "displayed": "6天零18小时",
+      "status": "confirmed",
+      "evidence_url": "https://www.cnsa.gov.cn/n6758824/n6759008/n6759014/c6794323/content.html",
+      "evidence_text": "结构空间。神舟四号飞船按预定计划在太空飞行了6天零18小时，环绕地球108圈。飞船在轨运行期间，北京航天飞行控制中心统一",
+      "note": "取证：Wayback 快照 20251228080504。"
+    },
+    {
+      "mission": "sz4",
+      "key": "headline",
+      "displayed": "突破了我国低温发射的历史纪录",
+      "status": "confirmed",
+      "evidence_url": "https://www.xinhuanet.com/tech/2021-06/17/c_1127572883.htm",
+      "evidence_text": "科学实验。神舟四号飞船突破了我国低温发射的历史纪录，于2002年12月30日发射升空。在完成预定空间科学和技术实验任务后",
+      "note": "取证：直连。"
+    },
+    {
+      "mission": "sz4",
+      "key": "story",
+      "displayed": "发射时却遇到了场区自1985年以来12月份同期最低气温（零下26.8℃），导致发射日期推迟一天",
+      "status": "confirmed",
+      "evidence_url": "https://www.cmse.gov.cn/art/2009/9/25/art_1355_22296.html",
+      "evidence_text": "发射时却遇到了场区自1985年以来12月份同期最低气温（零下26.8℃），导致发射日期推迟一天，实施发射时的气温仍然很低",
+      "note": "取证：Wayback 快照 20260922153529。"
+    },
+    {
+      "mission": "sz5",
+      "key": "launch_bjt",
+      "displayed": "2003-10-15 09:00",
+      "status": "confirmed",
+      "evidence_url": "https://www.cnsa.gov.cn/n6758824/n6759009/n6759042/n6759059/c6780599/content.html",
+      "evidence_text": "称：神舟五号发射时间：2003年10月15日9时整运载火箭：新型长征二号F遥五火箭发射地点：酒泉卫星发射中心任务概况：神",
+      "note": "取证：Wayback 快照 20251228065335。"
+    },
+    {
+      "mission": "sz5",
+      "key": "landing_bjt",
+      "displayed": "2003-10-16 06:23",
+      "status": "confirmed",
+      "evidence_url": "https://www.cmse.gov.cn/art/2009/9/25/art_1355_22296.html",
+      "evidence_text": "预定程序运行14圈后，返回舱于10月16日06时23分安全准确地着陆于内蒙古苏尼特右旗赛汉塔拉主着陆场，航天员杨利伟自主",
+      "note": "取证：Wayback 快照 20260922153529。"
+    },
+    {
+      "mission": "sz5",
+      "key": "crew",
+      "displayed": "杨利伟",
+      "status": "confirmed",
+      "evidence_url": "https://www.xinhuanet.com/tech/2021-06/17/c_1127572883.htm",
+      "evidence_text": "载人飞船，于2003年10月15日发射升空。航天员杨利伟成为浩瀚太空的第一位中国访客，这标志着中国成为世界上第三个能够独",
+      "note": "S3 另有「首飞航天员杨利伟从驻地出发」。取证：直连。"
+    },
+    {
+      "mission": "sz5",
+      "key": "headline",
+      "displayed": "我国首次载人航天飞行",
+      "status": "confirmed",
+      "evidence_url": "https://www.cmse.gov.cn/art/2009/9/25/art_1355_22296.html",
+      "evidence_text": "腾飞“神舟五号”载人飞船发射是我国首次载人航天飞行，其主要任务是将一名航天员顺利送入太空，在轨运行一天后安全返回地面。党",
+      "note": "删字所得，意思未变。取证：Wayback 快照 20260922153529。"
+    },
+    {
+      "mission": "sz5",
+      "key": "story",
+      "displayed": "火箭在上升段意外出现了8赫兹左右的低频振动，与人体内脏产生共振，持续了26秒",
+      "status": "not_authoritative",
+      "evidence_url": "https://m.gmw.cn/2023-10/15/content_1303541182.htm",
+      "evidence_text": "到骄傲。”但其实，火箭在上升段意外出现了8赫兹左右的低频振动，与人体内脏产生共振，持续了26秒。杨利伟回忆说，“我的五脏",
+      "note": "原句只在 S8 光明网 2023 年稿（文中注明转自广州日报）里找到；S7 人民文摘（摘自扬子晚报）只有「10赫兹以下」「共振持续了26秒」，没有「8赫兹」。两处都是报刊转载，没有 cmse、新华社、国家航天局原文，「8赫兹左右」这个数值缺少权威出处。取证：直连。"
+    },
+    {
+      "mission": "sz6",
+      "key": "launch_bjt",
+      "displayed": "2005-10-12 09:00",
+      "status": "confirmed",
+      "evidence_url": "https://www.cnsa.gov.cn/n6758824/n6759009/n6759042/n6759059/c6780600/content.html",
+      "evidence_text": "称：神舟六号发射时间：2005年10月12日9时整运载火箭：新型长征二号F遥六火箭发射地点：酒泉卫星发射中心任务概况：神",
+      "note": "取证：Wayback 快照 20260121224448。"
+    },
+    {
+      "mission": "sz6",
+      "key": "duration",
+      "displayed": "4天19小时33分",
+      "status": "confirmed",
+      "evidence_url": "https://www.cnsa.gov.cn/n6758824/n6759008/n6759014/c6794321/content.html",
+      "evidence_text": "”六号载人飞船，在太空绕地球运行76圈，历时4天19小时33分，实现了多人多天飞行并安全返回主着陆场。轨道舱留轨运行了7",
+      "note": "注意：S2 同页开头写「2005年10月12日至16日」，与本时长推出的 17 日 04:33 着陆矛盾，见 REPORT 冲突一节（sz6 landing_bjt）。取证：Wayback 快照 20250925010318。"
+    },
+    {
+      "mission": "sz6",
+      "key": "crew",
+      "displayed": "费俊龙、聂海胜",
+      "status": "confirmed",
+      "evidence_url": "https://www.xinhuanet.com/2021-06/17/c_1127572963.htm",
+      "evidence_text": "人。2005年10月12日，费俊龙、聂海胜乘坐神舟六号飞船顺利升空，开始了多人多天的太空生活。10月14日16时，费俊龙",
+      "note": "S7 为费俊龙简历，只含指令长信息。取证：直连。"
+    },
+    {
+      "mission": "sz6",
+      "key": "commander",
+      "displayed": "费俊龙",
+      "status": "confirmed",
+      "evidence_url": "https://www.news.cn/politics/2022-11/28/c_1129166574.htm",
+      "evidence_text": "统副总指挥。2005年10月，执行神舟六号载人飞行任务并担任指令长，同年11月，被中共中央、国务院、中央军委授予“英雄航",
+      "note": "取证：直连。"
+    },
+    {
+      "mission": "sz6",
+      "key": "headline",
+      "displayed": "中国第一艘执行多人多天任务的载人飞船",
+      "status": "confirmed",
+      "evidence_url": "https://www.cnsa.gov.cn/n6758824/n6759008/n6759014/c6794321/content.html",
+      "evidence_text": "第二艘搭载航天员的飞船，也是中国第一艘执行“多人多天”任务的载人飞船。飞船上新增加了40余台设备和6个软件，使飞船的设备",
+      "note": "删去引号，意思未变。取证：Wayback 快照 20250925010318。"
+    },
+    {
+      "mission": "sz6",
+      "key": "story",
+      "displayed": "发射当天风、雨、雪交加，风速一度达到16米/秒，航天员冒雪出征",
+      "status": "confirmed",
+      "evidence_url": "https://www.cmse.gov.cn/art/2009/9/25/art_1355_22296.html",
+      "evidence_text": "时程序，此时天公不作美，风、雨、雪交加，风速一度达到16米/秒，全体参试人员心中涌上了一层紧张的心情。在中心气象人员的准",
+      "note": "取证：Wayback 快照 20260922153529。"
+    },
+    {
+      "mission": "sz7",
+      "key": "launch_bjt",
+      "displayed": "2008-09-25 21:10",
+      "status": "confirmed",
+      "evidence_url": "https://www.cnsa.gov.cn/n6758824/n6759009/n6759042/n6759059/c6780601/content.html",
+      "evidence_text": "名称：神舟七号发射时间：2008年9月25日21时10分运载火箭：新型长征二号F遥七火箭发射地点：酒泉卫星发射中心任务概",
+      "note": "取证：Wayback 快照 20260305171356。"
+    },
+    {
+      "mission": "sz7",
+      "key": "landing_bjt",
+      "displayed": "2008-09-28 17:37",
+      "status": "confirmed",
+      "evidence_url": "https://www.chinanews.com/gn/news/2008/09-28/1398766.shtml",
+      "evidence_text": "新网9月28日电北京时间2008年9月28日17时37分许，在太空遨游两天多的“神舟”七号飞船返回舱成功着陆。18时23",
+      "note": "S13（cmse 2008）无法打开，其余出处已核。取证：直连。"
+    },
+    {
+      "mission": "sz7",
+      "key": "duration",
+      "displayed": "2天20小时27分钟",
+      "status": "confirmed",
+      "evidence_url": "https://www.cmse.gov.cn/art/2009/9/25/art_1355_22296.html",
+      "evidence_text": "，茫茫太空中第一次留下了中国人的足迹。在飞行2天20小时27分钟，绕地球45圈后，神舟七号飞船返回舱顺利着陆，航天员安全",
+      "note": "取证：Wayback 快照 20260922153529。"
+    },
+    {
+      "mission": "sz7",
+      "key": "crew",
+      "displayed": "翟志刚、刘伯明、景海鹏",
+      "status": "confirmed",
+      "evidence_url": "https://www.chinanews.com.cn/gn/news/2008/09-24/1393030.shtml",
+      "evidence_text": "酒泉卫星中心与媒体见面。翟志刚、刘伯明、景海鹏（从左至右）组成飞行乘组执行“神舟七号”载人航天飞行任务。（图据中国载人航",
+      "note": "取证：直连。"
+    },
+    {
+      "mission": "sz7",
+      "key": "commander",
+      "displayed": "翟志刚",
+      "status": "confirmed",
+      "evidence_url": "https://www.chinanews.com.cn/gn/news/2008/09-24/1393030.shtml",
+      "evidence_text": "员翟志刚，航天员刘伯明，航天员景海鹏。翟志刚担任指令长。中国航天员科研训练中心主任、“神舟七号”载人航天飞行任务、航天员",
+      "note": "取证：直连。"
+    },
+    {
+      "mission": "sz7",
+      "key": "headline",
+      "displayed": "航天员翟志刚圆满完成我国首次空间出舱任务",
+      "status": "confirmed",
+      "evidence_url": "https://www.cnsa.gov.cn/n6758824/n6759008/n6759014/c6794320/content.html",
+      "evidence_text": "9月27日，航天员翟志刚圆满完成我国首次空间出舱任务。中国成为世界上第三个独立掌握空间出舱关键技术的国家。字体：【大】【",
+      "note": "取证：Wayback 快照 20260305165139。"
+    },
+    {
+      "mission": "sz7",
+      "key": "story",
+      "displayed": "航天员翟志刚和刘伯明出舱时突遇轨道舱火灾误报警报，同时舱门因机械阻力难以开启",
+      "status": "confirmed",
+      "evidence_url": "https://m.spacechina.com/n2014789/n2014809/c4319261/content.html",
+      "evidence_text": "舟七号任务中，航天员翟志刚和刘伯明出舱时突遇“轨道舱火灾”误报警报，同时舱门因机械阻力难以开启。尽管事后确认是感烟探测器",
+      "note": "取证：直连。"
+    },
+    {
+      "mission": "sz8",
+      "key": "launch_bjt",
+      "displayed": "2011-11-01 05:58",
+      "status": "confirmed",
+      "evidence_url": "https://www.cnsa.gov.cn/n6758824/n6759009/n6759042/n6759059/c6780602/content.html",
+      "evidence_text": "一号与神舟八号发射时间：2011年11月1日5时58分运载火箭：新型长征二号F遥八火箭发射地点：酒泉卫星发射中心任务概况",
+      "note": "取证：Wayback 快照 20251228074537。"
+    },
+    {
+      "mission": "sz8",
+      "key": "landing_bjt",
+      "displayed": "2011-11-17 19:32",
+      "status": "confirmed",
+      "evidence_url": "https://www.chinanews.com.cn/gn/2011/11-17/3468864.shtml",
+      "evidence_text": "收到返回舱信号后，迅速向返回舱着陆区域搜索。19时32分，神舟八号飞船返回舱稳稳着陆于内蒙古中部预定区域。这一刻，距离它",
+      "note": "取证：直连。"
+    },
+    {
+      "mission": "sz8",
+      "key": "duration",
+      "displayed": "17天",
+      "status": "confirmed",
+      "evidence_url": "https://www.chinanews.com.cn/gn/2011/11-17/3468864.shtml",
+      "evidence_text": "号飞船在顺利完成与天宫一号目标飞行器两次交会对接后，结束长达17天的太空之旅，披着巡天之光返回这块蒙语中意为“平安”的土",
+      "note": "取证：直连。"
+    },
+    {
+      "mission": "sz8",
+      "key": "headline",
+      "displayed": "我国首次实现无人空间交会对接",
+      "status": "confirmed",
+      "evidence_url": "https://www.news.cn/tech/20261125/d46374e7422e4d9a9c04213487f8ef32/c.html",
+      "evidence_text": "行器实现轴向对接我国首次实现无人空间交会对接成为世界上第三个独立掌握空间交会对接技术的国家2011年11月14日，神舟八",
+      "note": "取证：直连。"
+    },
+    {
+      "mission": "sz8",
+      "key": "story",
+      "displayed": "对接精度要求：相对速度不能超过每秒0.2米，横向偏差不能超过18厘米",
+      "status": "source_unreachable",
+      "evidence_url": "https://www.cmse.gov.cn/art/2019/8/23/art_19_33272.html",
+      "evidence_text": "",
+      "note": "唯一出处 S11（cmse 2019-08 转载央视「总师讲述新中国载人航天的第一次」）直连不通，Wayback 无快照；未找到其他权威页面载有「相对速度不能超过每秒0.2米，横向偏差不能超过18厘米」，待确认。取证：无法打开。"
+    },
+    {
+      "mission": "sz9",
+      "key": "launch_bjt",
+      "displayed": "2012-06-16 18:37",
+      "status": "confirmed",
+      "evidence_url": "https://news.cntv.cn/20120629/113674.shtml",
+      "evidence_text": "天工程总指挥常万全宣布：神舟九号于６月１６日１８时３７分由酒泉卫星发射中心发射升空，在太空飞行了约１３天，期间与天宫一号",
+      "note": "S7 是 big5 网关地址，按其原地址 news.cntv.cn 读取同一篇稿件；S8（国家航天局）打不开；S1 列表页快照中未见该时刻。取证：直连。"
+    },
+    {
+      "mission": "sz9",
+      "key": "landing_bjt",
+      "displayed": "2012-06-29 10:03",
+      "status": "confirmed",
+      "evidence_url": "https://news.cntv.cn/20120629/113674.shtml",
+      "evidence_text": "黎云）“回家的感觉真好！”北京时间６月２９日１０时０３分，神舟九号飞船返回舱成功降落在位于内蒙古中部的主着陆场预定区域。",
+      "note": "S7 是 big5 网关地址，按其原地址读取同一篇稿件；S8 打不开。取证：直连。"
+    },
+    {
+      "mission": "sz9",
+      "key": "duration",
+      "displayed": "约13天",
+      "status": "confirmed",
+      "evidence_url": "https://news.cntv.cn/20120629/113674.shtml",
+      "evidence_text": "主着陆场预定区域。航天员景海鹏、刘旺、刘洋经过近13天的任务飞行，身体状况良好，安全出舱。飞船进入回收状态前，担负空中搜",
+      "note": "S7 原地址读取；按发射 06-16 18:37、着陆 06-29 10:03 推算为 12 天 15 小时 26 分，「约13天」属官方约数口径。取证：直连。"
+    },
+    {
+      "mission": "sz9",
+      "key": "crew",
+      "displayed": "景海鹏、刘旺、刘洋",
+      "status": "confirmed",
+      "evidence_url": "https://www.cmse.gov.cn/ztbd/xwfbh/201206/t20120615_43187.html",
+      "evidence_text": "飞船，飞行乘组由男航天员景海鹏、刘旺和女航天员刘洋组成，景海鹏担任指令长，今天下午17时30分，执行此次发射任务的长征二",
+      "note": "取证：Wayback 快照 20251204202721。"
+    },
+    {
+      "mission": "sz9",
+      "key": "commander",
+      "displayed": "景海鹏",
+      "status": "confirmed",
+      "evidence_url": "https://www.cmse.gov.cn/ztbd/xwfbh/201206/t20120615_43187.html",
+      "evidence_text": "航天员景海鹏、刘旺和女航天员刘洋组成，景海鹏担任指令长，今天下午17时30分，执行此次发射任务的长征二号F遥九火箭将开始",
+      "note": "取证：Wayback 快照 20251204202721。"
+    },
+    {
+      "mission": "sz9",
+      "key": "headline",
+      "displayed": "我国首次航天员手控交会对接",
+      "status": "source_unreachable",
+      "evidence_url": "https://world.huanqiu.com/hot/2012-06/2848057.html",
+      "evidence_text": "宫一号目标飞行器交会对接，我国首次航天员手控交会对接取得圆满成功。航天员手控交会对接在阳照区进行，神舟九号飞船采取倒飞姿",
+      "note": "唯一出处 S6（cmse 2012-06-24）直连不通、Wayback 无可用快照。旁证：环球网转载人民日报稿含「我国首次航天员手控交会对接取得圆满成功」原句（evidence 即此旁证，非原出处）。取证：直连。"
+    },
+    {
+      "mission": "sz9",
+      "key": "story",
+      "displayed": "景海鹏形容手控交会对接如同百米穿针，刘旺为此在地面训练了约1500次",
+      "status": "source_unreachable",
+      "evidence_url": "https://news.sina.com.cn/c/2012-06-25/075324650326.shtml",
+      "evidence_text": "，执行任务没有压力。他说，这种信心得益于他在地面上模拟训练了1500次以上。解读：载人航天工程航天员系统总指挥陈善广解释",
+      "note": "出处 S3（cmse 见面会实录）、S8（国家航天局）均打不开、无快照。旁证（evidence 即此旁证，非原出处）：新浪转载稿只有「1500次以上」，与「约1500次」口径不同；「百米穿针」未在任何已打开页面找到，待确认。取证：直连。"
+    },
+    {
+      "mission": "sz10",
+      "key": "launch_bjt",
+      "displayed": "2013-06-11 17:38",
+      "status": "confirmed",
+      "evidence_url": "https://www.cmse.gov.cn/fxrw/index_3.html",
+      "evidence_text": "二次飞行任务。发射时间:2013年6月11日17时38分运载火箭:长征二号F遥十火箭发射地点:酒泉卫星发射中心任务概况:",
+      "note": "S1 为 cmse 列表页（Wayback 2025-12-06 快照），时刻在页面脚本模板文本中；S6 打不开。取证：Wayback 快照 20251206014603，正文在页面脚本中，按原始 HTML 读取。"
+    },
+    {
+      "mission": "sz10",
+      "key": "landing_bjt",
+      "displayed": "2013-06-26 08:07",
+      "status": "confirmed",
+      "evidence_url": "https://www.cnsa.gov.cn/n6758823/n6758838/c6770868/content.html",
+      "evidence_text": "完成任务平安返回新华社记者王建民摄6月26日8时07分，神舟十号飞船成功降落于内蒙古四子王旗主着陆场预定区域。航天员聂海",
+      "note": "S6 打不开，S8 已核。取证：Wayback 快照 20251211190342。"
+    },
+    {
+      "mission": "sz10",
+      "key": "duration",
+      "displayed": "15天",
+      "status": "confirmed",
+      "evidence_url": "https://www.cmse.gov.cn/art/2018/3/28/art_1821_32403.html",
+      "evidence_text": "。都说天上1天，地上1年，太空摄像师张晓光真的用15年的努力换来了15天的飞行。在天宫一号里，通过摄像机、照相机、写日记",
+      "note": "本条自己引用的 S2 只有发射前计划口径「本次任务飞船计划在轨飞行15天」，任务后口径的 S7 打不开；同任务出处 S10（cmse，sz10.crew 引用）有完成后表述「用15年的努力换来了15天的飞行」，与推算 14 天 14 小时 29 分相符。建议把 S10 补进本条 src。取证：Wayback 快照 20260515234150。"
+    },
+    {
+      "mission": "sz10",
+      "key": "crew",
+      "displayed": "聂海胜、张晓光、王亚平",
+      "status": "confirmed",
+      "evidence_url": "https://www.cmse.gov.cn/ztbd/xwfbh/202003/t20200320_44428.html",
+      "evidence_text": "飞船，飞行乘组由男航天员聂海胜、张晓光和女航天员王亚平组成，聂海胜担任指令长。今天下午，执行此次发射任务的长征二号F遥十",
+      "note": "取证：Wayback 快照 20251207150632。"
+    },
+    {
+      "mission": "sz10",
+      "key": "commander",
+      "displayed": "聂海胜",
+      "status": "confirmed",
+      "evidence_url": "https://www.cmse.gov.cn/ztbd/xwfbh/202003/t20200320_44428.html",
+      "evidence_text": "员聂海胜、张晓光和女航天员王亚平组成，聂海胜担任指令长。今天下午，执行此次发射任务的长征二号F遥十火箭将开始加注推进剂。",
+      "note": "取证：Wayback 快照 20251207150632。"
+    },
+    {
+      "mission": "sz10",
+      "key": "headline",
+      "displayed": "我国首次太空授课，王亚平成为首位太空教师",
+      "status": "confirmed",
+      "evidence_url": "https://www.cmse.gov.cn/xwzx/202209/t20220921_50802.html",
+      "evidence_text": "月20日，3名航天员成功开展我国首次太空授课任务，王亚平成为首位太空教师；6月23日，聂海胜手动控制飞船与天宫一号成功对",
+      "note": "取证：Wayback 快照 20260826195849。"
+    },
+    {
+      "mission": "sz10",
+      "key": "story",
+      "displayed": "张晓光1998年入选首批航天员，从神舟五号到神舟九号一直无缘太空，整整等待15年才首次飞天",
+      "status": "quote_not_found",
+      "evidence_url": "https://news.cctv.com/2018/01/30/ARTIwmdQ5Ndt4NtGyz7nJQlr180130.shtml",
+      "evidence_text": "确，张晓光的执着与拼搏令人钦佩。从“神五”到“神九”，张晓光一直无缘太空。15年的艰苦付出没有结出丰硕的果实，个中滋味也",
+      "note": "显示句是拼写改述，不是删字：S11 原文「都是1998年入选的我国首批航天员」「从“神五”到“神九”，张晓光一直无缘太空」「他坚持了15年」，S8 原文「整整等待了15年」。意思一致，但「整整等待15年才首次飞天」在任何一页都不是原句。取证：直连。"
+    },
+    {
+      "mission": "sz11",
+      "key": "launch_bjt",
+      "displayed": "2016-10-17 07:30",
+      "status": "confirmed",
+      "evidence_url": "https://www.cmse.gov.cn/art/2016/10/17/art_18_31190.html",
+      "evidence_text": "中国载人航天工程网10月17日】10月17日7时30分，搭载神舟十一号载人飞船的长征二号F遥十一运载火箭，在酒泉卫星发射",
+      "note": "取证：Wayback 快照 20210113083107。"
+    },
+    {
+      "mission": "sz11",
+      "key": "landing_date",
+      "displayed": "2016-11-18",
+      "status": "confirmed",
+      "evidence_url": "https://www.xinhuanet.com/politics/2016-11/18/c_129369527.htm",
+      "evidence_text": "室飞行任务总指挥部获悉，北京时间11月18日13时59分，神舟十一号飞船返回舱在内蒙古中部预定区域成功着陆，执行飞行任务",
+      "note": "着陆时刻 13:59 / 14:03 两说冲突，页面只显示日期 2016-11-18，两说日期一致。取证：直连。"
+    },
+    {
+      "mission": "sz11",
+      "key": "duration",
+      "displayed": "33天",
+      "status": "confirmed",
+      "evidence_url": "https://www.cmse.gov.cn/xwzx/202310/t20231015_54387.html",
+      "evidence_text": "和比自己小一轮的陈冬携手飞天，两名航天员顺利完成33天中期驻留，开展了大量科学实验，跑完了工程“第二步”中载人飞行任务的",
+      "note": "S10 原文「两名航天员顺利完成33天中期驻留」，S11 也写「太空33天的中期驻留」；33 天是整次飞行时长（推算 32 天 6 小时 29 分，官方按天数计 33 天），与卡片「飞行」口径一致。S7 页面无「33天」，S9 打不开。取证：Wayback 快照 20240604095703。"
+    },
+    {
+      "mission": "sz11",
+      "key": "crew",
+      "displayed": "景海鹏、陈冬",
+      "status": "confirmed",
+      "evidence_url": "https://www.cmse.gov.cn/ztbd/xwfbh/201610/t20161016_43211.html",
+      "evidence_text": "人飞船，飞行乘组由航天员景海鹏和陈冬组成，景海鹏担任指令长。航天员景海鹏参加过神舟七号、神舟九号载人飞行任务，航天员陈冬",
+      "note": "取证：Wayback 快照 20251130232711。"
+    },
+    {
+      "mission": "sz11",
+      "key": "commander",
+      "displayed": "景海鹏",
+      "status": "confirmed",
+      "evidence_url": "https://www.cmse.gov.cn/ztbd/xwfbh/201610/t20161016_43211.html",
+      "evidence_text": "船，飞行乘组由航天员景海鹏和陈冬组成，景海鹏担任指令长。航天员景海鹏参加过神舟七号、神舟九号载人飞行任务，航天员陈冬是首",
+      "note": "取证：Wayback 快照 20251130232711。"
+    },
+    {
+      "mission": "sz11",
+      "key": "headline",
+      "displayed": "首次实现了我国航天员中期在轨驻留",
+      "status": "confirmed",
+      "evidence_url": "https://www.cmse.gov.cn/xwzx/202209/t20220921_50802.html",
+      "evidence_text": "的任务目标，首次实现了我国航天员中期在轨驻留，开展了一批体现国际科学前沿和高新技术发展方向的空间科学与应用任务。2017",
+      "note": "取证：Wayback 快照 20260826195849。"
+    },
+    {
+      "mission": "sz11",
+      "key": "story",
+      "displayed": "在轨做太空跑台束缚系统验证试验时，数次操作都失败；景海鹏没有放弃，与陈冬反复琢磨，终于实现在太空中奔跑",
+      "status": "quote_not_found",
+      "evidence_url": "https://www.news.cn/tech/2023-05/30/c_1129655041.htm",
+      "evidence_text": "。在进行太空跑台束缚系统验证试验时，数次操作都宣告失败。但景海鹏没有轻言放弃，和陈冬反复琢磨、认真体会，经过多次尝试，终",
+      "note": "改写不是删字：原文「在进行太空跑台束缚系统验证试验时，数次操作都宣告失败。但景海鹏没有轻言放弃，和陈冬反复琢磨、认真体会，经过多次尝试，终于实现了在太空中奔跑」；显示句把「在进行」换成「在轨做」、「和」换成「与」。意思一致。取证：直连。"
+    },
+    {
+      "mission": "sz12",
+      "key": "launch_bjt",
+      "displayed": "2021-06-17 09:22",
+      "status": "confirmed",
+      "evidence_url": "https://www.cmse.gov.cn/xwzx/yzjz/202106/t20210616_48135.html",
+      "evidence_text": "][小][打印]北京时间2021年6月17日9时22分，搭载神舟十二号载人飞船的长征二号F遥十二运载火箭，在酒泉卫星发射",
+      "note": "取证：Wayback 快照 20261030114417。"
+    },
+    {
+      "mission": "sz12",
+      "key": "landing_bjt",
+      "displayed": "2021-09-17 13:34",
+      "status": "confirmed",
+      "evidence_url": "https://www.cmse.gov.cn/xwzx/yzjz/202109/t20210917_48699.html",
+      "evidence_text": "][小][打印]北京时间2021年9月17日13时34分，神舟十二号载人飞船返回舱在东风着陆场成功着陆，执行飞行任务的航",
+      "note": "取证：Wayback 快照 20250414123722。"
+    },
+    {
+      "mission": "sz12",
+      "key": "duration",
+      "displayed": "90天",
+      "status": "mismatch",
+      "evidence_url": "https://www.cmse.gov.cn/xwzx/yzjz/202109/t20210916_48690.html",
+      "evidence_text": "至目前，神舟十二号航天员乘组已在空间站组合体工作生活了90天，刷新了中国航天员单次飞行任务太空驻留时间的纪录。分离前，航",
+      "note": "卡片「飞行」栏显示「90天」。S7 原文是「已在空间站组合体工作生活了90天」（2021-09-16 分离时），说的是驻站时长；S9、S10 只说「为期3个月的驻留」。按已核验的发射 2021-06-17 09:22、着陆 09-17 13:34 推算，飞行 92 天 4 小时 12 分。「飞行 90天」把驻站时长写成了飞行时长。取证：Wayback 快照 20260613090812。"
+    },
+    {
+      "mission": "sz12",
+      "key": "crew",
+      "displayed": "聂海胜、刘伯明、汤洪波",
+      "status": "confirmed",
+      "evidence_url": "https://www.cnsa.gov.cn/n6758823/n6758838/c6812146/content.html",
+      "evidence_text": "分发射，飞行乘组由航天员聂海胜、刘伯明和汤洪波三人组成。这是中国载人航天工程办公室主任助理季启明16日上午在酒泉卫星发射",
+      "note": "S11 打不开，其余出处已核。取证：Wayback 快照 20260421104310。"
+    },
+    {
+      "mission": "sz12",
+      "key": "commander",
+      "displayed": "聂海胜",
+      "status": "confirmed",
+      "evidence_url": "https://www.cnsa.gov.cn/n6758823/n6758838/c6812146/content.html",
+      "evidence_text": "航天员聂海胜、刘伯明和汤洪波三人组成，聂海胜担任指令长，备份航天员为翟志刚、王亚平、叶光富。航天员聂海胜参加过神舟六号、",
+      "note": "取证：Wayback 快照 20260421104310。"
+    },
+    {
+      "mission": "sz12",
+      "key": "headline",
+      "displayed": "中国人首次进入自己的空间站",
+      "status": "confirmed",
+      "evidence_url": "https://cpc.people.com.cn/n1/2021/0618/c64387-32133712.html",
+      "evidence_text": "先后进入天和核心舱，标志着中国人首次进入自己的空间站。后续，航天员乘组将按计划开展相关工作，完成为期3个月的在轨驻留，开",
+      "note": "删去「标志着」，意思未变。取证：直连。"
+    },
+    {
+      "mission": "sz12",
+      "key": "story",
+      "displayed": "东风着陆场由备份场改为主场后首次执行航天员搜救：着陆区地处巴丹吉林沙漠和戈壁带，有戈壁、沙漠、山地等地形",
+      "status": "quote_not_found",
+      "evidence_url": "https://www.news.cn/2021-09/17/c_1127874382.htm",
+      "evidence_text": "舱搜索回收任务，是东风着陆场由备份着陆场变为主场后，执行的首次航天员搜救任务。中国载人航天工程着陆场系统副总设计师卞韩城",
+      "note": "改写不是删字：原文「是东风着陆场由备份着陆场变为主场后，执行的首次航天员搜救任务」「东风着陆场位于酒泉卫星发射中心东部，地处巴丹吉林沙漠和戈壁带」；显示句改成「由备份场改为主场后首次执行航天员搜救」「着陆区地处」。意思一致。取证：直连。"
+    },
+    {
+      "mission": "sz13",
+      "key": "launch_bjt",
+      "displayed": "2021-10-16 00:23",
+      "status": "confirmed",
+      "evidence_url": "https://www.cmse.gov.cn/xwzx/zhxw/202110/t20211016_48891.html",
+      "evidence_text": "[小][打印]北京时间2021年10月16日0时23分，搭载神舟十三号载人飞船的长征二号F遥十三运载火箭，在酒泉卫星发射",
+      "note": "取证：Wayback 快照 20260116070646。"
+    },
+    {
+      "mission": "sz13",
+      "key": "landing_bjt",
+      "displayed": "2022-04-16 09:56",
+      "status": "confirmed",
+      "evidence_url": "https://www.news.cn/2022-04/16/c_1128565870.htm",
+      "evidence_text": "工程办公室消息，北京时间2022年4月16日9时56分，神舟十三号载人飞船返回舱在东风着陆场成功着陆。现场医监医保人员确",
+      "note": "取证：直连。"
+    },
+    {
+      "mission": "sz13",
+      "key": "duration",
+      "displayed": "183天",
+      "status": "confirmed",
+      "evidence_url": "https://www.xinhuanet.com/2022-04/18/c_1128570747.htm",
+      "evidence_text": "对接。●刷新在轨飞行纪录神舟十三号乘组共在轨飞行183天，创造了中国航天员连续在轨飞行时间的最长纪录。王亚平成为中国航天",
+      "note": "取证：直连。"
+    },
+    {
+      "mission": "sz13",
+      "key": "crew",
+      "displayed": "翟志刚、王亚平、叶光富",
+      "status": "confirmed",
+      "evidence_url": "https://www.cmse.gov.cn/xwzx/zhxw/202110/t20211014_48856.html",
+      "evidence_text": "飞行乘组由航天员翟志刚、王亚平和叶光富组成，翟志刚担任指令长。航天员翟志刚是中国首位出舱航天员，航天员王亚平执行过神舟十",
+      "note": "取证：Wayback 快照 20250313160205。"
+    },
+    {
+      "mission": "sz13",
+      "key": "commander",
+      "displayed": "翟志刚",
+      "status": "confirmed",
+      "evidence_url": "https://www.cmse.gov.cn/xwzx/zhxw/202110/t20211014_48856.html",
+      "evidence_text": "组由航天员翟志刚、王亚平和叶光富组成，翟志刚担任指令长。航天员翟志刚是中国首位出舱航天员，航天员王亚平执行过神舟十号载人",
+      "note": "取证：Wayback 快照 20250313160205。"
+    },
+    {
+      "mission": "sz13",
+      "key": "headline",
+      "displayed": "创造了中国航天员连续在轨飞行时间的最长纪录",
+      "status": "confirmed",
+      "evidence_url": "https://www.xinhuanet.com/2022-04/18/c_1128570747.htm",
+      "evidence_text": "在轨飞行183天，创造了中国航天员连续在轨飞行时间的最长纪录。王亚平成为中国航天员中在轨飞行累计时长最久的一位。神舟十三",
+      "note": "取证：直连。"
+    },
+    {
+      "mission": "sz13",
+      "key": "story",
+      "displayed": "径向交会对接比轴向更难：没有稳定的中途停泊点，飞船要由平飞转竖飞，对敏感器要求更高",
+      "status": "quote_not_found",
+      "evidence_url": "https://www.news.cn/politics/2021-10/18/c_1127967373.htm",
+      "evidence_text": "轨道。而径向交会没有稳定的中途停泊点，需要持续对飞船的姿态和轨道进行控制，推进剂消耗大，故障处置难。其次，姿态和相对位置",
+      "note": "改写不是删字：原文「径向交会没有稳定的中途停泊点」「飞船需由平飞转竖飞，大范围的姿态机动，对“眼睛”提出了更高要求」（同文以「眼睛」比喻敏感器）。显示句「对敏感器要求更高」是转述，意思一致。取证：直连。"
+    },
+    {
+      "mission": "sz14",
+      "key": "launch_bjt",
+      "displayed": "2022-06-05 10:44",
+      "status": "confirmed",
+      "evidence_url": "https://www.gov.cn/xinwen/2022-06/05/content_5694017.htm",
+      "evidence_text": "天工程办公室消息，北京时间2022年6月5日10时44分，搭载神舟十四号载人飞船的长征二号F遥十四运载火箭在酒泉卫星发射",
+      "note": "取证：Wayback 快照 20241225185422。"
+    },
+    {
+      "mission": "sz14",
+      "key": "landing_bjt",
+      "displayed": "2022-12-04 20:09",
+      "status": "confirmed",
+      "evidence_url": "https://www.cmse.gov.cn/xwzx/202212/t20221204_51788.html",
+      "evidence_text": "][小][打印]北京时间2022年12月4日20时09分，神舟十四号载人飞船返回舱在东风着陆场成功着陆，现场医监医保人员",
+      "note": "取证：Wayback 快照 20230202150506。"
+    },
+    {
+      "mission": "sz14",
+      "key": "duration",
+      "displayed": "183天",
+      "status": "confirmed",
+      "evidence_url": "https://www.news.cn/tech/2022-12/05/c_1129183368.htm",
+      "evidence_text": "舟载人飞船来访。细数神舟十四号乘组在轨工作生活的183天，如果用一个关键词来概括，那一定是“首次”。神舟十四号载人飞行任",
+      "note": "取证：直连。"
+    },
+    {
+      "mission": "sz14",
+      "key": "crew",
+      "displayed": "陈冬、刘洋、蔡旭哲",
+      "status": "confirmed",
+      "evidence_url": "https://www.cmse.gov.cn/xwzx/202206/t20220604_49962.html",
+      "evidence_text": "船，飞行乘组由航天员陈冬、刘洋和蔡旭哲组成，陈冬担任指令长，他们全部为第二批航天员。其中，陈冬参加过神舟十一号载人飞行任",
+      "note": "取证：Wayback 快照 20251002223348。"
+    },
+    {
+      "mission": "sz14",
+      "key": "commander",
+      "displayed": "陈冬",
+      "status": "confirmed",
+      "evidence_url": "https://www.cmse.gov.cn/xwzx/202206/t20220604_49962.html",
+      "evidence_text": "飞行乘组由航天员陈冬、刘洋和蔡旭哲组成，陈冬担任指令长，他们全部为第二批航天员。其中，陈冬参加过神舟十一号载人飞行任务，",
+      "note": "取证：Wayback 快照 20251002223348。"
+    },
+    {
+      "mission": "sz14",
+      "key": "headline",
+      "displayed": "首次进入问天、梦天，开启中国人太空三居室时代",
+      "status": "confirmed",
+      "evidence_url": "https://www.news.cn/tech/2022-12/05/c_1129183368.htm",
+      "evidence_text": "离和2次转位任务；首次进入问天、梦天实验舱，开启中国人太空“三居室”时代；首次与另一个航天员乘组“太空会师”并进行在轨轮",
+      "note": "取证：直连。"
+    },
+    {
+      "mission": "sz14",
+      "key": "story",
+      "displayed": "两个20吨级航天器首次在轨交会对接难度大：设计师比喻为把一辆大体积房车停到一个小车位里",
+      "status": "confirmed",
+      "evidence_url": "https://www.news.cn/tech/2022-12/05/c_1129183368.htm",
+      "evidence_text": "开小卡车；而到了问天实验舱与核心舱对接，就如同要把一辆大体积房车停到一个小车位里。”航天科技集团五院问天实验舱GNC分系",
+      "note": "「：」前为主题标签；引号内比喻为原句。取证：直连。"
+    },
+    {
+      "mission": "sz15",
+      "key": "launch_bjt",
+      "displayed": "2022-11-29 23:08",
+      "status": "confirmed",
+      "evidence_url": "https://www.cmse.gov.cn/xwzx/202211/t20221129_51683.html",
+      "evidence_text": "[小][打印]北京时间2022年11月29日23时08分，搭载神舟十五号载人飞船的长征二号F遥十五运载火箭在酒泉卫星发射",
+      "note": "取证：Wayback 快照 20250807055600。"
+    },
+    {
+      "mission": "sz15",
+      "key": "landing_bjt",
+      "displayed": "2023-06-04 06:33",
+      "status": "confirmed",
+      "evidence_url": "https://www.cmse.gov.cn/xwzx/202306/t20230604_53686.html",
+      "evidence_text": "中][小][打印]北京时间2023年6月4日6时33分，神舟十五号载人飞船返回舱在东风着陆场成功着陆，现场医监医保人员确",
+      "note": "取证：Wayback 快照 20231002172009。"
+    },
+    {
+      "mission": "sz15",
+      "key": "duration",
+      "displayed": "186天",
+      "status": "confirmed",
+      "evidence_url": "https://www.news.cn/2023-06/03/c_1129667808.htm",
+      "evidence_text": "号载人飞船返回舱将择机再入返回，在中国空间站出差186天的航天员费俊龙、邓清明、张陆即将踏上回家之路。（记者李国利、黎云",
+      "note": "取证：直连。"
+    },
+    {
+      "mission": "sz15",
+      "key": "crew",
+      "displayed": "费俊龙、邓清明、张陆",
+      "status": "confirmed",
+      "evidence_url": "https://www.cmse.gov.cn/xwzx/202211/t20221129_51628.html",
+      "evidence_text": "人飞船，飞行乘组由航天员费俊龙、邓清明和张陆组成，费俊龙担任指令长。航天员费俊龙参加过神舟六号载人飞行任务，航天员邓清明",
+      "note": "取证：Wayback 快照 20260411115750。"
+    },
+    {
+      "mission": "sz15",
+      "key": "commander",
+      "displayed": "费俊龙",
+      "status": "confirmed",
+      "evidence_url": "https://www.cmse.gov.cn/xwzx/202211/t20221129_51628.html",
+      "evidence_text": "乘组由航天员费俊龙、邓清明和张陆组成，费俊龙担任指令长。航天员费俊龙参加过神舟六号载人飞行任务，航天员邓清明、张陆都是首",
+      "note": "取证：Wayback 快照 20260411115750。"
+    },
+    {
+      "mission": "sz15",
+      "key": "headline",
+      "displayed": "实现航天员乘组首次在轨轮换",
+      "status": "confirmed",
+      "evidence_url": "https://www.cmse.gov.cn/xwzx/202211/t20221129_51628.html",
+      "evidence_text": "证空间站支持乘组轮换能力，实现航天员乘组首次在轨轮换；开展空间站舱内外设备及空间应用任务相关设施设备的安装与调试，进行空",
+      "note": "取证：Wayback 快照 20260411115750。"
+    },
+    {
+      "mission": "sz15",
+      "key": "story",
+      "displayed": "邓清明1998年1月入选我国首批航天员，此前多次作为备份，首次以主份身份亮相前整整等了24年10个月",
+      "status": "quote_not_found",
+      "evidence_url": "https://www.cmse.gov.cn/fxrw/sz15/mtjj/202212/t20221208_51878.html",
+      "evidence_text": "次是他成为航天员后首次以主份的身份在这里亮相。为了这一刻，他整整等了24年10个月。而当年并肩进入航天员大队的我国首批1",
+      "note": "拼写改述不是删字：S9 原文分散为「1998年1月5日，邓清明成为航天员大队其中一员」「按照综合评价排名确定主备份人选」「首次以主份的身份在这里亮相。为了这一刻，他整整等了24年10个月」。意思一致。S16 为视频页无正文，S17 只有「准备了将近25年」。取证：Wayback 快照 20260123164202。"
+    },
+    {
+      "mission": "sz16",
+      "key": "launch_bjt",
+      "displayed": "2023-05-30 09:31",
+      "status": "confirmed",
+      "evidence_url": "https://www.cmse.gov.cn/xwzx/202305/t20230530_53647.html",
+      "evidence_text": "][小][打印]北京时间2023年5月30日9时31分，搭载神舟十六号载人飞船的长征二号F遥十六运载火箭在酒泉卫星发射中",
+      "note": "取证：Wayback 快照 20250807055848。"
+    },
+    {
+      "mission": "sz16",
+      "key": "landing_bjt",
+      "displayed": "2023-10-31 08:11",
+      "status": "confirmed",
+      "evidence_url": "https://www.cmse.gov.cn/xwzx/202310/t20231031_54549.html",
+      "evidence_text": "[小][打印]北京时间2023年10月31日8时11分，神舟十六号载人飞船返回舱在东风着陆场成功着陆，现场医监医保人员确",
+      "note": "取证：Wayback 快照 20250222192704。"
+    },
+    {
+      "mission": "sz16",
+      "key": "duration",
+      "displayed": "154天",
+      "status": "confirmed",
+      "evidence_url": "https://www.cmse.gov.cn/xwzx/202310/t20231031_54549.html",
+      "evidence_text": "阶段载人飞行任务的航天员乘组，3名航天员在轨驻留154天，期间进行了1次出舱活动和中国空间站第四次太空授课活动，配合完成",
+      "note": "取证：Wayback 快照 20250222192704。"
+    },
+    {
+      "mission": "sz16",
+      "key": "crew",
+      "displayed": "景海鹏、朱杨柱、桂海潮",
+      "status": "confirmed",
+      "evidence_url": "https://www.news.cn/2023-05/29/c_1129653132.htm",
+      "evidence_text": "究决定，神舟十六号航天员乘组由指令长景海鹏、航天飞行工程师朱杨柱、载荷专家桂海潮3名航天员组成。据中国载人航天工程办公室",
+      "note": "取证：直连。"
+    },
+    {
+      "mission": "sz16",
+      "key": "commander",
+      "displayed": "景海鹏",
+      "status": "confirmed",
+      "evidence_url": "https://www.news.cn/2023-05/29/c_1129653132.htm",
+      "evidence_text": "飞行任务总指挥部研究决定，神舟十六号航天员乘组由指令长景海鹏、航天飞行工程师朱杨柱、载荷专家桂海潮3名航天员组成。据中国",
+      "note": "取证：直连。"
+    },
+    {
+      "mission": "sz16",
+      "key": "headline",
+      "displayed": "航天飞行工程师和载荷专家的首次飞行",
+      "status": "confirmed",
+      "evidence_url": "https://www.cmse.gov.cn/xwzx/202305/t20230529_53634.html",
+      "evidence_text": "行飞行任务，也是航天飞行工程师和载荷专家的首次飞行；三是“多”，航天员景海鹏是第四次执行飞行任务，将成为中国目前为止“飞",
+      "note": "取证：Wayback 快照 20260613083359。"
+    },
+    {
+      "mission": "sz16",
+      "key": "story",
+      "displayed": "载荷专家桂海潮选拔时离心机过载标准为6G，入队后训练标准要达到8G，第一次训练表现不佳",
+      "status": "quote_not_found",
+      "evidence_url": "https://www.news.cn/politics/2023-05/30/c_1129655041.htm",
+      "evidence_text": "心机训练中，航天飞行工程师和载荷专家选拔标准是6G的过载，但入队后所有人的训练标准都要达到8G。第一次训练，桂海潮感觉胸",
+      "note": "改写不是删字：原文「航天飞行工程师和载荷专家选拔标准是6G的过载，但入队后所有人的训练标准都要达到8G。第一次训练……他对自己的表现极不满意」。「第一次训练表现不佳」是对「极不满意」的转述，意思基本一致。取证：直连。"
+    },
+    {
+      "mission": "sz17",
+      "key": "launch_bjt",
+      "displayed": "2023-10-26 11:14",
+      "status": "confirmed",
+      "evidence_url": "https://www.news.cn/politics/2023-10/26/c_1129939415.htm",
+      "evidence_text": "日电（记者李国利、黄一宸、刘艺）10月26日11时14分，搭载神舟十七号载人飞船的长征二号F遥十七运载火箭在酒泉卫星发射",
+      "note": "取证：直连。"
+    },
+    {
+      "mission": "sz17",
+      "key": "landing_bjt",
+      "displayed": "2024-04-30 17:46",
+      "status": "confirmed",
+      "evidence_url": "https://www.cmse.gov.cn/xwzx/202404/t20240430_55402.html",
+      "evidence_text": "][小][打印]北京时间2024年4月30日17时46分，神舟十七号载人飞船返回舱在东风着陆场成功着陆，现场医监医保人员",
+      "note": "取证：Wayback 快照 20250502205721。"
+    },
+    {
+      "mission": "sz17",
+      "key": "duration",
+      "displayed": "在轨飞行187天",
+      "status": "confirmed",
+      "evidence_url": "https://www.cmse.gov.cn/xwzx/202404/t20240430_55402.html",
+      "evidence_text": "后与天和核心舱对接形成组合体。3名航天员在轨飞行187天，期间进行了2次出舱活动，配合完成空间站多次货物出舱任务，先后开",
+      "note": "取证：Wayback 快照 20250502205721。"
+    },
+    {
+      "mission": "sz17",
+      "key": "crew",
+      "displayed": "汤洪波、唐胜杰、江新林",
+      "status": "confirmed",
+      "evidence_url": "https://www.news.cn/politics/2023-10/25/c_1129936569.htm",
+      "evidence_text": "人飞行任务的航天员乘组由汤洪波、唐胜杰、江新林3名航天员组成，汤洪波担任指令长。这是神舟十七号航天员汤洪波（中）、唐胜杰",
+      "note": "S4 打不开，其余出处已核。取证：直连。"
+    },
+    {
+      "mission": "sz17",
+      "key": "commander",
+      "displayed": "汤洪波",
+      "status": "confirmed",
+      "evidence_url": "https://www.news.cn/politics/2023-10/25/c_1129936569.htm",
+      "evidence_text": "汤洪波、唐胜杰、江新林3名航天员组成，汤洪波担任指令长。这是神舟十七号航天员汤洪波（中）、唐胜杰（右）、江新林。新华社发",
+      "note": "取证：直连。"
+    },
+    {
+      "mission": "sz17",
+      "key": "headline",
+      "displayed": "我国航天员首次完成在轨航天器舱外设施维修任务",
+      "status": "confirmed",
+      "evidence_url": "https://www.news.cn/politics/20240501/3b6fe551af424d97a4116dd865db2725/c.html",
+      "evidence_text": "常。这是我国航天员首次完成在轨航天器舱外设施的维修任务。出舱活动期间，航天员还对空间站舱体状态进行了巡检。2024年3月",
+      "note": "删去「这是」「的」，意思未变。取证：直连。"
+    },
+    {
+      "mission": "sz17",
+      "key": "story",
+      "displayed": "天和核心舱太阳翼电缆因空间碎片撞击，导致部分供电能力损失",
+      "status": "confirmed",
+      "evidence_url": "https://www.cmse.gov.cn/xwzx/202404/t20240424_55329.html",
+      "evidence_text": "空间站天和核心舱太阳翼电缆因空间碎片撞击，导致部分供电能力损失。我们迅即组织制定了出舱维修方案，研制并由神舟十七号载人飞",
+      "note": "取证：Wayback 快照 20251130221552。"
+    },
+    {
+      "mission": "sz18",
+      "key": "launch_bjt",
+      "displayed": "2024-04-25 20:59",
+      "status": "confirmed",
+      "evidence_url": "https://www.news.cn/politics/20240425/674bf3aeece94d50934f3d5bf9a99f93/c.html",
+      "evidence_text": "来源：新华网新华社酒泉4月25日电4月25日20时59分，搭载神舟十八号载人飞船的长征二号F遥十八运载火箭在酒泉卫星发射",
+      "note": "取证：直连。"
+    },
+    {
+      "mission": "sz18",
+      "key": "landing_bjt",
+      "displayed": "2024-11-04 01:24",
+      "status": "confirmed",
+      "evidence_url": "https://cpc.people.com.cn/n1/2024/1104/c64387-40353157.html",
+      "evidence_text": "11月4日电（记者刘诗瑶、陆东）11月4日01时24分，神舟十八号载人飞船返回舱在东风着陆场成功着陆，现场医监医保人员确",
+      "note": "取证：直连。"
+    },
+    {
+      "mission": "sz18",
+      "key": "duration",
+      "displayed": "在轨驻留192天",
+      "status": "confirmed",
+      "evidence_url": "https://cpc.people.com.cn/n1/2024/1104/c64387-40353157.html",
+      "evidence_text": "后与天和核心舱对接形成组合体。3名航天员在轨驻留192天，其间进行了2次出舱活动，刷新了中国航天员单次出舱活动时间纪录，",
+      "note": "取证：直连。"
+    },
+    {
+      "mission": "sz18",
+      "key": "crew",
+      "displayed": "叶光富、李聪、李广苏",
+      "status": "confirmed",
+      "evidence_url": "https://www.cmse.gov.cn/xwzx/202404/t20240424_55329.html",
+      "evidence_text": "，飞行乘组由航天员叶光富、李聪、李广苏组成，叶光富担任指令长。航天员叶光富执行过神舟十三号载人飞行任务，李聪和李广苏均为",
+      "note": "取证：Wayback 快照 20251130221552。"
+    },
+    {
+      "mission": "sz18",
+      "key": "commander",
+      "displayed": "叶光富",
+      "status": "confirmed",
+      "evidence_url": "https://www.cmse.gov.cn/xwzx/202404/t20240424_55329.html",
+      "evidence_text": "乘组由航天员叶光富、李聪、李广苏组成，叶光富担任指令长。航天员叶光富执行过神舟十三号载人飞行任务，李聪和李广苏均为我国第",
+      "note": "取证：Wayback 快照 20251130221552。"
+    },
+    {
+      "mission": "sz18",
+      "key": "headline",
+      "displayed": "将实施国内首次在轨水生生态研究项目",
+      "status": "confirmed",
+      "evidence_url": "https://www.cmse.gov.cn/xwzx/202404/t20240424_55329.html",
+      "evidence_text": "相关样品，将实施国内首次在轨水生生态研究项目，以斑马鱼和金鱼藻为研究对象，在轨建立稳定运行的空间自循环水生生态系统，实现",
+      "note": "原句在 S2（2024-04-24 发布会，任务前）中，删字准确；但「将实施」是发射前时态，任务已完成。完成后官方表述见 REPORT（cmse 2025-05-28「为期43天的实验」，新华社/科技日报「实际完成了44天」），是否改时态列入开放决策。取证：Wayback 快照 20251130221552。"
+    },
+    {
+      "mission": "sz18",
+      "key": "story",
+      "displayed": "应对空间碎片威胁：梳理空间站舱外易受空间碎片撞击损伤的薄弱环节，研制上行防护装置进行加固",
+      "status": "confirmed",
+      "evidence_url": "https://www.cmse.gov.cn/xwzx/202404/t20240424_55329.html",
+      "evidence_text": "一步梳理空间站舱外易受空间碎片撞击损伤的薄弱环节，研制上行防护装置进行加固，本次神舟十八号航天员乘组将开始执行此类任务；",
+      "note": "「：」前为主题标签，其后为删字所得。取证：Wayback 快照 20251130221552。"
+    },
+    {
+      "mission": "sz19",
+      "key": "launch_bjt",
+      "displayed": "2024-10-30 04:27",
+      "status": "confirmed",
+      "evidence_url": "https://www.news.cn/tech/20241030/4561c0a6a9304f03b4c13c3c2435c1d3/c.html",
+      "evidence_text": "浩瀚太空首次迎来中国“90后”访客。当日凌晨4时27分，搭载神舟十九号载人飞船的长征二号F遥十九运载火箭在酒泉卫星发射中",
+      "note": "取证：直连。"
+    },
+    {
+      "mission": "sz19",
+      "key": "landing_bjt",
+      "displayed": "2025-04-30 13:08",
+      "status": "confirmed",
+      "evidence_url": "https://www.cmse.gov.cn/xwzx/202504/t20250430_56591.html",
+      "evidence_text": "][小][打印]北京时间2025年4月30日13时08分，神舟十九号载人飞船返回舱在东风着陆场成功着陆，现场医监医保人员",
+      "note": "取证：Wayback 快照 20260116064820。"
+    },
+    {
+      "mission": "sz19",
+      "key": "duration",
+      "displayed": "在轨驻留183天",
+      "status": "confirmed",
+      "evidence_url": "https://www.cmse.gov.cn/xwzx/202504/t20250430_56591.html",
+      "evidence_text": "后与天和核心舱对接形成组合体。3名航天员在轨驻留183天，期间进行了3次出舱活动，完成空间站空间碎片防护装置安装、多次货",
+      "note": "取证：Wayback 快照 20260116064820。"
+    },
+    {
+      "mission": "sz19",
+      "key": "crew",
+      "displayed": "蔡旭哲、宋令东、王浩泽",
+      "status": "confirmed",
+      "evidence_url": "https://www.news.cn/politics/20241029/10620d74fe1648e486b585057472538c/c.html",
+      "evidence_text": "人飞行任务的航天员乘组由蔡旭哲、宋令东、王浩泽3名航天员组成，蔡旭哲担任指令长。这是神舟十九号航天员蔡旭哲（中）、宋令东",
+      "note": "取证：直连。"
+    },
+    {
+      "mission": "sz19",
+      "key": "headline",
+      "displayed": "浩瀚太空首次迎来中国90后访客",
+      "status": "confirmed",
+      "evidence_url": "https://www.news.cn/tech/20241030/4561c0a6a9304f03b4c13c3c2435c1d3/c.html",
+      "evidence_text": "成功，浩瀚太空首次迎来中国“90后”访客。当日凌晨4时27分，搭载神舟十九号载人飞船的长征二号F遥十九运载火箭在酒泉卫星",
+      "note": "删去引号，意思未变。取证：直连。"
+    },
+    {
+      "mission": "sz19",
+      "key": "story",
+      "displayed": "因近日东风着陆场气象条件不满足任务要求，原计划4月29日实施的返回任务推迟进行",
+      "status": "confirmed",
+      "evidence_url": "https://www.cmse.gov.cn/xwzx/202504/t20250429_56583.html",
+      "evidence_text": "[打印]因近日东风着陆场气象条件不满足任务要求，为确保航天员生命健康安全和任务圆满成功，经研究决定，原计划4月29日实施",
+      "note": "取证：Wayback 快照 20260215061136。"
+    },
+    {
+      "mission": "sz20",
+      "key": "launch_bjt",
+      "displayed": "2025-04-24 17:17",
+      "status": "confirmed",
+      "evidence_url": "https://www.cnsa.gov.cn/n6758823/n6758838/c10665126/content.html",
+      "evidence_text": "发射55载之际开启第20次神舟问天之旅。当日17时17分，搭载神舟二十号载人飞船的长征二号F遥二十运载火箭在酒泉卫星发射",
+      "note": "取证：Wayback 快照 20251108130104。"
+    },
+    {
+      "mission": "sz20",
+      "key": "landing_bjt",
+      "displayed": "2025-11-14 16:40",
+      "status": "confirmed",
+      "evidence_url": "https://www.news.cn/20251114/cef47c5a15fd47ce967fd6f82e9510ac/c.html",
+      "evidence_text": "风着陆场成功着陆。新华社发（汪江波摄）14日16时40分，神舟二十一号载人飞船返回舱在东风着陆场成功着陆。返回舱舱门打开",
+      "note": "时刻准确，但这是神舟二十号乘组搭乘神舟二十一号飞船着陆的时刻；神舟二十号飞船本身于 2026-01-19 不载人返回（cnsa c10726362，即 sz20.S14）。卡片写「返回」易被读成飞船本身返回，建议加注。取证：直连。"
+    },
+    {
+      "mission": "sz20",
+      "key": "duration",
+      "displayed": "在轨驻留时间达到204天",
+      "status": "confirmed",
+      "evidence_url": "https://www.news.cn/20251114/cef47c5a15fd47ce967fd6f82e9510ac/c.html",
+      "evidence_text": "波摄）同时，神舟二十号航天员乘组在轨驻留时间达到204天，刷新了中国航天员乘组在轨驻留时长纪录。其间，他们完成了4次出舱",
+      "note": "取证：直连。"
+    },
+    {
+      "mission": "sz20",
+      "key": "crew",
+      "displayed": "陈冬、陈中瑞、王杰",
+      "status": "confirmed",
+      "evidence_url": "https://www.news.cn/tech/20250423/af876ea9349d498db4699c405af8ae78/c.html",
+      "evidence_text": "这是神舟二十号航天员陈冬（中）、陈中瑞（右）、王杰。新华社发新华社酒泉4月23日电（记者李国利、刘艺）经空间站应用与发展",
+      "note": "取证：直连。"
+    },
+    {
+      "mission": "sz20",
+      "key": "headline",
+      "displayed": "中国航天员首次通过换乘载人飞船的方式平安归来",
+      "status": "confirmed",
+      "evidence_url": "https://www.news.cn/20251114/cef47c5a15fd47ce967fd6f82e9510ac/c.html",
+      "evidence_text": "者李志鹏摄这是中国航天员首次通过“换乘”载人飞船的方式从天外平安归来。11月14日，载着神舟二十号航天员乘组的神舟二十一",
+      "note": "原文「这是中国航天员首次通过“换乘”载人飞船的方式从天外平安归来」，删字所得，意思未变。取证：直连。"
+    },
+    {
+      "mission": "sz20",
+      "key": "story",
+      "displayed": "返回舱舷窗玻璃出现细微裂纹（最大可能是受空间碎片外部冲击导致），不满足载人安全返回的放行条件",
+      "status": "confirmed",
+      "evidence_url": "https://tv.cctv.com/2025/11/14/VIDEG1FX0fNFjt0sUhTxFzoT251114.shtml",
+      "evidence_text": "的基础上，经综合评估，神舟二十号载人飞船返回舱舷窗玻璃出现细微裂纹，最大可能是受空间碎片外部冲击导致，不满足载人安全返回",
+      "note": "取自 S13 同一句，原文逗号改为括号，其余为删字，意思未变。S12 另有「舷窗玻璃出现细微裂纹，不满足载人安全返回的放行条件」。取证：直连。"
+    },
+    {
+      "mission": "sz21",
+      "key": "launch_bjt",
+      "displayed": "2025-10-31 23:44",
+      "status": "confirmed",
+      "evidence_url": "https://www.cmse.gov.cn/fxrw/",
+      "evidence_text": "载人飞行任务发射时间:2025年10月31日23时44分发射地点:酒泉卫星发射中心任务概况:本次任务是空间站应用与发展阶",
+      "note": "取证：Wayback 快照 20260826055832。"
+    },
+    {
+      "mission": "sz21",
+      "key": "landing_bjt",
+      "displayed": "2026-05-29 20:11",
+      "status": "confirmed",
+      "evidence_url": "https://www.xinhuanet.com/20260529/d3a8ddfe2d0640f993c88290b1010336/c.html",
+      "evidence_text": "者李国利、黄一宸）29日20时11分，神舟二十一号航天员乘组搭乘神舟二十二号载人飞船在东风着陆场成功着陆，现场医监医保人",
+      "note": "时刻准确，但这是神舟二十一号乘组搭乘神舟二十二号飞船着陆的时刻；神舟二十一号飞船本身已于 2025-11-14 16:40 载神舟二十号乘组返回（同页原文）。卡片「返回」需加注。取证：直连。"
+    },
+    {
+      "mission": "sz21",
+      "key": "duration",
+      "displayed": "在轨驻留210天",
+      "status": "confirmed",
+      "evidence_url": "https://www.xinhuanet.com/20260529/d3a8ddfe2d0640f993c88290b1010336/c.html",
+      "evidence_text": "025年11月1日进驻中国空间站，3名航天员在轨驻留210天，刷新了中国航天员单个乘组在轨驻留最长纪录。任务期间，乘组进",
+      "note": "取证：直连。"
+    },
+    {
+      "mission": "sz21",
+      "key": "crew",
+      "displayed": "张陆、武飞、张洪章",
+      "status": "confirmed",
+      "evidence_url": "https://www.cmse.gov.cn/xwzx/202510/t20251030_56934.html",
+      "evidence_text": "载人飞船，飞行乘组由张陆、武飞、张洪章组成，张陆担任指令长，3名航天员分别为航天驾驶员、飞行工程师和载荷专家，涵盖了我国",
+      "note": "取证：Wayback 快照 20261112180004。"
+    },
+    {
+      "mission": "sz21",
+      "key": "commander",
+      "displayed": "张陆",
+      "status": "confirmed",
+      "evidence_url": "https://www.cmse.gov.cn/xwzx/202510/t20251030_56934.html",
+      "evidence_text": "飞船，飞行乘组由张陆、武飞、张洪章组成，张陆担任指令长，3名航天员分别为航天驾驶员、飞行工程师和载荷专家，涵盖了我国现役",
+      "note": "取证：Wayback 快照 20261112180004。"
+    },
+    {
+      "mission": "sz21",
+      "key": "headline",
+      "displayed": "创造了神舟飞船与空间站交会对接的最快纪录",
+      "status": "confirmed",
+      "evidence_url": "https://www.cmse.gov.cn/xwzx/202511/t20251101_56975.html",
+      "evidence_text": "程历时约3.5小时，创造了神舟飞船与空间站交会对接的最快纪录。按任务计划，3名航天员随后将从神舟二十一号载人飞船进入空间",
+      "note": "取证：Wayback 快照 20260307120840。"
+    },
+    {
+      "mission": "sz21",
+      "key": "story",
+      "displayed": "第一次出舱对神舟二十号返回舱舷窗进行巡检拍照，配合舷窗裂纹的应急处置",
+      "status": "quote_not_found",
+      "evidence_url": "https://www.spacechina.com/n25/n148/n272/n4793/c4681984/content.html",
+      "evidence_text": "挥人在舱外第一现场的能动作用，顺利完成了神舟二十号飞船返回舱舷窗巡检拍照、空间站空间碎片防护装置安装、温控适配器多层罩更",
+      "note": "概括不是删字：S5 原文为出舱「顺利完成了神舟二十号飞船返回舱舷窗巡检拍照、空间站空间碎片防护装置安装……等任务」；「配合舷窗裂纹的应急处置」在 S5、S11 中都没有，是根据上下文的归纳。意思与事实相符。取证：直连。"
+    },
+    {
+      "mission": "sz22",
+      "key": "launch_bjt",
+      "displayed": "2025-11-25 12:11",
+      "status": "confirmed",
+      "evidence_url": "https://paper.people.com.cn/rmrb/pc/content/202511/26/content_30116916.html",
+      "evidence_text": "载人航天工程办公室消息：北京时间11月25日12时11分，搭载神舟二十二号飞船的长征二号F遥二十二运载火箭，在酒泉卫星发",
+      "note": "取证：直连。"
+    },
+    {
+      "mission": "sz22",
+      "key": "landing_bjt",
+      "displayed": "2026-05-29 20:11",
+      "status": "confirmed",
+      "evidence_url": "https://www.xinhuanet.com/20260529/d3a8ddfe2d0640f993c88290b1010336/c.html",
+      "evidence_text": "者李国利、黄一宸）29日20时11分，神舟二十一号航天员乘组搭乘神舟二十二号载人飞船在东风着陆场成功着陆，现场医监医保人",
+      "note": "神舟二十二号飞船载神舟二十一号乘组着陆，与 sz21 卡片同一时刻。取证：直连。"
+    },
+    {
+      "mission": "sz22",
+      "key": "headline",
+      "displayed": "中国载人航天史上首次应急发射",
+      "status": "confirmed",
+      "evidence_url": "https://www.cnsa.gov.cn/n6758823/n6758838/c10726362/content.html",
+      "evidence_text": "舟二十二号飞船应急发射，中国载人航天史上首次应急发射取得圆满成功。目前，接替承担滚动备份任务的神舟二十三号飞船已运抵酒泉",
+      "note": "取证：Wayback 快照 20260119074532。"
+    },
+    {
+      "mission": "sz22",
+      "key": "story",
+      "displayed": "在20天时间里完成乘组换船返回、飞船应急发射等处置，应急发射后发射场将在短期内没有备份飞船和火箭",
+      "status": "quote_not_found",
+      "evidence_url": "https://www.news.cn/tech/20251127/26d2f836ea564c178330e8f01e27c4a4/c.html",
+      "evidence_text": "动应急预案。在20天时间里，工程全线从容应对，广大参研参试单位大力协同，稳步高效完成风险分析评估、方案论证决策、人员物资",
+      "note": "拼写改述不是删字：原文「在20天时间里，工程全线从容应对……稳步高效完成风险分析评估、方案论证决策、人员物资调动、乘组换船返回、飞船应急发射等工作」「神舟二十二号飞船发射后，发射场将在短期内没有备份飞船和火箭」。意思一致。取证：直连。"
+    },
+    {
+      "mission": "sz23",
+      "key": "launch_bjt",
+      "displayed": "2026-05-24 23:08",
+      "status": "confirmed",
+      "evidence_url": "https://www.news.cn/tech/20260524/63307752c7b64816b8a7cceea66159d2/c.html",
+      "evidence_text": "泉5月24日电（记者李国利、刘艺）5月24日23时08分，搭载神舟二十三号载人飞船的长征二号F遥二十三运载火箭在酒泉卫星",
+      "note": "取证：直连。"
+    },
+    {
+      "mission": "sz23",
+      "key": "crew",
+      "displayed": "朱杨柱、张志远、黎家盈",
+      "status": "confirmed",
+      "evidence_url": "https://www.cmse.gov.cn/xwzx/202605/t20260523_57542.html",
+      "evidence_text": "飞船，飞行乘组由朱杨柱、张志远、黎家盈组成，朱杨柱担任指令长，3名航天员分别为飞行工程师、航天驾驶员和载荷专家，涵盖了我",
+      "note": "取证：Wayback 快照 20261022201100。"
+    },
+    {
+      "mission": "sz23",
+      "key": "commander",
+      "displayed": "朱杨柱",
+      "status": "confirmed",
+      "evidence_url": "https://www.cmse.gov.cn/xwzx/202605/t20260523_57542.html",
+      "evidence_text": "柱、张志远、黎家盈组成，朱杨柱担任指令长，3名航天员分别为飞行工程师、航天驾驶员和载荷专家，涵盖了我国现役3种航天员类型",
+      "note": "取证：Wayback 快照 20261022201100。"
+    },
+    {
+      "mission": "sz23",
+      "key": "headline",
+      "displayed": "首次有一名航天员进行一年期在轨驻留",
+      "status": "not_authoritative",
+      "evidence_url": "https://www.cmse.gov.cn/xwzx/202605/t20260523_57548.html",
+      "evidence_text": "任务包含多个“首次”：首次由第三批航天员担任指令长，首次有一名航天员进行一年期在轨驻留，首次迎来来自香港的航天员、也是第",
+      "note": "原句在 cmse 见面会实录里，但出自记者提问（「我们从新闻发布会上了解到，本次任务包含多个“首次”」），不是官方陈述。官方正式表述：S1 发布会「乘组1名航天员将开展1年期在轨驻留试验」（无「首次」）；S11（2026-11-24）「任务总指挥部决定由航天员朱杨柱执行一年期在轨驻留试验任务」。朱杨柱答问称「即将突破一年期在轨驻留，这一个又一个全新的“首次”」。截至 2026-11-25 驻留仍在进行。取证：Wayback 快照 20260613091231。"
+    },
+    {
+      "mission": "sz23",
+      "key": "story",
+      "displayed": "研制提前：原计划于10月底发射……提前到了5月底……多抢出了5个月的进度",
+      "status": "confirmed",
+      "evidence_url": "https://news.cctv.com/2026/05/24/ARTIbxHjdwq1txi4igy6Bkel260524.shtml",
+      "evidence_text": "去年11月神舟二十二号飞船应急发射算起，研制团队用半年时间，多抢出了5个月的进度。中国航天科技集团何宇介绍，他们加快了神",
+      "note": "「：」前为主题标签；「……」处为删字。S6 正文在页面脚本变量中，按原始 HTML 读取。取证：直连，正文在页面脚本中，按原始 HTML 读取。"
+    },
+    {
+      "mission": "sz24",
+      "key": "commander",
+      "displayed": "汤洪波",
+      "status": "confirmed",
+      "evidence_url": "https://www.cmse.gov.cn/xwzx/202611/t20261124_57876.html",
+      "evidence_text": "罕默德·齐尚·阿里组成，汤洪波担任指令长，3名航天员分别为航天驾驶员、航天飞行工程师和载荷专家。航天员汤洪波执行过神舟十",
+      "note": "取证：Wayback 快照 20261125181218。"
+    },
+    {
+      "mission": "sz24",
+      "key": "headline",
+      "displayed": "中国空间站首次迎来外籍航天员到访",
+      "status": "confirmed",
+      "evidence_url": "https://www.cmse.gov.cn/xwzx/202611/t20261124_57876.html",
+      "evidence_text": "首次中外航天员联合飞行，也是中国空间站首次迎来外籍航天员到访。这是中巴建交75周年之际，两国合作取得的又一标志性成果，也",
+      "note": "取证：Wayback 快照 20261125181218。"
+    },
+    {
+      "mission": "sz24",
+      "key": "story",
+      "displayed": "首次中外联合飞行：为此开展了专业技能训练、乘组协同训练、语言技能培训三方面准备",
+      "status": "quote_not_found",
+      "evidence_url": "https://www.cmse.gov.cn/xwzx/202611/t20261124_57876.html",
+      "evidence_text": "合飞行任务顺利实施，重点强化了三方面的工作。一是专业技能训练。针对短期飞行任务特点，系统开展载人飞船、空间站知识和专业操",
+      "note": "概括不是删字：原文「为确保联合飞行任务顺利实施，重点强化了三方面的工作。一是专业技能训练……二是乘组协同训练……三是语言技能培训」。显示句「为此开展了……三方面准备」是转述，意思一致。取证：Wayback 快照 20261125181218。"
+    },
+    {
+      "mission": "program",
+      "key": "modules",
+      "displayed": "轨道舱、返回舱、推进舱",
+      "status": "confirmed",
+      "evidence_url": "https://www.spacechina.com/n25/n142/n353157/n353163/index.html",
+      "evidence_text": "子王旗航天着陆场。飞船由轨道舱、返回舱、推进舱和附加段组成。轨道舱是航天员生活和工作的地方。返回舱是飞船的指挥控制中心，",
+      "note": "B14 另提到部分批次有附加段，页面「三个舱段」的说法与通用构型一致。取证：直连。"
+    },
+    {
+      "mission": "program",
+      "key": "om_role",
+      "displayed": "航天员生活和工作的地方",
+      "status": "confirmed",
+      "evidence_url": "https://www.spacechina.com/n25/n142/n353157/n353163/index.html",
+      "evidence_text": "回舱、推进舱和附加段组成。轨道舱是航天员生活和工作的地方。返回舱是飞船的指挥控制中心，航天员乘坐其上天和返回地面。推进舱",
+      "note": "取证：直连。"
+    },
+    {
+      "mission": "program",
+      "key": "rc_role",
+      "displayed": "飞船的指挥控制中心，航天员乘坐它上天和返回地面",
+      "status": "confirmed",
+      "evidence_url": "https://www.spacechina.com/n25/n142/n353157/n353163/index.html",
+      "evidence_text": "作的地方。返回舱是飞船的指挥控制中心，航天员乘坐其上天和返回地面。推进舱也称动力舱，为飞船在轨飞行和返回地面提供能源和动",
+      "note": "原文「其」改作「它」，意思未变。取证：直连。"
+    },
+    {
+      "mission": "program",
+      "key": "sm_role",
+      "displayed": "也叫动力舱，为飞船在轨飞行和返回地面提供能源和动力",
+      "status": "confirmed",
+      "evidence_url": "https://www.spacechina.com/n25/n142/n353157/n353163/index.html",
+      "evidence_text": "天和返回地面。推进舱也称动力舱，为飞船在轨飞行和返回地面提供能源和动力。附加段当前用于安装专用的空间科学和技术试验设备，",
+      "note": "原文「也称」改作「也叫」，意思未变。取证：直连。"
+    },
+    {
+      "mission": "program",
+      "key": "om_sep_sequence",
+      "displayed": "两次调姿、轨返分离，在约 390 公里高度完成",
+      "status": "confirmed",
+      "evidence_url": "https://news.cctv.com/2025/04/30/ARTIedJL8psdDL6hzR4IQY5Q250430.shtml",
+      "evidence_text": "最后的冲刺阶段就开始了。在大约50分钟时间里，返回舱将从大约390公里的高度回到地面。这一路，返回舱要穿越重重难关，这期",
+      "note": "取证：直连。"
+    },
+    {
+      "mission": "program",
+      "key": "sm_fate",
+      "displayed": "约 145 公里高度与返回舱分离，穿越大气层时烧毁",
+      "status": "confirmed",
+      "evidence_url": "https://news.cctv.com/2025/04/30/ARTIedJL8psdDL6hzR4IQY5Q250430.shtml",
+      "evidence_text": "轨道惯性滑行，高度逐渐下降。在距离地面约145公里时，第二步关键动作来了——推返分离，推进舱和返回舱分离。推进舱在穿越大",
+      "note": "取证：直连。"
+    },
+    {
+      "mission": "program",
+      "key": "rc_fate",
+      "displayed": "独自返回地面",
+      "status": "confirmed",
+      "evidence_url": "https://news.cctv.com/2025/04/30/ARTIedJL8psdDL6hzR4IQY5Q250430.shtml",
+      "evidence_text": "离。推进舱在穿越大气层时被烧毁，而返回舱独自返回地面。大约在120公里高度，返回舱即将进入大气层，这时还要进行配平攻角调",
+      "note": "取证：直连。"
+    },
+    {
+      "mission": "program",
+      "key": "blackout",
+      "displayed": "约 80 至 40 公里高度，返回舱外形成等离子壳，与地面的无线电通信中断，这一阶段称为「黑障区」",
+      "status": "confirmed",
+      "evidence_url": "https://news.cctv.com/2025/04/30/ARTIedJL8psdDL6hzR4IQY5Q250430.shtml",
+      "evidence_text": "面还会形成一个等离子壳，导致地面与返回舱之间的无线电通信中断，这个阶段也被称为“黑障区”。过黑障时，返回舱速度大大降低，",
+      "note": "取证：直连。"
+    },
+    {
+      "mission": "program",
+      "key": "landing",
+      "displayed": "距地面 1 米左右，4 个着陆反推发动机同时点火，以每秒 2 米左右的速度安全着陆",
+      "status": "confirmed",
+      "evidence_url": "https://news.cctv.com/2025/04/30/ARTIedJL8psdDL6hzR4IQY5Q250430.shtml",
+      "evidence_text": "第四步着陆。距离地面1米左右时，4个着陆反推发动机会同时点火，返回舱进一步减速，最终以每秒2米左右的速度安全着陆。编辑：",
+      "note": "取证：直连。"
+    },
+    {
+      "mission": "program",
+      "key": "reentry_attitude",
+      "displayed": "约 120 公里高度进行配平攻角调整，把防热大底朝前",
+      "status": "confirmed",
+      "evidence_url": "https://news.cctv.com/2025/04/30/ARTIedJL8psdDL6hzR4IQY5Q250430.shtml",
+      "evidence_text": "高度，返回舱即将进入大气层，这时还要进行配平攻角调整，也就是把防热大底朝前。在距离地面大约100公里高度时，返回舱以大约",
+      "note": "取证：直连。"
+    },
+    {
+      "mission": "program",
+      "key": "reentry_speed",
+      "displayed": "约 100 公里高度，返回舱以约 7 公里每秒的速度冲进大气层",
+      "status": "confirmed",
+      "evidence_url": "https://news.cctv.com/2025/04/30/ARTIedJL8psdDL6hzR4IQY5Q250430.shtml",
+      "evidence_text": "前。在距离地面大约100公里高度时，返回舱以大约7公里每秒的速度冲进大气层，由于和大气发生剧烈摩擦，返回舱就如同一个火球",
+      "note": "取证：直连。"
+    },
+    {
+      "mission": "program",
+      "key": "parachute",
+      "displayed": "约 10 公里高度开伞，三级开伞：引导伞、减速伞，最后是主伞",
+      "status": "confirmed",
+      "evidence_url": "https://news.cctv.com/2025/04/30/ARTIedJL8psdDL6hzR4IQY5Q250430.shtml",
+      "evidence_text": "来了——开伞。开伞的过程是三级开伞，一个拉一个，引导伞、减速伞，最后主伞。1200平方米的主伞打开后，返回舱下降速度降低",
+      "note": "取证：直连。"
+    },
+    {
+      "mission": "program",
+      "key": "shield_jettison",
+      "displayed": "约 6 公里高度抛掉防热大底，让被它包裹着的着陆反推发动机露出来",
+      "status": "confirmed",
+      "evidence_url": "https://news.cctv.com/2023/10/31/ARTIbvQWrmtKY17igXlBbnSc231031.shtml",
+      "evidence_text": "米。到了大约6公里高度时，返回舱还要把防热大底抛掉。防热大底好比返回舱的铠甲，它的主要作用是隔热，之所以现在要抛掉，是为",
+      "note": "同段后文「之所以现在要抛掉，是为了让被它包裹着的着陆反推发动机露出来」。取证：直连。"
+    },
+    {
+      "mission": "program",
+      "key": "main_chute",
+      "displayed": "1200 平方米的主伞打开后，下降速度降到每秒 7 到 8 米",
+      "status": "confirmed",
+      "evidence_url": "https://news.cctv.com/2025/04/30/ARTIedJL8psdDL6hzR4IQY5Q250430.shtml",
+      "evidence_text": "，引导伞、减速伞，最后主伞。1200平方米的主伞打开后，返回舱下降速度降低到每秒7到8米。到大约6公里高度时，返回舱要把",
+      "note": "取证：直连。"
+    },
+    {
+      "mission": "program",
+      "key": "approval",
+      "displayed": "1992年9月21日，党中央批准中央专委《关于开展我国载人飞船工程研制的请示》，载人航天工程正式启动",
+      "status": "confirmed",
+      "evidence_url": "https://www.cmse.gov.cn/art/2009/9/25/art_1355_22296.html",
+      "evidence_text": "划，1992年9月21日党中央批准中央专委《关于开展我国载人飞船工程研制的请示》，正式启动载人航天工程，工程代号为“92",
+      "note": "原文「正式启动载人航天工程」改作「载人航天工程正式启动」，语序调整，意思未变。B3、B6 打不开。取证：Wayback 快照 20260922153529。"
+    },
+    {
+      "mission": "program",
+      "key": "astronauts_total",
+      "displayed": "31名中国航天员、1名外籍航天员，共50人次",
+      "status": "confirmed",
+      "evidence_url": "https://www.news.cn/20261125/4490bcf4b2474c998305a12a98db0291/c.html",
+      "evidence_text": "飞行任务。截至目前，已有31名中国航天员、1名外籍航天员，共50人次进入太空执行飞行任务。此次任务也是长征系列运载火箭第",
+      "note": "截至 2026-11-25 的口径。取证：直连。"
+    }
+  ]
+}

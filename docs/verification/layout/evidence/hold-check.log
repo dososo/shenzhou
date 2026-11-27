@@ -1,0 +1,43 @@
+# 定格对照（第六批）· 1280×720 · 门禁的 34 个停驻点逐站走，每站在到站后 0.2、0.7、1.3、2.2、3.4 秒各定格一次（__sz.hold），读全部标注（历程章轨道头的船名标签、三维引线标注）的不透明度
+# 判定：定格时每个标注只能是 0（隐藏）或 1（全显）；0～1 之间记一行 half-faded（显示为 1.00 的是 0.995～0.999，还没淡入完）。退出码：有 half-faded 或页面错误为 1
+# 改前：构建 e907fb6596afb1fb0b9b92cd44d6caf2d86215539684d3c9fbc17cf1bda0eacf（第五批之后，最终门禁第二次运行的构建），2026-11-27 13:31 北京时间跑完
+# 改后：构建 2823e7d8a48eebce61e50d0b5fae4000d5ad23c0afcfbbd7b97c3f219e0db398（第六批之后，本包验证的构建），2026-11-27 13:33 北京时间跑完
+# 两次用的是同一份脚本（执行方临时目录里的副本）；仓库里的 scripts/check-hold.mjs 与它只差用法注释和两条 import（改成相对仓库的 '@playwright/test'、'../src/three/twin-keys.ts'），判定逻辑相同
+# Chrome 自己的 [pid=…] 诊断行已滤掉；其余为控制台输出原文
+
+## 改前
+# hold-check 1280x720 · http://127.0.0.1:4321/ · entry script index.astro_astro_type_script_index_0_lang.C-XbigC-.js · holds at 200, 700, 1300, 2200, 3400 ms after each of 34 snap stops
+half-faded  snap 4 (fleet) +200 ms  「神舟二号」 opacity 0.84
+half-faded  snap 4 (fleet) +700 ms  「神舟二号」 opacity 1.00
+half-faded  snap 6 (fleet) +200 ms  「神舟四号」 opacity 0.84
+half-faded  snap 6 (fleet) +700 ms  「神舟四号」 opacity 1.00
+half-faded  snap 8 (fleet) +200 ms  「神舟六号」 opacity 0.84
+half-faded  snap 8 (fleet) +700 ms  「神舟六号」 opacity 1.00
+half-faded  snap 8 (fleet) +3400 ms  「神舟六号」 opacity 0.58
+half-faded  snap 10 (fleet) +200 ms  「神舟八号」 opacity 0.87
+half-faded  snap 10 (fleet) +700 ms  「神舟八号」 opacity 1.00
+half-faded  snap 12 (fleet) +200 ms  「神舟十号」 opacity 0.84
+half-faded  snap 12 (fleet) +700 ms  「神舟十号」 opacity 1.00
+half-faded  snap 14 (fleet) +2200 ms  「神舟十二号」 opacity 0.31
+half-faded  snap 17 (fleet) +200 ms  「神舟十五号」 opacity 0.83
+half-faded  snap 17 (fleet) +700 ms  「神舟十五号」 opacity 1.00
+half-faded  snap 18 (fleet) +2200 ms  「神舟十六号」 opacity 1.00
+half-faded  snap 20 (fleet) +200 ms  「神舟十八号」 opacity 0.84
+half-faded  snap 25 (fleet) +200 ms  「神舟二十三号」 opacity 0.86
+half-faded  snap 25 (fleet) +700 ms  「神舟二十三号」 opacity 1.00
+half-faded  snap 25 (fleet) +1300 ms  「神舟二十三号」 opacity 0.79
+half-faded  snap 29 (dock) +1300 ms  「对接口DOCKING POR」 opacity 0.97
+half-faded  snap 30 (om-sep) +700 ms  「轨道舱ORBITAL MOD」 opacity 0.68
+half-faded  snap 30 (om-sep) +700 ms  「返回舱DESCENT MOD」 opacity 0.68
+half-faded  snap 30 (om-sep) +1300 ms  「轨道舱ORBITAL MOD」 opacity 1.00
+half-faded  snap 30 (om-sep) +1300 ms  「返回舱DESCENT MOD」 opacity 1.00
+half-faded  snap 31 (sm-sep) +1300 ms  「返回舱DESCENT MOD」 opacity 0.97
+half-faded  snap 31 (sm-sep) +1300 ms  「推进舱SERVICE MOD」 opacity 0.97
+half-faded  snap 33 (home) +1300 ms  「主伞MAIN PARACHU」 opacity 0.88
+1280x720: 170 holds · 97 callouts on screen while held · 27 half-faded · 0 page errors
+exit 1
+
+## 改后
+# hold-check 1280x720 · http://127.0.0.1:4321/ · entry script index.astro_astro_type_script_index_0_lang.X45TVILI.js · holds at 200, 700, 1300, 2200, 3400 ms after each of 34 snap stops
+1280x720: 170 holds · 93 callouts on screen while held · 0 half-faded · 0 page errors
+exit 0

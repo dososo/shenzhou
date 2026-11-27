@@ -1,0 +1,57 @@
+build 88252b0182e2736a2d67dcbc4a3e5bf69456131ef7f3fc3ce240e3ca466a37c6 (4 html/css/js files under dist/)
+  wheel pass met resistance at y 0, 15957, 17685, 18675, 19665, 20565, 21555, 22725, 23625
+
+== 1440x900: 794 samples · 0 clashes · 0 ghosts · 0 axis marks on text · 0 cut · contrast 0 fails / 2192 lines · 0 labels on the craft · 0 page errors · copy after 404–1105 ms (median 658)
+  craft 50.4% of target (1673 px²)  [snap 29 (f 4.000)]  「对接口DOCKING PORT」 box 902,89,89,37 on 738,108,380,296
+  lowest 4.66 (min 4.5)  「冲进大气层」 span.tw-alt__l [snap 30 (f 5.000)]
+  lowest 4.89 (min 4.5)  「抛防热大底」 span.tw-alt__l [snap 33 (f 8.000)]
+  lowest 5.29 (min 4.5)  「指令长」 em.mono [snap 8 (f 1.255)]
+  lowest 5.34 (min 4.5)  「黑障区」 span.tw-alt__l [snap 33 (f 8.000)]
+  wheel pass met resistance at y 0, 18144, 19148, 21222, 22410, 23598, 24678, 25866, 27270, 28350
+
+== 1920x1080: 826 samples · 0 clashes · 0 ghosts · 0 axis marks on text · 0 cut · contrast 0 fails / 2194 lines · 0 labels on the craft · 0 page errors · copy after 479–1104 ms (median 654)
+  lowest 5.29 (min 4.5)  「指令长」 em.mono [snap 9 (f 1.291)]
+  lowest 5.70 (min 4.5)  「抛防热大底」 span.tw-alt__l [snap 33 (f 8.000)]
+  lowest 6.21 (min 4.5)  「6 公里」 span.tw-alt__a [snap 33 (f 8.000)]
+  lowest 6.23 (min 4.5)  「推返」 span.tw-nav__l [snap 0 (f 0.000)]
+
+== 1280x720: 746 samples · 0 clashes · 0 ghosts · 0 axis marks on text · 0 cut · contrast 0 fails / 2192 lines · 0 labels on the craft · 0 page errors · copy after 406–1110 ms (median 665)
+  lowest 4.96 (min 4.5)  「抛防热大底」 span.tw-alt__l [snap 33 (f 8.000)]
+  lowest 5.15 (min 4.5)  「反推着陆」 span.tw-alt__l [snap 33 (f 8.000)]
+  lowest 5.23 (min 4.5)  「黑障区」 span.tw-alt__l [snap 33 (f 8.000)]
+  lowest 5.25 (min 4.5)  「推返」 span.tw-nav__l [snap 0 (f 0.000)]
+  wheel pass met resistance at y 0, 2542, 3658, 4550, 5443, 6336, 7229, 8122, 9014, 9907, 10800, 11693, 12586, 13478, 14371, 15264, 16157, 17050, 17942, 18835, 19728, 20621, 21514, 22406, 23299, 24192, 25531, 28296, 29880, 31464, 32904, 34488, 36360, 37800
+
+== 2560x1440: 1098 samples · 0 clashes · 0 ghosts · 0 axis marks on text · 0 cut · contrast 0 fails / 2193 lines · 0 labels on the craft · 0 page errors · copy after 477–1108 ms (median 659)
+  lowest 5.29 (min 4.5)  「指令长」 em.mono [snap 8 (f 1.255)]
+  lowest 5.62 (min 4.5)  「抛防热大底」 span.tw-alt__l [snap 33 (f 8.000)]
+  lowest 6.04 (min 4.5)  「6 公里」 span.tw-alt__a [snap 33 (f 8.000)]
+  lowest 6.17 (min 4.5)  「推返」 span.tw-nav__l [snap 0 (f 0.000)]
+
+== 1366x657: 754 samples · 0 clashes · 0 ghosts · 0 axis marks on text · 0 cut · contrast 0 fails / 2190 lines · 0 labels on the craft · 0 page errors · copy after 413–1100 ms (median 658)
+  lowest 5.09 (min 4.5)  「推返」 span.tw-nav__l [snap 0 (f 0.000)]
+  lowest 5.29 (min 4.5)  「指令长」 em.mono [snap 8 (f 1.255)]
+  lowest 5.37 (min 4.5)  「06」 span.mono [snap 0 (f 0.000)]
+  lowest 5.43 (min 4.5)  「三级开伞」 span.tw-alt__l [snap 31 (f 6.000)]
+  wheel pass met resistance at y 0, 17203, 18156, 20122, 21248, 22375, 23399, 24525, 25856, 26880
+
+== 768x1024: 922 samples · 0 clashes · 0 ghosts · 0 axis marks on text · 0 cut · contrast 0 fails / 2149 lines · 0 labels on the craft · 0 page errors · copy after 341–1089 ms (median 661)
+  lowest 4.99 (min 4.5)  「ORBITAL MODULE SEPARATION」 span in .tw-kick [snap 30 (f 5.000)]
+  lowest 5.10 (min 4.5)  「1999—2026」 span in .tw-kick [snap 0 (f 0.000)]
+  lowest 5.29 (min 4.5)  「指令长」 em.mono [snap 8 (f 1.255)]
+  lowest 5.69 (min 4.5)  「SERVICE MODULE SEPARATION」 span in .tw-kick [snap 31 (f 6.000)]
+  wheel pass met resistance at y 0, 14964, 16585, 17513, 19286, 20214, 22155
+
+== 390x844: 866 samples · 0 clashes · 0 ghosts · 0 axis marks on text · 0 cut · contrast 0 fails / 876 lines · 0 labels on the craft · 0 page errors · copy after 308–1093 ms (median 663)
+  lowest 5.28 (min 4.5)  「指令长」 em.mono [snap 25 (f 1.873)]
+  lowest 5.93 (min 4.5)  「1999—2026」 span in .tw-kick [snap 0 (f 0.000)]
+  lowest 6.05 (min 4.5)  「声音 · 关」 span.mono [snap 33 (f 8.000)]
+  lowest 6.86 (min 4.5)  「·」 span.tw-hint__sep [snap 0 (f 0.000)]
+
+== 390x664: 818 samples · 0 clashes · 0 ghosts · 0 axis marks on text · 0 cut · contrast 0 fails / 876 lines · 0 labels on the craft · 0 page errors · copy after 310–1100 ms (median 665)
+  lowest 5.28 (min 4.5)  「指令长」 em.mono [snap 8 (f 1.255)]
+  lowest 5.47 (min 4.5)  「声音 · 关」 span.mono [snap 33 (f 8.000)]
+  lowest 5.94 (min 4.5)  「1999—2026」 span in .tw-kick [snap 0 (f 0.000)]
+  lowest 6.43 (min 4.5)  「神舟」 span.tw-brand__n [snap 33 (f 8.000)]
+
+layout PASS: {"clashes":0,"ghosts":0,"marks_on_text":0,"cut":0,"contrast_fails":0,"contrast_lines":14862,"labels_on_craft":0,"page_errors":0,"samples":6824}

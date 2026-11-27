@@ -1,0 +1,1605 @@
+{
+ "schema_version": 2,
+ "inputs": {
+  "base": "http://127.0.0.1:4321/",
+  "build_sha256": "88252b0182e2736a2d67dcbc4a3e5bf69456131ef7f3fc3ce240e3ca466a37c6",
+  "built": [
+   {
+    "path": "dist/_astro/index.astro_astro_type_script_index_0_lang.BySeOy22.js",
+    "sha256": "5165a4c42ddaa4c5909403953aff9bbc42bc3535b519c3d5ac6404f3e043d0bc"
+   },
+   {
+    "path": "dist/_astro/index.fOJvfYOR.css",
+    "sha256": "7156473bac2d1c3c3900b28d2d3bb052ca2d7291fec03288970a8d57405ab5a9"
+   },
+   {
+    "path": "dist/_astro/index.qWvA1qxB.css",
+    "sha256": "537a285ca229c5047ffdedea5e618035d49b5c81b8b3b2cab74a1ed2db3e9489"
+   },
+   {
+    "path": "dist/index.html",
+    "sha256": "c15acc3a21b59ef58c7bd3c47d4fc9ee4d68ce65b3d64b4f5d3db683d85b3f7d"
+   }
+  ]
+ },
+ "thresholds": {
+  "clash_ratio": 0.1,
+  "clash_opacity": 0.25,
+  "ghost_opacity": 0.12,
+  "contrast_min": {
+   "normal": 4.5,
+   "large": 3
+  },
+  "contrast_background_percentile": 0.95,
+  "contrast_min_opacity": 0.12,
+  "craft_share": 0.02,
+  "craft_see_through": [
+   "target"
+  ],
+  "marks": ".tw-axis i, .tw-axis__line",
+  "mark_opacity": 0.25
+ },
+ "sources": {
+  "contrast": "https://www.w3.org/WAI/WCAG22/Understanding/contrast-minimum.html"
+ },
+ "viewports": [
+  {
+   "viewport": "1440x900",
+   "samples": 2670,
+   "clashes": [],
+   "ghosts": [],
+   "marks": [],
+   "cut": [],
+   "contrast": {
+    "lines": 0,
+    "worst": [],
+    "fails": []
+   },
+   "on_craft": [],
+   "copy_ms": [
+    {
+     "stop": 1,
+     "f": 1,
+     "ms": 1107,
+     "visible": "fleet"
+    },
+    {
+     "stop": 2,
+     "f": 1.027,
+     "ms": 0,
+     "visible": "fleet"
+    },
+    {
+     "stop": 3,
+     "f": 1.073,
+     "ms": 0,
+     "visible": "fleet"
+    },
+    {
+     "stop": 4,
+     "f": 1.109,
+     "ms": 0,
+     "visible": "fleet"
+    },
+    {
+     "stop": 5,
+     "f": 1.145,
+     "ms": 0,
+     "visible": "fleet"
+    },
+    {
+     "stop": 6,
+     "f": 1.182,
+     "ms": 0,
+     "visible": "fleet"
+    },
+    {
+     "stop": 7,
+     "f": 1.218,
+     "ms": 0,
+     "visible": "fleet"
+    },
+    {
+     "stop": 8,
+     "f": 1.255,
+     "ms": 0,
+     "visible": "fleet"
+    },
+    {
+     "stop": 9,
+     "f": 1.291,
+     "ms": 0,
+     "visible": "fleet"
+    },
+    {
+     "stop": 10,
+     "f": 1.327,
+     "ms": 0,
+     "visible": "fleet"
+    },
+    {
+     "stop": 11,
+     "f": 1.364,
+     "ms": 0,
+     "visible": "fleet"
+    },
+    {
+     "stop": 12,
+     "f": 1.4,
+     "ms": 0,
+     "visible": "fleet"
+    },
+    {
+     "stop": 13,
+     "f": 1.436,
+     "ms": 0,
+     "visible": "fleet"
+    },
+    {
+     "stop": 14,
+     "f": 1.473,
+     "ms": 0,
+     "visible": "fleet"
+    },
+    {
+     "stop": 15,
+     "f": 1.509,
+     "ms": 0,
+     "visible": "fleet"
+    },
+    {
+     "stop": 16,
+     "f": 1.545,
+     "ms": 0,
+     "visible": "fleet"
+    },
+    {
+     "stop": 17,
+     "f": 1.582,
+     "ms": 0,
+     "visible": "fleet"
+    },
+    {
+     "stop": 18,
+     "f": 1.618,
+     "ms": 0,
+     "visible": "fleet"
+    },
+    {
+     "stop": 19,
+     "f": 1.655,
+     "ms": 0,
+     "visible": "fleet"
+    },
+    {
+     "stop": 20,
+     "f": 1.691,
+     "ms": 0,
+     "visible": "fleet"
+    },
+    {
+     "stop": 21,
+     "f": 1.727,
+     "ms": 0,
+     "visible": "fleet"
+    },
+    {
+     "stop": 22,
+     "f": 1.764,
+     "ms": 0,
+     "visible": "fleet"
+    },
+    {
+     "stop": 23,
+     "f": 1.8,
+     "ms": 0,
+     "visible": "fleet"
+    },
+    {
+     "stop": 24,
+     "f": 1.836,
+     "ms": 0,
+     "visible": "fleet"
+    },
+    {
+     "stop": 25,
+     "f": 1.873,
+     "ms": 0,
+     "visible": "fleet"
+    },
+    {
+     "stop": 26,
+     "f": 1.909,
+     "ms": 0,
+     "visible": "fleet"
+    },
+    {
+     "stop": 27,
+     "f": 1.964,
+     "ms": 0,
+     "visible": "fleet"
+    }
+   ],
+   "errors": []
+  },
+  {
+   "viewport": "1920x1080",
+   "samples": 2700,
+   "clashes": [],
+   "ghosts": [],
+   "marks": [],
+   "cut": [],
+   "contrast": {
+    "lines": 0,
+    "worst": [],
+    "fails": []
+   },
+   "on_craft": [],
+   "copy_ms": [
+    {
+     "stop": 1,
+     "f": 1,
+     "ms": 1102,
+     "visible": "fleet"
+    },
+    {
+     "stop": 2,
+     "f": 1.027,
+     "ms": 0,
+     "visible": "fleet"
+    },
+    {
+     "stop": 3,
+     "f": 1.073,
+     "ms": 0,
+     "visible": "fleet"
+    },
+    {
+     "stop": 4,
+     "f": 1.109,
+     "ms": 0,
+     "visible": "fleet"
+    },
+    {
+     "stop": 5,
+     "f": 1.145,
+     "ms": 0,
+     "visible": "fleet"
+    },
+    {
+     "stop": 6,
+     "f": 1.182,
+     "ms": 0,
+     "visible": "fleet"
+    },
+    {
+     "stop": 7,
+     "f": 1.218,
+     "ms": 0,
+     "visible": "fleet"
+    },
+    {
+     "stop": 8,
+     "f": 1.255,
+     "ms": 0,
+     "visible": "fleet"
+    },
+    {
+     "stop": 9,
+     "f": 1.291,
+     "ms": 0,
+     "visible": "fleet"
+    },
+    {
+     "stop": 10,
+     "f": 1.327,
+     "ms": 0,
+     "visible": "fleet"
+    },
+    {
+     "stop": 11,
+     "f": 1.364,
+     "ms": 0,
+     "visible": "fleet"
+    },
+    {
+     "stop": 12,
+     "f": 1.4,
+     "ms": 0,
+     "visible": "fleet"
+    },
+    {
+     "stop": 13,
+     "f": 1.436,
+     "ms": 0,
+     "visible": "fleet"
+    },
+    {
+     "stop": 14,
+     "f": 1.473,
+     "ms": 0,
+     "visible": "fleet"
+    },
+    {
+     "stop": 15,
+     "f": 1.509,
+     "ms": 0,
+     "visible": "fleet"
+    },
+    {
+     "stop": 16,
+     "f": 1.545,
+     "ms": 0,
+     "visible": "fleet"
+    },
+    {
+     "stop": 17,
+     "f": 1.582,
+     "ms": 0,
+     "visible": "fleet"
+    },
+    {
+     "stop": 18,
+     "f": 1.618,
+     "ms": 0,
+     "visible": "fleet"
+    },
+    {
+     "stop": 19,
+     "f": 1.655,
+     "ms": 0,
+     "visible": "fleet"
+    },
+    {
+     "stop": 20,
+     "f": 1.691,
+     "ms": 0,
+     "visible": "fleet"
+    },
+    {
+     "stop": 21,
+     "f": 1.727,
+     "ms": 0,
+     "visible": "fleet"
+    },
+    {
+     "stop": 22,
+     "f": 1.764,
+     "ms": 0,
+     "visible": "fleet"
+    },
+    {
+     "stop": 23,
+     "f": 1.8,
+     "ms": 0,
+     "visible": "fleet"
+    },
+    {
+     "stop": 24,
+     "f": 1.836,
+     "ms": 0,
+     "visible": "fleet"
+    },
+    {
+     "stop": 25,
+     "f": 1.873,
+     "ms": 0,
+     "visible": "fleet"
+    },
+    {
+     "stop": 26,
+     "f": 1.909,
+     "ms": 0,
+     "visible": "fleet"
+    },
+    {
+     "stop": 27,
+     "f": 1.964,
+     "ms": 0,
+     "visible": "fleet"
+    }
+   ],
+   "errors": [],
+   "stuck": [
+    {
+     "y": 18144,
+     "burst": 25
+    }
+   ]
+  },
+  {
+   "viewport": "1280x720",
+   "samples": 2670,
+   "clashes": [],
+   "ghosts": [],
+   "marks": [],
+   "cut": [],
+   "contrast": {
+    "lines": 0,
+    "worst": [],
+    "fails": []
+   },
+   "on_craft": [],
+   "copy_ms": [
+    {
+     "stop": 1,
+     "f": 1,
+     "ms": 1085,
+     "visible": "fleet"
+    },
+    {
+     "stop": 2,
+     "f": 1.027,
+     "ms": 0,
+     "visible": "fleet"
+    },
+    {
+     "stop": 3,
+     "f": 1.073,
+     "ms": 0,
+     "visible": "fleet"
+    },
+    {
+     "stop": 4,
+     "f": 1.109,
+     "ms": 0,
+     "visible": "fleet"
+    },
+    {
+     "stop": 5,
+     "f": 1.145,
+     "ms": 0,
+     "visible": "fleet"
+    },
+    {
+     "stop": 6,
+     "f": 1.182,
+     "ms": 0,
+     "visible": "fleet"
+    },
+    {
+     "stop": 7,
+     "f": 1.218,
+     "ms": 0,
+     "visible": "fleet"
+    },
+    {
+     "stop": 8,
+     "f": 1.255,
+     "ms": 0,
+     "visible": "fleet"
+    },
+    {
+     "stop": 9,
+     "f": 1.291,
+     "ms": 0,
+     "visible": "fleet"
+    },
+    {
+     "stop": 10,
+     "f": 1.327,
+     "ms": 0,
+     "visible": "fleet"
+    },
+    {
+     "stop": 11,
+     "f": 1.364,
+     "ms": 0,
+     "visible": "fleet"
+    },
+    {
+     "stop": 12,
+     "f": 1.4,
+     "ms": 0,
+     "visible": "fleet"
+    },
+    {
+     "stop": 13,
+     "f": 1.436,
+     "ms": 0,
+     "visible": "fleet"
+    },
+    {
+     "stop": 14,
+     "f": 1.473,
+     "ms": 0,
+     "visible": "fleet"
+    },
+    {
+     "stop": 15,
+     "f": 1.509,
+     "ms": 0,
+     "visible": "fleet"
+    },
+    {
+     "stop": 16,
+     "f": 1.545,
+     "ms": 0,
+     "visible": "fleet"
+    },
+    {
+     "stop": 17,
+     "f": 1.582,
+     "ms": 0,
+     "visible": "fleet"
+    },
+    {
+     "stop": 18,
+     "f": 1.618,
+     "ms": 0,
+     "visible": "fleet"
+    },
+    {
+     "stop": 19,
+     "f": 1.655,
+     "ms": 0,
+     "visible": "fleet"
+    },
+    {
+     "stop": 20,
+     "f": 1.691,
+     "ms": 0,
+     "visible": "fleet"
+    },
+    {
+     "stop": 21,
+     "f": 1.727,
+     "ms": 0,
+     "visible": "fleet"
+    },
+    {
+     "stop": 22,
+     "f": 1.764,
+     "ms": 0,
+     "visible": "fleet"
+    },
+    {
+     "stop": 23,
+     "f": 1.8,
+     "ms": 0,
+     "visible": "fleet"
+    },
+    {
+     "stop": 24,
+     "f": 1.836,
+     "ms": 0,
+     "visible": "fleet"
+    },
+    {
+     "stop": 25,
+     "f": 1.873,
+     "ms": 0,
+     "visible": "fleet"
+    },
+    {
+     "stop": 26,
+     "f": 1.909,
+     "ms": 0,
+     "visible": "fleet"
+    },
+    {
+     "stop": 27,
+     "f": 1.964,
+     "ms": 0,
+     "visible": "fleet"
+    }
+   ],
+   "errors": []
+  },
+  {
+   "viewport": "2560x1440",
+   "samples": 3420,
+   "clashes": [],
+   "ghosts": [],
+   "marks": [],
+   "cut": [],
+   "contrast": {
+    "lines": 0,
+    "worst": [],
+    "fails": []
+   },
+   "on_craft": [],
+   "copy_ms": [
+    {
+     "stop": 1,
+     "f": 1,
+     "ms": 1107,
+     "visible": "fleet"
+    },
+    {
+     "stop": 2,
+     "f": 1.027,
+     "ms": 0,
+     "visible": "fleet"
+    },
+    {
+     "stop": 3,
+     "f": 1.073,
+     "ms": 0,
+     "visible": "fleet"
+    },
+    {
+     "stop": 4,
+     "f": 1.109,
+     "ms": 0,
+     "visible": "fleet"
+    },
+    {
+     "stop": 5,
+     "f": 1.145,
+     "ms": 0,
+     "visible": "fleet"
+    },
+    {
+     "stop": 6,
+     "f": 1.182,
+     "ms": 0,
+     "visible": "fleet"
+    },
+    {
+     "stop": 7,
+     "f": 1.218,
+     "ms": 0,
+     "visible": "fleet"
+    },
+    {
+     "stop": 8,
+     "f": 1.255,
+     "ms": 0,
+     "visible": "fleet"
+    },
+    {
+     "stop": 9,
+     "f": 1.291,
+     "ms": 0,
+     "visible": "fleet"
+    },
+    {
+     "stop": 10,
+     "f": 1.327,
+     "ms": 0,
+     "visible": "fleet"
+    },
+    {
+     "stop": 11,
+     "f": 1.364,
+     "ms": 0,
+     "visible": "fleet"
+    },
+    {
+     "stop": 12,
+     "f": 1.4,
+     "ms": 0,
+     "visible": "fleet"
+    },
+    {
+     "stop": 13,
+     "f": 1.436,
+     "ms": 0,
+     "visible": "fleet"
+    },
+    {
+     "stop": 14,
+     "f": 1.473,
+     "ms": 0,
+     "visible": "fleet"
+    },
+    {
+     "stop": 15,
+     "f": 1.509,
+     "ms": 0,
+     "visible": "fleet"
+    },
+    {
+     "stop": 16,
+     "f": 1.545,
+     "ms": 0,
+     "visible": "fleet"
+    },
+    {
+     "stop": 17,
+     "f": 1.582,
+     "ms": 0,
+     "visible": "fleet"
+    },
+    {
+     "stop": 18,
+     "f": 1.618,
+     "ms": 0,
+     "visible": "fleet"
+    },
+    {
+     "stop": 19,
+     "f": 1.655,
+     "ms": 0,
+     "visible": "fleet"
+    },
+    {
+     "stop": 20,
+     "f": 1.691,
+     "ms": 0,
+     "visible": "fleet"
+    },
+    {
+     "stop": 21,
+     "f": 1.727,
+     "ms": 0,
+     "visible": "fleet"
+    },
+    {
+     "stop": 22,
+     "f": 1.764,
+     "ms": 0,
+     "visible": "fleet"
+    },
+    {
+     "stop": 23,
+     "f": 1.8,
+     "ms": 0,
+     "visible": "fleet"
+    },
+    {
+     "stop": 24,
+     "f": 1.836,
+     "ms": 0,
+     "visible": "fleet"
+    },
+    {
+     "stop": 25,
+     "f": 1.873,
+     "ms": 0,
+     "visible": "fleet"
+    },
+    {
+     "stop": 26,
+     "f": 1.909,
+     "ms": 0,
+     "visible": "fleet"
+    },
+    {
+     "stop": 27,
+     "f": 1.964,
+     "ms": 0,
+     "visible": "fleet"
+    }
+   ],
+   "errors": [],
+   "stuck": [
+    {
+     "y": 2542,
+     "burst": 1
+    },
+    {
+     "y": 3658,
+     "burst": 3
+    },
+    {
+     "y": 4550,
+     "burst": 5
+    },
+    {
+     "y": 5443,
+     "burst": 7
+    },
+    {
+     "y": 6336,
+     "burst": 9
+    },
+    {
+     "y": 7229,
+     "burst": 11
+    },
+    {
+     "y": 8122,
+     "burst": 13
+    },
+    {
+     "y": 9014,
+     "burst": 15
+    },
+    {
+     "y": 9907,
+     "burst": 17
+    },
+    {
+     "y": 10800,
+     "burst": 19
+    },
+    {
+     "y": 11693,
+     "burst": 21
+    },
+    {
+     "y": 12586,
+     "burst": 23
+    },
+    {
+     "y": 13478,
+     "burst": 25
+    },
+    {
+     "y": 14371,
+     "burst": 27
+    },
+    {
+     "y": 15264,
+     "burst": 29
+    },
+    {
+     "y": 16157,
+     "burst": 31
+    },
+    {
+     "y": 17050,
+     "burst": 33
+    },
+    {
+     "y": 17942,
+     "burst": 35
+    },
+    {
+     "y": 18835,
+     "burst": 37
+    },
+    {
+     "y": 19728,
+     "burst": 39
+    },
+    {
+     "y": 20621,
+     "burst": 41
+    },
+    {
+     "y": 21514,
+     "burst": 43
+    },
+    {
+     "y": 22406,
+     "burst": 45
+    },
+    {
+     "y": 23299,
+     "burst": 47
+    },
+    {
+     "y": 24192,
+     "burst": 49
+    }
+   ]
+  },
+  {
+   "viewport": "1366x657",
+   "samples": 2670,
+   "clashes": [],
+   "ghosts": [],
+   "marks": [],
+   "cut": [],
+   "contrast": {
+    "lines": 0,
+    "worst": [],
+    "fails": []
+   },
+   "on_craft": [],
+   "copy_ms": [
+    {
+     "stop": 1,
+     "f": 1,
+     "ms": 1105,
+     "visible": "fleet"
+    },
+    {
+     "stop": 2,
+     "f": 1.027,
+     "ms": 0,
+     "visible": "fleet"
+    },
+    {
+     "stop": 3,
+     "f": 1.073,
+     "ms": 0,
+     "visible": "fleet"
+    },
+    {
+     "stop": 4,
+     "f": 1.109,
+     "ms": 0,
+     "visible": "fleet"
+    },
+    {
+     "stop": 5,
+     "f": 1.145,
+     "ms": 0,
+     "visible": "fleet"
+    },
+    {
+     "stop": 6,
+     "f": 1.182,
+     "ms": 0,
+     "visible": "fleet"
+    },
+    {
+     "stop": 7,
+     "f": 1.218,
+     "ms": 0,
+     "visible": "fleet"
+    },
+    {
+     "stop": 8,
+     "f": 1.255,
+     "ms": 0,
+     "visible": "fleet"
+    },
+    {
+     "stop": 9,
+     "f": 1.291,
+     "ms": 0,
+     "visible": "fleet"
+    },
+    {
+     "stop": 10,
+     "f": 1.327,
+     "ms": 0,
+     "visible": "fleet"
+    },
+    {
+     "stop": 11,
+     "f": 1.364,
+     "ms": 0,
+     "visible": "fleet"
+    },
+    {
+     "stop": 12,
+     "f": 1.4,
+     "ms": 0,
+     "visible": "fleet"
+    },
+    {
+     "stop": 13,
+     "f": 1.436,
+     "ms": 0,
+     "visible": "fleet"
+    },
+    {
+     "stop": 14,
+     "f": 1.473,
+     "ms": 0,
+     "visible": "fleet"
+    },
+    {
+     "stop": 15,
+     "f": 1.509,
+     "ms": 0,
+     "visible": "fleet"
+    },
+    {
+     "stop": 16,
+     "f": 1.545,
+     "ms": 0,
+     "visible": "fleet"
+    },
+    {
+     "stop": 17,
+     "f": 1.582,
+     "ms": 0,
+     "visible": "fleet"
+    },
+    {
+     "stop": 18,
+     "f": 1.618,
+     "ms": 0,
+     "visible": "fleet"
+    },
+    {
+     "stop": 19,
+     "f": 1.655,
+     "ms": 0,
+     "visible": "fleet"
+    },
+    {
+     "stop": 20,
+     "f": 1.691,
+     "ms": 0,
+     "visible": "fleet"
+    },
+    {
+     "stop": 21,
+     "f": 1.727,
+     "ms": 0,
+     "visible": "fleet"
+    },
+    {
+     "stop": 22,
+     "f": 1.764,
+     "ms": 0,
+     "visible": "fleet"
+    },
+    {
+     "stop": 23,
+     "f": 1.8,
+     "ms": 0,
+     "visible": "fleet"
+    },
+    {
+     "stop": 24,
+     "f": 1.836,
+     "ms": 0,
+     "visible": "fleet"
+    },
+    {
+     "stop": 25,
+     "f": 1.873,
+     "ms": 0,
+     "visible": "fleet"
+    },
+    {
+     "stop": 26,
+     "f": 1.909,
+     "ms": 0,
+     "visible": "fleet"
+    },
+    {
+     "stop": 27,
+     "f": 1.964,
+     "ms": 0,
+     "visible": "fleet"
+    }
+   ],
+   "errors": []
+  },
+  {
+   "viewport": "768x1024",
+   "samples": 2700,
+   "clashes": [],
+   "ghosts": [],
+   "marks": [],
+   "cut": [],
+   "contrast": {
+    "lines": 0,
+    "worst": [],
+    "fails": []
+   },
+   "on_craft": [],
+   "copy_ms": [
+    {
+     "stop": 1,
+     "f": 1,
+     "ms": 1099,
+     "visible": "fleet"
+    },
+    {
+     "stop": 2,
+     "f": 1.027,
+     "ms": 0,
+     "visible": "fleet"
+    },
+    {
+     "stop": 3,
+     "f": 1.073,
+     "ms": 0,
+     "visible": "fleet"
+    },
+    {
+     "stop": 4,
+     "f": 1.109,
+     "ms": 0,
+     "visible": "fleet"
+    },
+    {
+     "stop": 5,
+     "f": 1.145,
+     "ms": 0,
+     "visible": "fleet"
+    },
+    {
+     "stop": 6,
+     "f": 1.182,
+     "ms": 0,
+     "visible": "fleet"
+    },
+    {
+     "stop": 7,
+     "f": 1.218,
+     "ms": 0,
+     "visible": "fleet"
+    },
+    {
+     "stop": 8,
+     "f": 1.255,
+     "ms": 0,
+     "visible": "fleet"
+    },
+    {
+     "stop": 9,
+     "f": 1.291,
+     "ms": 0,
+     "visible": "fleet"
+    },
+    {
+     "stop": 10,
+     "f": 1.327,
+     "ms": 0,
+     "visible": "fleet"
+    },
+    {
+     "stop": 11,
+     "f": 1.364,
+     "ms": 0,
+     "visible": "fleet"
+    },
+    {
+     "stop": 12,
+     "f": 1.4,
+     "ms": 0,
+     "visible": "fleet"
+    },
+    {
+     "stop": 13,
+     "f": 1.436,
+     "ms": 0,
+     "visible": "fleet"
+    },
+    {
+     "stop": 14,
+     "f": 1.473,
+     "ms": 0,
+     "visible": "fleet"
+    },
+    {
+     "stop": 15,
+     "f": 1.509,
+     "ms": 0,
+     "visible": "fleet"
+    },
+    {
+     "stop": 16,
+     "f": 1.545,
+     "ms": 0,
+     "visible": "fleet"
+    },
+    {
+     "stop": 17,
+     "f": 1.582,
+     "ms": 0,
+     "visible": "fleet"
+    },
+    {
+     "stop": 18,
+     "f": 1.618,
+     "ms": 0,
+     "visible": "fleet"
+    },
+    {
+     "stop": 19,
+     "f": 1.655,
+     "ms": 0,
+     "visible": "fleet"
+    },
+    {
+     "stop": 20,
+     "f": 1.691,
+     "ms": 0,
+     "visible": "fleet"
+    },
+    {
+     "stop": 21,
+     "f": 1.727,
+     "ms": 0,
+     "visible": "fleet"
+    },
+    {
+     "stop": 22,
+     "f": 1.764,
+     "ms": 0,
+     "visible": "fleet"
+    },
+    {
+     "stop": 23,
+     "f": 1.8,
+     "ms": 0,
+     "visible": "fleet"
+    },
+    {
+     "stop": 24,
+     "f": 1.836,
+     "ms": 0,
+     "visible": "fleet"
+    },
+    {
+     "stop": 25,
+     "f": 1.873,
+     "ms": 0,
+     "visible": "fleet"
+    },
+    {
+     "stop": 26,
+     "f": 1.909,
+     "ms": 0,
+     "visible": "fleet"
+    },
+    {
+     "stop": 27,
+     "f": 1.964,
+     "ms": 0,
+     "visible": "fleet"
+    }
+   ],
+   "errors": [],
+   "stuck": [
+    {
+     "y": 17203,
+     "burst": 25
+    }
+   ]
+  },
+  {
+   "viewport": "390x844",
+   "samples": 2670,
+   "clashes": [],
+   "ghosts": [],
+   "marks": [],
+   "cut": [],
+   "contrast": {
+    "lines": 0,
+    "worst": [],
+    "fails": []
+   },
+   "on_craft": [],
+   "copy_ms": [
+    {
+     "stop": 1,
+     "f": 1,
+     "ms": 1099,
+     "visible": "fleet"
+    },
+    {
+     "stop": 2,
+     "f": 1.027,
+     "ms": 0,
+     "visible": "fleet"
+    },
+    {
+     "stop": 3,
+     "f": 1.073,
+     "ms": 0,
+     "visible": "fleet"
+    },
+    {
+     "stop": 4,
+     "f": 1.109,
+     "ms": 0,
+     "visible": "fleet"
+    },
+    {
+     "stop": 5,
+     "f": 1.145,
+     "ms": 0,
+     "visible": "fleet"
+    },
+    {
+     "stop": 6,
+     "f": 1.182,
+     "ms": 0,
+     "visible": "fleet"
+    },
+    {
+     "stop": 7,
+     "f": 1.218,
+     "ms": 0,
+     "visible": "fleet"
+    },
+    {
+     "stop": 8,
+     "f": 1.255,
+     "ms": 0,
+     "visible": "fleet"
+    },
+    {
+     "stop": 9,
+     "f": 1.291,
+     "ms": 0,
+     "visible": "fleet"
+    },
+    {
+     "stop": 10,
+     "f": 1.327,
+     "ms": 0,
+     "visible": "fleet"
+    },
+    {
+     "stop": 11,
+     "f": 1.364,
+     "ms": 0,
+     "visible": "fleet"
+    },
+    {
+     "stop": 12,
+     "f": 1.4,
+     "ms": 0,
+     "visible": "fleet"
+    },
+    {
+     "stop": 13,
+     "f": 1.436,
+     "ms": 0,
+     "visible": "fleet"
+    },
+    {
+     "stop": 14,
+     "f": 1.473,
+     "ms": 0,
+     "visible": "fleet"
+    },
+    {
+     "stop": 15,
+     "f": 1.509,
+     "ms": 0,
+     "visible": "fleet"
+    },
+    {
+     "stop": 16,
+     "f": 1.545,
+     "ms": 0,
+     "visible": "fleet"
+    },
+    {
+     "stop": 17,
+     "f": 1.582,
+     "ms": 0,
+     "visible": "fleet"
+    },
+    {
+     "stop": 18,
+     "f": 1.618,
+     "ms": 0,
+     "visible": "fleet"
+    },
+    {
+     "stop": 19,
+     "f": 1.655,
+     "ms": 0,
+     "visible": "fleet"
+    },
+    {
+     "stop": 20,
+     "f": 1.691,
+     "ms": 0,
+     "visible": "fleet"
+    },
+    {
+     "stop": 21,
+     "f": 1.727,
+     "ms": 0,
+     "visible": "fleet"
+    },
+    {
+     "stop": 22,
+     "f": 1.764,
+     "ms": 0,
+     "visible": "fleet"
+    },
+    {
+     "stop": 23,
+     "f": 1.8,
+     "ms": 0,
+     "visible": "fleet"
+    },
+    {
+     "stop": 24,
+     "f": 1.836,
+     "ms": 0,
+     "visible": "fleet"
+    },
+    {
+     "stop": 25,
+     "f": 1.873,
+     "ms": 0,
+     "visible": "fleet"
+    },
+    {
+     "stop": 26,
+     "f": 1.909,
+     "ms": 0,
+     "visible": "fleet"
+    },
+    {
+     "stop": 27,
+     "f": 1.964,
+     "ms": 0,
+     "visible": "fleet"
+    }
+   ],
+   "errors": []
+  },
+  {
+   "viewport": "390x664",
+   "samples": 2670,
+   "clashes": [],
+   "ghosts": [],
+   "marks": [],
+   "cut": [],
+   "contrast": {
+    "lines": 0,
+    "worst": [],
+    "fails": []
+   },
+   "on_craft": [],
+   "copy_ms": [
+    {
+     "stop": 1,
+     "f": 1,
+     "ms": 1092,
+     "visible": "fleet"
+    },
+    {
+     "stop": 2,
+     "f": 1.027,
+     "ms": 0,
+     "visible": "fleet"
+    },
+    {
+     "stop": 3,
+     "f": 1.073,
+     "ms": 0,
+     "visible": "fleet"
+    },
+    {
+     "stop": 4,
+     "f": 1.109,
+     "ms": 0,
+     "visible": "fleet"
+    },
+    {
+     "stop": 5,
+     "f": 1.145,
+     "ms": 0,
+     "visible": "fleet"
+    },
+    {
+     "stop": 6,
+     "f": 1.182,
+     "ms": 0,
+     "visible": "fleet"
+    },
+    {
+     "stop": 7,
+     "f": 1.218,
+     "ms": 0,
+     "visible": "fleet"
+    },
+    {
+     "stop": 8,
+     "f": 1.255,
+     "ms": 0,
+     "visible": "fleet"
+    },
+    {
+     "stop": 9,
+     "f": 1.291,
+     "ms": 0,
+     "visible": "fleet"
+    },
+    {
+     "stop": 10,
+     "f": 1.327,
+     "ms": 0,
+     "visible": "fleet"
+    },
+    {
+     "stop": 11,
+     "f": 1.364,
+     "ms": 0,
+     "visible": "fleet"
+    },
+    {
+     "stop": 12,
+     "f": 1.4,
+     "ms": 0,
+     "visible": "fleet"
+    },
+    {
+     "stop": 13,
+     "f": 1.436,
+     "ms": 0,
+     "visible": "fleet"
+    },
+    {
+     "stop": 14,
+     "f": 1.473,
+     "ms": 0,
+     "visible": "fleet"
+    },
+    {
+     "stop": 15,
+     "f": 1.509,
+     "ms": 0,
+     "visible": "fleet"
+    },
+    {
+     "stop": 16,
+     "f": 1.545,
+     "ms": 0,
+     "visible": "fleet"
+    },
+    {
+     "stop": 17,
+     "f": 1.582,
+     "ms": 0,
+     "visible": "fleet"
+    },
+    {
+     "stop": 18,
+     "f": 1.618,
+     "ms": 0,
+     "visible": "fleet"
+    },
+    {
+     "stop": 19,
+     "f": 1.655,
+     "ms": 0,
+     "visible": "fleet"
+    },
+    {
+     "stop": 20,
+     "f": 1.691,
+     "ms": 0,
+     "visible": "fleet"
+    },
+    {
+     "stop": 21,
+     "f": 1.727,
+     "ms": 0,
+     "visible": "fleet"
+    },
+    {
+     "stop": 22,
+     "f": 1.764,
+     "ms": 0,
+     "visible": "fleet"
+    },
+    {
+     "stop": 23,
+     "f": 1.8,
+     "ms": 0,
+     "visible": "fleet"
+    },
+    {
+     "stop": 24,
+     "f": 1.836,
+     "ms": 0,
+     "visible": "fleet"
+    },
+    {
+     "stop": 25,
+     "f": 1.873,
+     "ms": 0,
+     "visible": "fleet"
+    },
+    {
+     "stop": 26,
+     "f": 1.909,
+     "ms": 0,
+     "visible": "fleet"
+    },
+    {
+     "stop": 27,
+     "f": 1.964,
+     "ms": 0,
+     "visible": "fleet"
+    }
+   ],
+   "errors": []
+  }
+ ],
+ "summary": {
+  "clashes": 0,
+  "ghosts": 0,
+  "marks_on_text": 0,
+  "cut": 0,
+  "contrast_fails": 0,
+  "contrast_lines": 0,
+  "labels_on_craft": 0,
+  "page_errors": 0,
+  "samples": 22170
+ },
+ "status": "PASS"
+}

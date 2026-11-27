@@ -1,0 +1,62 @@
+# npm run check · 2026-11-27 15:28 北京时间（日志里的 23:28 前后是本机时间 PST）
+# 这次运行的构建就是本包验证的构建：dist/ 指纹 88252b0182e2736a2d67dcbc4a3e5bf69456131ef7f3fc3ce240e3ca466a37c6
+# （与最终门禁第四次运行的构建 7c5455a7… 相比，只改了第八批的 src/scripts/twin-hud.ts 和 src/scripts/label-layout.ts：换船后船名标签等旧卡片淡完再进；标签必须挪位而原位压着文字时直接切走，不在原地淡出。更早的第五批到第七批见报告；5 个验证脚本没有改，SHA-256 与报告一致）
+# 命令：npm run check = vitest run → scripts/check-assets.mjs → astro build → scripts/validate.mjs --dist
+
+
+> check
+> npm run test && node scripts/check-assets.mjs && npm run build && node scripts/validate.mjs --dist
+
+
+> test
+> vitest run
+
+
+ RUN  v5.1.2 <repo>
+
+
+ Test Files  12 passed (12)
+      Tests  117 passed (117)
+   Start at  23:28:08
+   Duration  116ms (tests 34%, import 31%, transform 26%, worker 8%)
+
+tex   earth-day.webp  4096×2048  692.2 KB  sha256 14953e4cb2fffd8a23d250676ba57651144bcf6d11d10a86a262789b2be6db4b
+tex   earth-clouds.webp  2048×1024  429.9 KB  sha256 e21722ad56739c20b83bc081c3ff9aacb8a23f510aeecae3d40c511764ec7b77
+font  barlow-condensed-100.woff2  15.3 KB  licence BarlowCondensed-OFL.txt
+font  barlow-condensed-200.woff2  15.5 KB  licence BarlowCondensed-OFL.txt
+font  barlow-condensed-300.woff2  15.8 KB  licence BarlowCondensed-OFL.txt
+font  barlow-condensed-400.woff2  15.8 KB  licence BarlowCondensed-OFL.txt
+font  barlow-condensed-500.woff2  16.0 KB  licence BarlowCondensed-OFL.txt
+font  jetbrains-mono.woff2  33.0 KB  licence JetBrainsMono-OFL.txt
+font  sz-sans-sc.woff2  321.0 KB  licence NotoSansSC-OFL.txt
+total public/ 1569.4 KB (budget 2441.4 KB)
+check-assets: OK
+
+> build
+> astro build
+
+23:28:08 [types] Generated 25ms
+23:28:08 [build] output: "static"
+23:28:08 [build] mode: "static"
+23:28:08 [build] directory: dist/
+23:28:08 [build] Collecting build info...
+23:28:08 [build] ✓ Completed in 32ms.
+23:28:08 [build] Building static entrypoints...
+23:28:08 [vite] ✓ built in 82ms
+23:28:09 [WARN] [vite] [plugin builtin:vite-reporter] 
+(!) Some chunks are larger than 500 kB after minification. Consider:
+- Using dynamic import() to code-split the application
+- Use build.rolldownOptions.output.codeSplitting to improve chunking: https://rolldown.rs/reference/OutputOptions.codeSplitting
+- Adjust chunk size limit for this warning via build.chunkSizeWarningLimit.
+23:28:09 [vite] ✓ built in 105ms
+23:28:09 [build] Rearranging server assets...
+
+ generating static routes 
+23:28:09   ├─ /index.html (+14ms) 
+23:28:09 ✓ Completed in 19ms.
+
+23:28:09 [build] ✓ Completed in 224ms.
+23:28:09 [build] 1 page(s) built in 259ms
+23:28:09 [build] Complete!
+validate: OK (25 missions, 269 sources, 0 media)
+exit 0

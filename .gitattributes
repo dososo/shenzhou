@@ -1,0 +1,4 @@
+# Bytes stay as they are on every system: the build fingerprint and the evidence are tied to SHA-256.
+* -text
+docs/** linguist-documentation
+public/fonts/** linguist-vendored

@@ -1,0 +1,450 @@
+{
+  "schema_version": 1,
+  "data": {
+    "path": "src/data/missions.json",
+    "sha256": "e41d9a0706069bd6bbba38d53700e1591f64ee29fbcd53394ed9face38949b4c"
+  },
+  "rows": [
+    {
+      "where": "sz1 first",
+      "text": "中国载人航天工程的首次飞行",
+      "kind": "cut",
+      "source": "sz1.headline",
+      "fact": "中国载人航天工程的首次飞行",
+      "ok": true
+    },
+    {
+      "where": "sz1 sub",
+      "text": "北京时间 11 月 20 日 06:30 发射",
+      "kind": "date",
+      "source": "sz1.launch_bjt",
+      "fact": "1999-11-20 06:30",
+      "ok": true
+    },
+    {
+      "where": "sz2 first",
+      "text": "首次在飞船上进行科学实验",
+      "kind": "cut",
+      "source": "sz2.headline",
+      "fact": "我国首次在飞船上进行空间生命科学等领域的实验",
+      "ok": true
+    },
+    {
+      "where": "sz3 first",
+      "text": "飞船状态与载人完全一致",
+      "kind": "cut",
+      "source": "sz3.headline",
+      "fact": "飞船技术状态与载人状态完全一致",
+      "ok": true
+    },
+    {
+      "where": "sz4 first",
+      "text": "突破我国低温发射纪录",
+      "kind": "cut",
+      "source": "sz4.headline",
+      "fact": "突破了我国低温发射的历史纪录",
+      "ok": true
+    },
+    {
+      "where": "sz5 first",
+      "text": "我国首次载人航天飞行",
+      "kind": "cut",
+      "source": "sz5.headline",
+      "fact": "我国首次载人航天飞行",
+      "ok": true
+    },
+    {
+      "where": "sz5 sub",
+      "text": "航天员 杨利伟",
+      "kind": "restated",
+      "source": "sz5.crew",
+      "fact": "杨利伟",
+      "ok": true
+    },
+    {
+      "where": "sz6 first",
+      "text": "第一艘执行多人多天任务",
+      "kind": "cut",
+      "source": "sz6.headline",
+      "fact": "中国第一艘执行多人多天任务的载人飞船",
+      "ok": true
+    },
+    {
+      "where": "sz7 first",
+      "text": "翟志刚完成我国首次空间出舱",
+      "kind": "cut",
+      "source": "sz7.headline",
+      "fact": "航天员翟志刚圆满完成我国首次空间出舱任务",
+      "ok": true
+    },
+    {
+      "where": "sz8 first",
+      "text": "首次无人空间交会对接",
+      "kind": "cut",
+      "source": "sz8.headline",
+      "fact": "我国首次实现无人空间交会对接",
+      "ok": true
+    },
+    {
+      "where": "sz9 first",
+      "text": "首次手控交会对接",
+      "kind": "cut",
+      "source": "sz9.headline",
+      "fact": "我国首次航天员手控交会对接",
+      "ok": true
+    },
+    {
+      "where": "sz10 first",
+      "text": "首次太空授课",
+      "kind": "cut",
+      "source": "sz10.headline",
+      "fact": "我国首次太空授课，王亚平成为首位太空教师",
+      "ok": true
+    },
+    {
+      "where": "sz10 sub",
+      "text": "王亚平成为首位太空教师",
+      "kind": "cut",
+      "source": "sz10.headline",
+      "fact": "我国首次太空授课，王亚平成为首位太空教师",
+      "ok": true
+    },
+    {
+      "where": "sz11 first",
+      "text": "首次中期在轨驻留",
+      "kind": "cut",
+      "source": "sz11.headline",
+      "fact": "首次实现了我国航天员中期在轨驻留",
+      "ok": true
+    },
+    {
+      "where": "sz12 first",
+      "text": "中国人首次进入自己的空间站",
+      "kind": "cut",
+      "source": "sz12.headline",
+      "fact": "中国人首次进入自己的空间站",
+      "ok": true
+    },
+    {
+      "where": "sz13 first",
+      "text": "连续在轨最长纪录",
+      "kind": "cut",
+      "source": "sz13.headline",
+      "fact": "创造了中国航天员连续在轨飞行时间的最长纪录",
+      "ok": true
+    },
+    {
+      "where": "sz14 first",
+      "text": "首次进入问天、梦天",
+      "kind": "cut",
+      "source": "sz14.headline",
+      "fact": "首次进入问天、梦天，开启中国人太空三居室时代",
+      "ok": true
+    },
+    {
+      "where": "sz15 first",
+      "text": "乘组首次在轨轮换",
+      "kind": "cut",
+      "source": "sz15.headline",
+      "fact": "实现航天员乘组首次在轨轮换",
+      "ok": true
+    },
+    {
+      "where": "sz16 first",
+      "text": "载荷专家首次飞行",
+      "kind": "cut",
+      "source": "sz16.headline",
+      "fact": "航天飞行工程师和载荷专家的首次飞行",
+      "ok": true
+    },
+    {
+      "where": "sz17 first",
+      "text": "首次舱外设施维修",
+      "kind": "cut",
+      "source": "sz17.headline",
+      "fact": "我国航天员首次完成在轨航天器舱外设施维修任务",
+      "ok": true
+    },
+    {
+      "where": "sz18 first",
+      "text": "首次在轨水生生态研究",
+      "kind": "cut",
+      "source": "sz18.headline",
+      "fact": "将实施国内首次在轨水生生态研究项目",
+      "ok": true
+    },
+    {
+      "where": "sz19 first",
+      "text": "首次迎来90后访客",
+      "kind": "cut",
+      "source": "sz19.headline",
+      "fact": "浩瀚太空首次迎来中国90后访客",
+      "ok": true
+    },
+    {
+      "where": "sz20 first",
+      "text": "首次换乘飞船平安归来",
+      "kind": "cut",
+      "source": "sz20.headline",
+      "fact": "中国航天员首次通过换乘载人飞船的方式平安归来",
+      "ok": true
+    },
+    {
+      "where": "sz21 first",
+      "text": "交会对接最快纪录",
+      "kind": "cut",
+      "source": "sz21.headline",
+      "fact": "创造了神舟飞船与空间站交会对接的最快纪录",
+      "ok": true
+    },
+    {
+      "where": "sz22 first",
+      "text": "首次应急发射",
+      "kind": "cut",
+      "source": "sz22.headline",
+      "fact": "中国载人航天史上首次应急发射",
+      "ok": true
+    },
+    {
+      "where": "sz23 first",
+      "text": "首次一年期在轨驻留",
+      "kind": "cut",
+      "source": "sz23.headline",
+      "fact": "首次有一名航天员进行一年期在轨驻留",
+      "ok": true
+    },
+    {
+      "where": "sz24 first",
+      "text": "中国空间站首次迎来外籍航天员到访",
+      "kind": "cut",
+      "source": "sz24.headline",
+      "fact": "中国空间站首次迎来外籍航天员到访",
+      "ok": true
+    },
+    {
+      "where": "sz24 sub",
+      "text": "北京时间 11 月 25 日 08:18 发射",
+      "kind": "date",
+      "source": "sz24.launch_bjt",
+      "fact": "2026-11-25 08:18",
+      "ok": true
+    },
+    {
+      "where": "step om number",
+      "text": "约 390 公里",
+      "kind": "number",
+      "source": "program.om_sep_sequence",
+      "fact": "两次调姿、轨返分离，在约 390 公里高度完成",
+      "ok": true
+    },
+    {
+      "where": "step om label",
+      "text": "轨返分离",
+      "kind": "cut",
+      "source": "program.om_sep_sequence",
+      "fact": "两次调姿、轨返分离，在约 390 公里高度完成",
+      "ok": true
+    },
+    {
+      "where": "step sm number",
+      "text": "约 145 公里",
+      "kind": "number",
+      "source": "program.sm_fate",
+      "fact": "约 145 公里高度与返回舱分离，穿越大气层时烧毁",
+      "ok": true
+    },
+    {
+      "where": "step sm label",
+      "text": "推返分离",
+      "kind": "own",
+      "source": "",
+      "fact": "",
+      "ok": true
+    },
+    {
+      "where": "step sm note",
+      "text": "推进舱穿越大气层时烧毁",
+      "kind": "restated",
+      "source": "program.sm_fate",
+      "fact": "约 145 公里高度与返回舱分离，穿越大气层时烧毁",
+      "ok": true
+    },
+    {
+      "where": "step v number",
+      "text": "约 7 公里/秒",
+      "kind": "number",
+      "source": "program.reentry_speed",
+      "fact": "约 100 公里高度，返回舱以约 7 公里每秒的速度冲进大气层",
+      "ok": true
+    },
+    {
+      "where": "step v label",
+      "text": "返回舱冲进大气层",
+      "kind": "cut",
+      "source": "program.reentry_speed",
+      "fact": "约 100 公里高度，返回舱以约 7 公里每秒的速度冲进大气层",
+      "ok": true
+    },
+    {
+      "where": "step bo number",
+      "text": "约 80—40 公里",
+      "kind": "number",
+      "source": "program.blackout",
+      "fact": "约 80 至 40 公里高度，返回舱外形成等离子壳，与地面的无线电通信中断，这一阶段称为「黑障区」",
+      "ok": true
+    },
+    {
+      "where": "step bo label",
+      "text": "黑障区",
+      "kind": "cut",
+      "source": "program.blackout",
+      "fact": "约 80 至 40 公里高度，返回舱外形成等离子壳，与地面的无线电通信中断，这一阶段称为「黑障区」",
+      "ok": true
+    },
+    {
+      "where": "step bo note",
+      "text": "与地面的无线电通信中断",
+      "kind": "cut",
+      "source": "program.blackout",
+      "fact": "约 80 至 40 公里高度，返回舱外形成等离子壳，与地面的无线电通信中断，这一阶段称为「黑障区」",
+      "ok": true
+    },
+    {
+      "where": "step chute number",
+      "text": "约 10 公里",
+      "kind": "number",
+      "source": "program.parachute",
+      "fact": "约 10 公里高度开伞，三级开伞：引导伞、减速伞，最后是主伞",
+      "ok": true
+    },
+    {
+      "where": "step chute label",
+      "text": "开伞",
+      "kind": "cut",
+      "source": "program.parachute",
+      "fact": "约 10 公里高度开伞，三级开伞：引导伞、减速伞，最后是主伞",
+      "ok": true
+    },
+    {
+      "where": "step chute note",
+      "text": "引导伞、减速伞，最后是主伞",
+      "kind": "cut",
+      "source": "program.parachute",
+      "fact": "约 10 公里高度开伞，三级开伞：引导伞、减速伞，最后是主伞",
+      "ok": true
+    },
+    {
+      "where": "step area number",
+      "text": "1200 平方米",
+      "kind": "number",
+      "source": "program.main_chute",
+      "fact": "1200 平方米的主伞打开后，下降速度降到每秒 7 到 8 米",
+      "ok": true
+    },
+    {
+      "where": "step area label",
+      "text": "主伞",
+      "kind": "cut",
+      "source": "program.main_chute",
+      "fact": "1200 平方米的主伞打开后，下降速度降到每秒 7 到 8 米",
+      "ok": true
+    },
+    {
+      "where": "step area note",
+      "text": "下降速度降到每秒 7 到 8 米",
+      "kind": "cut",
+      "source": "program.main_chute",
+      "fact": "1200 平方米的主伞打开后，下降速度降到每秒 7 到 8 米",
+      "ok": true
+    },
+    {
+      "where": "step retro number",
+      "text": "距地面 1 米左右",
+      "kind": "number",
+      "source": "program.landing",
+      "fact": "距地面 1 米左右，4 个着陆反推发动机同时点火，以每秒 2 米左右的速度安全着陆",
+      "ok": true
+    },
+    {
+      "where": "step retro label",
+      "text": "4 个着陆反推发动机同时点火",
+      "kind": "cut",
+      "source": "program.landing",
+      "fact": "距地面 1 米左右，4 个着陆反推发动机同时点火，以每秒 2 米左右的速度安全着陆",
+      "ok": true
+    },
+    {
+      "where": "step retro note",
+      "text": "以每秒 2 米左右的速度安全着陆",
+      "kind": "cut",
+      "source": "program.landing",
+      "fact": "距地面 1 米左右，4 个着陆反推发动机同时点火，以每秒 2 米左右的速度安全着陆",
+      "ok": true
+    },
+    {
+      "where": "cover title",
+      "text": "神舟",
+      "kind": "own",
+      "source": "",
+      "fact": "",
+      "ok": true
+    },
+    {
+      "where": "cover span",
+      "text": "1999—2026",
+      "kind": "own",
+      "source": "sz1.launch_bjt 1999-11-20 06:30 · sz24.launch_bjt 2026-11-25 08:18",
+      "fact": "",
+      "ok": true
+    },
+    {
+      "where": "cover promise",
+      "text": "二十七年，二十四艘神舟，一次看完",
+      "kind": "own",
+      "source": "27 years from the launch years; 24 = the flights in missions.json",
+      "fact": "",
+      "ok": true
+    },
+    {
+      "where": "cover note",
+      "text": "三维示意动画，非实拍",
+      "kind": "own",
+      "source": "what the film is",
+      "fact": "",
+      "ok": true
+    },
+    {
+      "where": "turn",
+      "text": "每一次出发，都要回家",
+      "kind": "own",
+      "source": "the film's premise, not a claim about any flight",
+      "fact": "",
+      "ok": true
+    },
+    {
+      "where": "payoff",
+      "text": "二十七年，二十四次出发",
+      "kind": "own",
+      "source": "27 years; 24 flights",
+      "fact": "",
+      "ok": true
+    },
+    {
+      "where": "end disclaimer",
+      "text": "三维示意动画，非实拍 · 非官方科普作品",
+      "kind": "own",
+      "source": "what the film is",
+      "fact": "",
+      "ok": true
+    },
+    {
+      "where": "end domain (international cut)",
+      "text": "shenzhou.win",
+      "kind": "own",
+      "source": "the site",
+      "fact": "",
+      "ok": true
+    }
+  ],
+  "failures": []
+}

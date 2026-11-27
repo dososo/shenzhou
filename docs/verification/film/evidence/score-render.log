@@ -1,0 +1,104 @@
+[record.log] re-rendering 892 recorded calls from film/score/events.json (no new recording)
+[record.log] timeline 89 s · 861 updates · 31 cues
+[record.log] chapters: orbit 0.0–5.2 s | fleet 5.2–46.2 s | om-sep 46.2–52.8 s | sm-sep 52.8–57.3 s | reentry 57.3–65.3 s | home 65.3–75.9 s | fleet 75.9–89.0 s
+[render.log] audio module src/scripts/audio.ts sha256 1026c022d613f42743850263b8a5433cc61170a2d972bbe889c451e43fc674f3
+[render.log] OfflineAudioContext 48000 Hz stereo, 89 s, 892 suspension points; render 5411 / 5261 / 5839 ms (full / without bells / without effects)
+[render.log] float render: sample peak -1.90 dBFS, RMS -20.46 dBFS, DC 3.67e-7, samples ≥ 1.0: 0, max sample step 0.731
+[render.log] 16-bit WAV (TPDF dither): 17088044 bytes, clipped samples 0, sha256 8dd7c396d76ffa3b3b90115a0e147915c4ce5d874a3f78331f7e364478093b34 (kept at <tmp> not in the repo)
+[render.log] component WAVs (mono mid, for loudness margins): <tmp> <tmp> <tmp> <tmp>
+[render.log] method check: max |full − without bells| before the first bell (8.84 s) = 2.98e-7 (one 16-bit step = 3.05e-5)
+[loudness.log] ffmpeg ebur128 on <tmp>
+[loudness.log] Summary:
+[loudness.log] 
+[loudness.log]   Integrated loudness:
+[loudness.log]     I:         -18.6 LUFS
+[loudness.log]     Threshold: -28.7 LUFS
+[loudness.log] 
+[loudness.log]   Loudness range:
+[loudness.log]     LRA:         7.5 LU
+[loudness.log]     Threshold: -38.6 LUFS
+[loudness.log]     LRA low:   -21.5 LUFS
+[loudness.log]     LRA high:  -14.0 LUFS
+[loudness.log] 
+[loudness.log]   True peak:
+[loudness.log]     Peak:       -0.8 dBFS
+[loudness.log] video:0KiB audio:16688KiB subtitle:0KiB other streams:0KiB global headers:0KiB muxing overhead: unknown
+[loudness.log] size=N/A time=00:01:29.00 bitrate=N/A speed= 299x elapsed=0:00:00.29
+[astats.log] Overall
+[astats.log] DC offset: 0.000000
+[astats.log] Min level: -24917.000000
+[astats.log] Max level: 26322.000000
+[astats.log] Min difference: 0.000000
+[astats.log] Max difference: 23956.000000
+[astats.log] Mean difference: 174.286246
+[astats.log] RMS difference: 341.339091
+[astats.log] Peak level dB: -1.902356
+[astats.log] RMS level dB: -20.458699
+[astats.log] RMS peak dB: -9.005123
+[astats.log] RMS through dB: -66.266857
+[astats.log] Flat factor: 2.922561
+[astats.log] Peak count: 2.500000
+[astats.log] Abs Peak count: 1.000000
+[astats.log] Noise floor dB: -52.807508
+[astats.log] Noise floor count: 105.500000
+[astats.log] Entropy: 0.815081
+[astats.log] Bit depth: 15/16/16/16
+[astats.log] Number of samples: 4272000
+[loudness.log] chapter orbit       0.0–   5.2 s  mean S -20.9 LUFS  max S -17.1  max M -10.8  sample peak -2.4 dBFS
+[loudness.log] chapter fleet       5.2–  46.2 s  mean S -18.9 LUFS  max S -17.2  max M -14.8  sample peak -5.3 dBFS
+[loudness.log] chapter om-sep     46.2–  52.8 s  mean S -20.2 LUFS  max S -19.5  max M -17  sample peak -2 dBFS
+[loudness.log] chapter sm-sep     52.8–  57.3 s  mean S -20.3 LUFS  max S -19.9  max M -16.4  sample peak -2 dBFS
+[loudness.log] chapter reentry    57.3–  65.3 s  mean S -15.6 LUFS  max S -13.7  max M -13.3  sample peak -2.5 dBFS
+[loudness.log] chapter home       65.3–  75.9 s  mean S -17.7 LUFS  max S -13.8  max M -13.8  sample peak -1.9 dBFS
+[loudness.log] chapter fleet      75.9–  89.0 s  mean S -20.6 LUFS  max S -18.3  max M -15  sample peak -3.2 dBFS
+[cues.log]    2.28 s  ignite  over bed 10.6 LU (K-weighted momentary)   full-mix lift n/a (fade-in)
+[cues.log]    5.28 s  whoosh  over bed 3.9 LU (K-weighted momentary)   full-mix lift 5.1 LU
+[cues.log]   48.28 s  sep     over bed 1.4 LU (K-weighted momentary)   full-mix lift 3 LU
+[cues.log]   53.18 s  sep     over bed 1.2 LU (K-weighted momentary)   full-mix lift 4.8 LU
+[cues.log]   66.78 s  chute   over bed 0.5 LU (K-weighted momentary)   full-mix lift -0.9 LU
+[cues.log]   75.13 s  sep     over bed 0.8 LU (K-weighted momentary)   full-mix lift 5.8 LU
+[cues.log]   75.88 s  whoosh  over bed 1.9 LU (K-weighted momentary)   full-mix lift 5.1 LU
+[cues.log] counts: {"ignite":1,"whoosh":2,"bell":24,"dock":0,"sep":3,"chute":1} (tick ×0)
+[cues.log] ignite (sound switching on): loudest momentary value in the first 3 s -10.8 LUFS vs the tour's max short-term -13.7 LUFS
+[bells.log] SZ01 uncrewed    8.84 s  D4   expected  293.66 Hz  measured  293.66 Hz  +0.0 cents  band SMR 8.7 dB  over bed 4.5 LU  (broadband 2.3 dB)
+[bells.log] SZ02 uncrewed   11.24 s  D4   expected  293.66 Hz  measured  293.66 Hz  +0.0 cents  band SMR 5.4 dB  over bed 2.3 LU  (broadband 0.5 dB)
+[bells.log] SZ03 uncrewed   12.64 s  E4   expected  329.63 Hz  measured  329.63 Hz  +0.0 cents  band SMR 9 dB  over bed 2.4 LU  (broadband 0.2 dB)
+[bells.log] SZ04 uncrewed   13.94 s  E4   expected  329.63 Hz  measured  329.63 Hz  +0.0 cents  band SMR 12.8 dB  over bed 4.4 LU  (broadband 2.8 dB)
+[bells.log] SZ05 crewed     15.24 s  F4   expected  349.23 Hz  measured  349.23 Hz  +0.0 cents  band SMR 8.1 dB  over bed 4.5 LU  (broadband 1.7 dB)
+[bells.log] SZ06 crewed     17.84 s  F4   expected  349.23 Hz  measured  349.23 Hz  +0.0 cents  band SMR 14.8 dB  over bed 4.9 LU  (broadband 1.7 dB)
+[bells.log] SZ07 crewed     19.34 s  A4   expected  440.00 Hz  measured  440.00 Hz  +0.0 cents  band SMR 12.6 dB  over bed 6 LU  (broadband 3.5 dB)
+[bells.log] SZ08 uncrewed   21.24 s  A4   expected  440.00 Hz  measured  440.00 Hz  +0.0 cents  band SMR 14.6 dB  over bed 4.1 LU  (broadband 1.8 dB)
+[bells.log] SZ09 crewed     22.64 s  A4   expected  440.00 Hz  measured  440.00 Hz  +0.0 cents  band SMR 15.6 dB  over bed 5.9 LU  (broadband 3.8 dB)
+[bells.log] SZ10 crewed     24.04 s  C5   expected  523.25 Hz  measured  523.25 Hz  +0.0 cents  band SMR 14.4 dB  over bed 5.1 LU  (broadband 2.6 dB)
+[bells.log] SZ11 crewed     25.94 s  C5   expected  523.25 Hz  measured  523.25 Hz  +0.0 cents  band SMR 17.6 dB  over bed 5.3 LU  (broadband 3.5 dB)
+[bells.log] SZ12 crewed     27.24 s  D5   expected  587.33 Hz  measured  587.33 Hz  +0.0 cents  band SMR 12 dB  over bed 4.6 LU  (broadband 2.3 dB)
+[bells.log] SZ13 crewed     29.44 s  D5   expected  587.33 Hz  measured  587.33 Hz  +0.0 cents  band SMR 7.1 dB  over bed 3.4 LU  (broadband 0.8 dB)
+[bells.log] SZ14 crewed     30.64 s  E5   expected  659.26 Hz  measured  659.26 Hz  +0.0 cents  band SMR 5.5 dB  over bed 4.4 LU  (broadband 2 dB)
+[bells.log] SZ15 crewed     31.84 s  E5   expected  659.26 Hz  measured  659.26 Hz  +0.0 cents  band SMR 8.1 dB  over bed 3.8 LU  (broadband 1 dB)
+[bells.log] SZ16 crewed     32.99 s  F#5  expected  739.99 Hz  measured  739.99 Hz  +0.0 cents  band SMR 9.4 dB  over bed 4.4 LU  (broadband 0.8 dB)
+[bells.log] SZ17 crewed     34.14 s  F#5  expected  739.99 Hz  measured  739.99 Hz  +0.0 cents  band SMR 7.2 dB  over bed 4.1 LU  (broadband 0.5 dB)
+[bells.log] SZ18 crewed     35.24 s  F#5  expected  739.99 Hz  measured  739.99 Hz  +0.0 cents  band SMR 11.9 dB  over bed 4.1 LU  (broadband 1 dB)
+[bells.log] SZ19 crewed     36.34 s  A5   expected  880.00 Hz  measured  880.00 Hz  +0.0 cents  band SMR 19.9 dB  over bed 6.5 LU  (broadband 4.1 dB)
+[bells.log] SZ20 crewed     37.39 s  A5   expected  880.00 Hz  measured  880.00 Hz  +0.0 cents  band SMR 15.4 dB  over bed 5.4 LU  (broadband 2.4 dB)
+[bells.log] SZ21 crewed     38.44 s  B5   expected  987.77 Hz  measured  987.77 Hz  +0.0 cents  band SMR 13.1 dB  over bed 5.3 LU  (broadband 2.4 dB)
+[bells.log] SZ22 uncrewed   39.44 s  B5   expected  987.77 Hz  measured  987.77 Hz  +0.0 cents  band SMR 6.9 dB  over bed 3.6 LU  (broadband 0.7 dB)
+[bells.log] SZ23 crewed     40.44 s  D6   expected 1174.66 Hz  measured 1174.66 Hz  +0.0 cents  band SMR 13.3 dB  over bed 3.2 LU  (broadband 0 dB)
+[bells.log] SZ24 crewed     42.29 s  D6   expected 1174.66 Hz  measured 1174.66 Hz  +0.0 cents  band SMR 16 dB  over bed 5 LU  (broadband 1 dB)
+[checks.log] FAIL  A1   true peak: -0.8 (≤ -1 dBTP)
+[checks.log] PASS  A2   clipped samples in the 16-bit export: 0 (= 0)
+[checks.log] PASS  A3   integrated loudness: -18.6 (-24 … -16 LUFS)
+[checks.log] PASS  A4   loudest 3-second stretch (max short-term loudness): -13.7 (≤ -12 LUFS)
+[checks.log] PASS  A5   music bed never drops out (min momentary loudness after 3 s): -24.1 (≥ -45 LUFS)
+[checks.log] PASS  A6   DC offset: 3.67e-7 (|dc| < 0.001)
+[checks.log] FAIL  A7   effect inventory over the tour: {"ignite":1,"whoosh":2,"bell":24,"dock":0,"sep":3,"chute":1} ({"ignite":1,"whoosh":7,"bell":24,"dock":1,"sep":2,"chute":1})
+[checks.log] PASS  A8   mission bells ring once each, SZ1 → SZ24 in order: 0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23 (0…23)
+[checks.log] PASS  A9   every bell sounds its score note: worst 0 cents (|cents| ≤ 20)
+[checks.log] PASS  A10  every bell stands clear of the bed inside its own third-octave band: lowest 5.4 dB (≥ 3 dB)
+[checks.log] PASS  A11  every bell is present but never piercing (K-weighted momentary loudness over the bed): 2.3 … 6.5 LU (-3 … 8 LU)
+[checks.log] PASS  A12  effects are heard but do not startle (K-weighted momentary loudness over the bed): whoosh@5.3s 3.9; sep@48.3s 1.4; sep@53.2s 1.2; chute@66.8s 0.5; sep@75.1s 0.8; whoosh@75.9s 1.9 (-3 … 8 LU)
+[checks.log] PASS  A13  method: full and without-bells renders agree before the first bell: 2.98e-7 (< 3.05e-5 (one 16-bit step))
+[checks.log] PASS  A14  no page errors while recording: 0 (0)
+[checks.log] status FAIL
+
+audio verification FAIL → film/score/verify/results.json
+verify-audio exit 1 (1 is expected from A7 alone)

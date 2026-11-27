@@ -1,0 +1,70 @@
+# 最终门禁第四次运行 · 构建 7c5455a77c10be04d9fd35320d05629ca9158c1504a2110a51871b60790e54ef（第七批之后）
+# gate start 2026-11-27 14:44:34 北京时间
+# gate end 2026-11-27 15:20:33 北京时间
+# 命令：node scripts/verify-layout.mjs --out docs/verification/layout（8 个视口、三种走法、测对比度）
+# 结论：未通过。7 个视口全部为 0；768 × 1024 历程章有 1 处叠字、1 处虚影，都是轨道头船名标签的过渡瞬间：
+#   叠字：滚轮连滚后约 440 ms，标签跟着轨道头滑到大号编号「17」上，还在过渡中（不透明度 0.45），压着「7」。
+#   虚影：换船后约 181 ms，新船名「神舟十八号」淡入，旧卡片「神舟十七号」的标题行还没淡完（0.18），标签叠在「任务」上。
+#   两处都与第七批（首屏转台）无关：历程章里飞船隐藏，标签的摆位也不看飞船。第八批修了这两种过渡，重新构建、重跑（见 VERIFICATION_REPORT.md）。
+# 本目录：results.json、layout.log、shots/（两张失败截图，原样挪来）和下面的控制台输出原文。
+
+build 7c5455a77c10be04d9fd35320d05629ca9158c1504a2110a51871b60790e54ef (4 html/css/js files under dist/)
+  wheel pass met resistance at y 0, 15957, 17685, 18675, 19665, 20565, 21555, 22725, 23625
+
+== 1440x900: 794 samples · 0 clashes · 0 ghosts · 0 axis marks on text · 0 cut · contrast 0 fails / 2192 lines · 0 labels on the craft · 0 page errors · copy after 416–1104 ms (median 669)
+  craft 50.4% of target (1673 px²)  [snap 29 (f 4.000)]  「对接口DOCKING PORT」 box 902,89,89,37 on 738,108,380,296
+  lowest 4.63 (min 4.5)  「冲进大气层」 span.tw-alt__l [snap 30 (f 5.000)]
+  lowest 4.92 (min 4.5)  「抛防热大底」 span.tw-alt__l [snap 33 (f 8.000)]
+  lowest 5.29 (min 4.5)  「指令长」 em.mono [snap 8 (f 1.255)]
+  lowest 5.38 (min 4.5)  「三级开伞」 span.tw-alt__l [snap 33 (f 8.000)]
+  wheel pass met resistance at y 0, 18144, 19149, 21222, 22410, 23598, 24678, 25866, 27270, 28350
+
+== 1920x1080: 842 samples · 0 clashes · 0 ghosts · 0 axis marks on text · 0 cut · contrast 0 fails / 2193 lines · 0 labels on the craft · 0 page errors · copy after 480–1099 ms (median 658)
+  lowest 5.29 (min 4.5)  「指令长」 em.mono [snap 8 (f 1.255)]
+  lowest 5.69 (min 4.5)  「抛防热大底」 span.tw-alt__l [snap 33 (f 8.000)]
+  lowest 6.22 (min 4.5)  「6 公里」 span.tw-alt__a [snap 33 (f 8.000)]
+  lowest 6.23 (min 4.5)  「推返」 span.tw-nav__l [snap 0 (f 0.000)]
+
+== 1280x720: 746 samples · 0 clashes · 0 ghosts · 0 axis marks on text · 0 cut · contrast 0 fails / 2192 lines · 0 labels on the craft · 0 page errors · copy after 403–1097 ms (median 657)
+  lowest 5.00 (min 4.5)  「抛防热大底」 span.tw-alt__l [snap 33 (f 8.000)]
+  lowest 5.16 (min 4.5)  「反推着陆」 span.tw-alt__l [snap 33 (f 8.000)]
+  lowest 5.25 (min 4.5)  「推返」 span.tw-nav__l [snap 0 (f 0.000)]
+  lowest 5.25 (min 4.5)  「黑障区」 span.tw-alt__l [snap 33 (f 8.000)]
+  wheel pass met resistance at y 0, 2542, 3658, 4551, 5443, 6336, 7229, 8122, 9015, 9908, 10800, 11693, 12586, 13479, 14372, 15264, 16157, 17050, 17943, 18835, 19728, 20621, 21514, 22407, 23299, 24192, 25531, 28296, 29880, 31464, 32904, 34488, 36360, 37800
+
+== 2560x1440: 1250 samples · 0 clashes · 0 ghosts · 0 axis marks on text · 0 cut · contrast 0 fails / 2193 lines · 0 labels on the craft · 0 page errors · copy after 474–1095 ms (median 666)
+  lowest 5.29 (min 4.5)  「指令长」 em.mono [snap 8 (f 1.255)]
+  lowest 5.61 (min 4.5)  「抛防热大底」 span.tw-alt__l [snap 33 (f 8.000)]
+  lowest 6.10 (min 4.5)  「6 公里」 span.tw-alt__a [snap 33 (f 8.000)]
+  lowest 6.17 (min 4.5)  「推返」 span.tw-nav__l [snap 0 (f 0.000)]
+
+== 1366x657: 754 samples · 0 clashes · 0 ghosts · 0 axis marks on text · 0 cut · contrast 0 fails / 2190 lines · 0 labels on the craft · 0 page errors · copy after 410–1103 ms (median 662)
+  lowest 5.09 (min 4.5)  「推返」 span.tw-nav__l [snap 0 (f 0.000)]
+  lowest 5.29 (min 4.5)  「指令长」 em.mono [snap 8 (f 1.255)]
+  lowest 5.37 (min 4.5)  「06」 span.mono [snap 0 (f 0.000)]
+  lowest 5.41 (min 4.5)  「三级开伞」 span.tw-alt__l [snap 31 (f 6.000)]
+  wheel pass met resistance at y 1, 17204, 18156, 20122, 21249, 22375, 23399, 24525, 25857, 26881
+
+== 768x1024: 938 samples · 1 clashes · 1 ghosts · 0 axis marks on text · 0 cut · contrast 0 fails / 2149 lines · 0 labels on the craft · 0 page errors · copy after 336–1098 ms (median 656)
+  CLASH  21% ×1  [wheel burst 20 +440ms fleet/mission]  「7」 span in .tw-odo__s (1)  ⟂  「神舟十七号」 span in .tw-headtag (0.45)  → docs/verification/layout/evidence/shots/768x1024-clash-01.png
+  GHOST  61% ×1  [stops snap 20 (f 1.691) +181ms fleet]  「任务」 p.fc__head (0.18)  ⟂  「神舟十八号」 span in .tw-headtag (0.48)  → docs/verification/layout/evidence/shots/768x1024-ghost-01.png
+  lowest 5.10 (min 4.5)  「1999—2026」 span in .tw-kick [snap 0 (f 0.000)]
+  lowest 5.29 (min 4.5)  「指令长」 em.mono [snap 8 (f 1.255)]
+  lowest 5.43 (min 4.5)  「ORBITAL MODULE SEPARATION」 span in .tw-kick [snap 30 (f 5.000)]
+  lowest 5.71 (min 4.5)  「SERVICE MODULE SEPARATION」 span in .tw-kick [snap 31 (f 6.000)]
+  wheel pass met resistance at y 1, 14965, 16585, 17514, 19286, 20214, 22155
+
+== 390x844: 882 samples · 0 clashes · 0 ghosts · 0 axis marks on text · 0 cut · contrast 0 fails / 876 lines · 0 labels on the craft · 0 page errors · copy after 311–1088 ms (median 650)
+  lowest 5.28 (min 4.5)  「指令长」 em.mono [snap 25 (f 1.873)]
+  lowest 5.93 (min 4.5)  「1999—2026」 span in .tw-kick [snap 0 (f 0.000)]
+  lowest 6.05 (min 4.5)  「声音 · 关」 span.mono [snap 33 (f 8.000)]
+  lowest 6.86 (min 4.5)  「·」 span.tw-hint__sep [snap 0 (f 0.000)]
+
+== 390x664: 818 samples · 0 clashes · 0 ghosts · 0 axis marks on text · 0 cut · contrast 0 fails / 876 lines · 0 labels on the craft · 0 page errors · copy after 314–1107 ms (median 647)
+  lowest 5.28 (min 4.5)  「指令长」 em.mono [snap 8 (f 1.255)]
+  lowest 5.47 (min 4.5)  「声音 · 关」 span.mono [snap 33 (f 8.000)]
+  lowest 5.94 (min 4.5)  「1999—2026」 span in .tw-kick [snap 0 (f 0.000)]
+  lowest 6.43 (min 4.5)  「神舟」 span.tw-brand__n [snap 33 (f 8.000)]
+
+layout FAIL: {"clashes":1,"ghosts":1,"marks_on_text":0,"cut":0,"contrast_fails":0,"contrast_lines":14861,"labels_on_craft":0,"page_errors":0,"samples":7024}
+exit 1

@@ -1,0 +1,15 @@
+   0.18 s  ignite  over bed 5.6 LU (K-weighted momentary)   full-mix lift n/a (fade-in)
+   6.25 s  tick    over bed -12.5 LU (K-weighted momentary)   full-mix lift 3.4 LU
+   7.45 s  whoosh  over bed 3 LU (K-weighted momentary)   full-mix lift 5.9 LU
+  97.03 s  whoosh  over bed 2.7 LU (K-weighted momentary)   full-mix lift 5.5 LU
+ 103.08 s  whoosh  over bed 2.7 LU (K-weighted momentary)   full-mix lift 5.8 LU
+ 103.33 s  dock    over bed 2.5 LU (K-weighted momentary)   full-mix lift 5.6 LU
+ 109.17 s  sep     over bed 3.3 LU (K-weighted momentary)   full-mix lift 6 LU
+ 109.28 s  whoosh  over bed 3.3 LU (K-weighted momentary)   full-mix lift 6.1 LU
+ 115.34 s  sep     over bed 2.4 LU (K-weighted momentary)   full-mix lift 5.8 LU
+ 115.47 s  whoosh  over bed 2.3 LU (K-weighted momentary)   full-mix lift 5.8 LU
+ 121.69 s  whoosh  over bed -2.4 LU (K-weighted momentary)   full-mix lift 7.8 LU
+ 127.84 s  chute   over bed 1.6 LU (K-weighted momentary)   full-mix lift 0.7 LU
+ 127.89 s  whoosh  over bed 1.6 LU (K-weighted momentary)   full-mix lift 0.7 LU
+counts: {"ignite":1,"whoosh":7,"bell":24,"dock":1,"sep":2,"chute":1} (tick ×1)
+ignite (sound switching on): loudest momentary value in the first 3 s -19.6 LUFS vs the tour's max short-term -13.7 LUFS

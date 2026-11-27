@@ -1,0 +1,168 @@
+{
+  "schema_version": 1,
+  "generated": "2026-11-27 20:14:26 北京时间",
+  "tool": "film/verify-render.py",
+  "status": "PASS",
+  "files": {
+    "intl": {
+      "file": "shenzhou_promo_intl.mp4",
+      "bytes": 126418553,
+      "sha256": "373bfbbdb2d45242fa3320b41c959424ad6181a1316e028e5ac0d96d91f20d3a",
+      "duration_s": 86.0,
+      "video": {
+        "codec": "h264",
+        "profile": "High",
+        "pix_fmt": "yuv420p",
+        "size": [
+          1920,
+          1080
+        ],
+        "fps": "30/1",
+        "frames": 2580,
+        "bit_rate": 11558582
+      },
+      "audio": {
+        "codec": "aac",
+        "sample_rate": 48000,
+        "channels": 2,
+        "bit_rate": 194155
+      }
+    },
+    "cn": {
+      "file": "shenzhou_promo_cn.mp4",
+      "bytes": 126374857,
+      "sha256": "6aa154c235476601f2a42980341dd15d95a2aab0492579ac4e45cf6cb838efa3",
+      "duration_s": 86.0,
+      "video": {
+        "codec": "h264",
+        "profile": "High",
+        "pix_fmt": "yuv420p",
+        "size": [
+          1920,
+          1080
+        ],
+        "fps": "30/1",
+        "frames": 2580,
+        "bit_rate": 11554518
+      },
+      "audio": {
+        "codec": "aac",
+        "sample_rate": 48000,
+        "channels": 2,
+        "bit_rate": 194155
+      }
+    }
+  },
+  "checks": [
+    {
+      "id": "R1",
+      "name": "streams",
+      "status": "PASS",
+      "detail": {
+        "intl": "h264 High yuv420p 1920x1080 30/1 fps 2580 frames 86.000 s; aac 48000 Hz 2 ch",
+        "cn": "h264 High yuv420p 1920x1080 30/1 fps 2580 frames 86.000 s; aac 48000 Hz 2 ch"
+      }
+    },
+    {
+      "id": "R2",
+      "name": "length <= 90 s",
+      "status": "PASS",
+      "detail": {
+        "intl": "86.000 s",
+        "cn": "86.000 s"
+      }
+    },
+    {
+      "id": "R3",
+      "name": "loudness",
+      "status": "PASS",
+      "detail": {
+        "intl": {
+          "I_lufs": -15.1,
+          "LRA_lu": 7.3,
+          "true_peak_dbtp": -1.4
+        },
+        "cn": {
+          "I_lufs": -15.1,
+          "LRA_lu": 7.3,
+          "true_peak_dbtp": -1.4
+        }
+      }
+    },
+    {
+      "id": "R4",
+      "name": "black only where planned",
+      "status": "PASS",
+      "detail": {
+        "planned": [
+          73.05,
+          73.85
+        ],
+        "intl": {
+          "spans": [
+            [
+              73.067,
+              73.867
+            ]
+          ],
+          "outside_plan": []
+        },
+        "cn": {
+          "spans": [
+            [
+              73.067,
+              73.867
+            ]
+          ],
+          "outside_plan": []
+        }
+      }
+    },
+    {
+      "id": "R5",
+      "name": "the cuts differ only from the domain line on",
+      "status": "PASS",
+      "detail": {
+        "frames_compared": 2580,
+        "max_pixel_diff_before_81.7s": 7.0,
+        "first_frame_differing": 2452,
+        "first_differing_s": 81.733,
+        "mean_diff_after": 0.315
+      }
+    },
+    {
+      "id": "R6",
+      "name": "first frame is the cover",
+      "status": "PASS",
+      "detail": {
+        "mean_luma": 72.16,
+        "max_luma": 220,
+        "png": "evidence/first-frame-intl.png"
+      }
+    },
+    {
+      "id": "R7",
+      "name": "no address on screen but the gated domain line",
+      "status": "PASS",
+      "detail": {
+        "other_hits": [],
+        "domain_lines": [
+          {
+            "file": "film/hf/index.html",
+            "text": "shenzhou.win"
+          }
+        ],
+        "domain_line_gated_by_variable": true,
+        "files_scanned": [
+          "film/hf/index.html",
+          "film/hf/compositions/cover.html",
+          "film/hf/compositions/endcard.html",
+          "film/hf/compositions/fleet.html",
+          "film/hf/compositions/payoff.html",
+          "film/hf/compositions/ret.html",
+          "film/hf/compositions/turn.html"
+        ]
+      }
+    }
+  ]
+}

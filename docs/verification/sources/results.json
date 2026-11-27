@@ -1,0 +1,569 @@
+{
+  "schema_version": "1.1",
+  "checked_at": "2026-11-27T17:51:00+08:00",
+  "step": "第 6 步「上线前补齐」· 出处一节修复 · 执行方 Claude Code",
+  "data_sha256": {
+    "src/data/sources.json": "1ce3386ff1ee0ecd5733eb5740f7063da8ec86d52684530e8d79f368a85adaa1",
+    "src/data/missions.json": "e41d9a0706069bd6bbba38d53700e1591f64ee29fbcd53394ed9face38949b4c"
+  },
+  "build_fingerprint": "a12ce76b19b71843d7468cf6da99a4a38f1b42069e774fa375cfa642aac4d3ef",
+  "build_fingerprint_note": "第 3 轮只改了 sources.json 里不上页面的 access 备注；上线前用同一份数据重新构建，指纹必须仍是这个值",
+  "before": {
+    "page_items": 259,
+    "distinct_pages_on_page": 195,
+    "records": 269,
+    "verified_fact_source_pairs": 544
+  },
+  "after": {
+    "page_items": 194,
+    "distinct_pages_on_page": 194,
+    "records": 264,
+    "pages_in_data": 196,
+    "verified_fact_source_pairs": 537,
+    "labelled_pages": 3,
+    "records_marked_not_reread": 88,
+    "note": "数据里有 196 个网址，其中 2 个只被未上页面的事实引用（例如 sz23.S10 只支撑待确认条目），所以页面列 194 条"
+  },
+  "rounds": [
+    {
+      "round": 1,
+      "spec": "fixes.json",
+      "log": "evidence/fix-sources.log",
+      "total": 105,
+      "titles": {
+        "pages": 18,
+        "records": 23
+      },
+      "dates": 11,
+      "labels": {
+        "pages": 3,
+        "records": 8
+      },
+      "suffix_trims": 48,
+      "uncited": 6,
+      "records_dropped": 4,
+      "stale_access_notes_replaced": 5
+    },
+    {
+      "round": 2,
+      "spec": "fixes-2.json",
+      "log": "evidence/fix-sources-2.log",
+      "total": 13,
+      "uncited": 1,
+      "records_dropped": 1,
+      "stale_access_notes_replaced": 9,
+      "fact_notes_edited": 2,
+      "why": "复查调研时只看过搜索摘要、没有打开原文的出处：页面用到的 9 页逐页打开核对；sz15.S16 是视频页，撤下"
+    },
+    {
+      "round": 3,
+      "spec": "fixes-3.json",
+      "log": "evidence/fix-sources-3.log",
+      "total": 1,
+      "stale_access_notes_replaced": 1,
+      "why": "sz15.story 撤下 S16 之后剩下的 S9，主线程打开原文核对，三句都在"
+    }
+  ],
+  "support_checks": [
+    {
+      "pair": "sz9.docking@sz9.S11",
+      "verdict": "partial",
+      "read_by": "subagent (web-reader)",
+      "main_thread": "主线程 web-reader 复读剩下的 S6：「航天员刘旺操作平移和姿态控制手柄」；S5：「天宫一号与神舟九号成功实现自动交会对接」",
+      "action": "uncited",
+      "why": "该页是神舟十号第一场新闻发布会实录，只把神舟八号、神舟九号合计说成「共4次交会对接」，没有分到神舟九号，也没有刘旺；这条事实的 S5、S6 是两次对接当天的报道，S6 原文「航天员刘旺操作平移和姿态控制手柄」",
+      "round": 1
+    },
+    {
+      "pair": "sz11.duration@sz11.S10",
+      "verdict": "supports",
+      "read_by": "subagent (web-reader)",
+      "main_thread": "",
+      "action": "kept",
+      "why": "",
+      "round": 1
+    },
+    {
+      "pair": "sz12.headline@sz12.S15",
+      "verdict": "supports",
+      "read_by": "subagent (web-reader)",
+      "main_thread": "",
+      "action": "kept",
+      "why": "",
+      "round": 1
+    },
+    {
+      "pair": "sz17.story@sz17.S12",
+      "verdict": "supports",
+      "read_by": "subagent (web-reader)",
+      "main_thread": "",
+      "action": "kept",
+      "why": "",
+      "round": 1
+    },
+    {
+      "pair": "sz20.eva@sz20.S10",
+      "verdict": "partial",
+      "read_by": "subagent (web-reader)",
+      "main_thread": "",
+      "action": "kept",
+      "why": "保留：总数「4次」只有这一页写明，各次人员和时长由 S6–S9 支持",
+      "round": 1
+    },
+    {
+      "pair": "sz21.crew@sz21.S9",
+      "verdict": "supports",
+      "read_by": "subagent (web-reader)",
+      "main_thread": "",
+      "action": "kept",
+      "why": "",
+      "round": 1
+    },
+    {
+      "pair": "sz21.eva@sz21.S11",
+      "verdict": "no",
+      "read_by": "subagent (web-reader)",
+      "main_thread": "主线程 web-reader 复读该页：只写到 2025-12-09 一次出舱；curl 复读 S8：「乘组进行了3次出舱活动」",
+      "action": "uncited",
+      "why": "该页是神舟二十号返回的消息，只写到 2025-12-09 那一次出舱，没有出舱次数、人员和时长；S5–S7 是三次出舱各自的报道，S8 原文「乘组进行了3次出舱活动」",
+      "round": 1
+    },
+    {
+      "pair": "sz21.story@sz21.S11",
+      "verdict": "partial",
+      "read_by": "subagent (web-reader)",
+      "main_thread": "主线程 web-reader 复读该页（裂纹用途）；curl 复读 S5：「顺利完成了神舟二十号飞船返回舱舷窗巡检拍照」",
+      "action": "kept",
+      "why": "保留：「配合舷窗裂纹的应急处置」由这一页支持，「第一次出舱」「巡检拍照」由 S5 支持",
+      "round": 1
+    },
+    {
+      "pair": "sz22.headline@sz22.S7",
+      "verdict": "supports",
+      "read_by": "subagent (web-reader)",
+      "main_thread": "主线程 web-reader 复读：「中国载人航天史上首次应急发射取得圆满成功」",
+      "action": "kept",
+      "why": "",
+      "round": 1
+    },
+    {
+      "pair": "sz22.return_note@sz22.S7",
+      "verdict": "partial",
+      "read_by": "subagent (web-reader)",
+      "main_thread": "主线程 web-reader 复读该页；curl 复读 S1：三句都在",
+      "action": "uncited",
+      "why": "该页是神舟二十号返回的消息，只支持「上行舷窗裂纹处置装置」一句，页内的「无人状态」说的是神舟二十号返回；S1 原文三句都有：「神舟二十二号飞船为无人状态，装载了……针对神舟二十号飞船舷窗裂纹的处置装置」「后续将作为神舟二十一号航天员乘组的返回飞船」",
+      "round": 1
+    },
+    {
+      "pair": "sz22.docking@sz22.S5",
+      "verdict": "partial",
+      "read_by": "subagent (web-reader)",
+      "main_thread": "该页正文靠脚本渲染，主线程未复读；curl 复读 S4：「自主快速交会对接」「天和核心舱前向端口」",
+      "action": "uncited",
+      "why": "该页讲神舟二十三号研制，只顺带说快速交会对接技术「经过神舟二十一号和神舟二十二号应急发射的多次验证」，没有对接端口，正文要靠脚本渲染、离线无法复核；S4 原文同时写有「自主快速交会对接」和「天和核心舱前向端口」",
+      "round": 1
+    },
+    {
+      "pair": "sz22.docking@sz22.S1",
+      "verdict": "supports",
+      "read_by": "subagent (web-reader)",
+      "main_thread": "curl 复读：有「天和核心舱前向端口」，没有「快速」",
+      "action": "kept",
+      "why": "",
+      "round": 1
+    },
+    {
+      "pair": "sz22.docking@sz22.S4",
+      "verdict": "supports",
+      "read_by": "subagent (web-reader)",
+      "main_thread": "curl 复读：两处都有",
+      "action": "kept",
+      "why": "",
+      "round": 1
+    },
+    {
+      "pair": "sz19.docking@sz19.S5",
+      "verdict": "supports",
+      "read_by": "subagent (web-reader)",
+      "main_thread": "主线程 web-reader 复读：「成功对接于空间站天和核心舱前向端口」，标题「神舟十九号载人飞船与空间站组合体完成自主快速交会对接」",
+      "action": "kept",
+      "why": "",
+      "round": 1
+    },
+    {
+      "pair": "sz17.crew@sz17.S3",
+      "verdict": "supports",
+      "read_by": "subagent (web-reader)",
+      "main_thread": "",
+      "action": "kept",
+      "why": "",
+      "round": 1
+    },
+    {
+      "pair": "sz17.docking@sz17.S7",
+      "verdict": "no",
+      "read_by": "main thread (curl, 2026-11-27 前一轮)",
+      "main_thread": "curl 复读 sz17.S6：「神舟十七号载人飞船成功对接于空间站天和核心舱前向端口」",
+      "action": "uncited",
+      "why": "该页是神舟二十一号的对接报道，没有写神舟十七号；这条事实的另一出处 sz17.S6 原文写明「神舟十七号载人飞船成功对接于空间站天和核心舱前向端口」",
+      "round": 1
+    },
+    {
+      "pair": "sz19.docking@sz19.S11",
+      "verdict": "no",
+      "read_by": "main thread (curl, 2026-11-27 前一轮)",
+      "main_thread": "",
+      "action": "uncited",
+      "why": "该页是神舟二十一号的对接报道，全文没有出现神舟十九号",
+      "round": 1
+    },
+    {
+      "pair": "sz17.docking@sz17.S6",
+      "verdict": "supports",
+      "read_by": "main thread (curl)",
+      "main_thread": "「神舟十七号载人飞船成功对接于空间站天和核心舱前向端口」",
+      "action": "kept",
+      "why": "",
+      "round": 1
+    },
+    {
+      "pair": "sz9.docking@sz9.S6",
+      "verdict": "supports",
+      "read_by": "main thread (web-reader)",
+      "main_thread": "「航天员刘旺操作平移和姿态控制手柄」",
+      "action": "kept",
+      "why": "",
+      "round": 1
+    },
+    {
+      "pair": "sz9.docking@sz9.S5",
+      "verdict": "supports",
+      "read_by": "main thread (web-reader)",
+      "main_thread": "「天宫一号与神舟九号成功实现自动交会对接」",
+      "action": "kept",
+      "why": "",
+      "round": 1
+    },
+    {
+      "pair": "sz21.eva@sz21.S8",
+      "verdict": "partial",
+      "read_by": "main thread (curl)",
+      "main_thread": "「乘组进行了3次出舱活动」",
+      "action": "kept",
+      "why": "只支持次数；三次各自的人员和时长在 S5–S7",
+      "round": 1
+    },
+    {
+      "pair": "sz21.eva@sz21.S5",
+      "verdict": "partial",
+      "read_by": "main thread (curl)",
+      "main_thread": "「经过约8小时的出舱活动」「出舱航天员张陆、武飞」",
+      "action": "kept",
+      "why": "只支持第一次出舱；撤下的 S11 也只写到这一次",
+      "round": 3
+    },
+    {
+      "pair": "sz21.story@sz21.S5",
+      "verdict": "partial",
+      "read_by": "main thread (curl)",
+      "main_thread": "「顺利完成了神舟二十号飞船返回舱舷窗巡检拍照」",
+      "action": "kept",
+      "why": "「第一次出舱」「巡检拍照」由这一页支持，「配合舷窗裂纹的应急处置」由 S11 支持",
+      "round": 1
+    },
+    {
+      "pair": "sz22.return_note@sz22.S1",
+      "verdict": "supports",
+      "read_by": "main thread (curl)",
+      "main_thread": "「神舟二十二号飞船为无人状态，装载了……针对神舟二十号飞船舷窗裂纹的处置装置」「后续将作为神舟二十一号航天员乘组的返回飞船」",
+      "action": "kept",
+      "why": "",
+      "round": 1
+    },
+    {
+      "pair": "sz15.story@sz15.S16",
+      "verdict": "no",
+      "read_by": "main thread (curl)",
+      "main_thread": "正文只有「执着坚守近25年终圆飞天梦想的邓清明」；「1998年1月」「备份」「24年10个月」均 0 处",
+      "action": "uncited",
+      "why": "该页是视频页，没有「1998年1月」「备份」「24年10个月」；剩下的 S9 三句都有（第 3 轮复读）",
+      "round": 2
+    },
+    {
+      "pair": "program.tiangong1_launch_bjt@ms0916.M16",
+      "verdict": "supports",
+      "read_by": "main thread (web-reader)",
+      "main_thread": "「北京时间9月29日晚21时16分……“长征二号F”T1运载火箭搭载“天宫一号”目标飞行器发射升空」",
+      "action": "kept",
+      "why": "",
+      "round": 2
+    },
+    {
+      "pair": "program.tiangong1_launch_bjt@ms0916.M17",
+      "verdict": "partial",
+      "read_by": "main thread (web-reader)",
+      "main_thread": "「２１时１６分０３秒……承载着天宫一号目标飞行器的火箭在巨大轰鸣声中冲天而起」",
+      "action": "kept",
+      "why": "只支持时刻，页面没有显示日期；日期由 M16 等支持",
+      "round": 2
+    },
+    {
+      "pair": "sz17.eva@sz17.S9",
+      "verdict": "supports",
+      "read_by": "main thread (web-reader)",
+      "main_thread": "「汤洪波打开问天气闸舱出舱舱门」「随后出舱的唐胜杰」「经过约7.5小时的出舱活动」「江新林在机械臂的托举下转移至作业点，汤洪波在舱壁自主转移」「经过约8小时的出舱活动」「除了完成两次出舱任务」",
+      "action": "kept",
+      "why": "",
+      "round": 2
+    },
+    {
+      "pair": "sz20.crew@sz20.S4",
+      "verdict": "supports",
+      "read_by": "main thread (curl)",
+      "main_thread": "「陈冬担任指令长」「航天驾驶员陈中瑞、飞行工程师王杰」",
+      "action": "kept",
+      "why": "",
+      "round": 2
+    },
+    {
+      "pair": "sz23.launch_bjt@sz23.S4",
+      "verdict": "supports",
+      "read_by": "main thread (curl)",
+      "main_thread": "「5月24日23时08分」",
+      "action": "kept",
+      "why": "",
+      "round": 2
+    },
+    {
+      "pair": "sz7.landing_bjt@sz7.S13",
+      "verdict": "supports",
+      "read_by": "main thread (web-reader)",
+      "main_thread": "「北京时间9月28日17点37分，神舟七号载人飞船返回舱安全着陆于内蒙古预定区域」",
+      "action": "kept",
+      "why": "",
+      "round": 2
+    },
+    {
+      "pair": "sz7.landing_bjt@sz7.S14",
+      "verdict": "supports",
+      "read_by": "main thread (curl)",
+      "main_thread": "「１７时３７分，飞船成功着陆」（全角数字）",
+      "action": "kept",
+      "why": "",
+      "round": 2
+    },
+    {
+      "pair": "sz7.duration@sz7.S14",
+      "verdict": "supports",
+      "read_by": "main thread (curl)",
+      "main_thread": "「距翟志刚他们离开大地２天又２０小时２７分钟」（全角数字）",
+      "action": "kept",
+      "why": "",
+      "round": 2
+    },
+    {
+      "pair": "sz15.story@sz15.S9",
+      "verdict": "supports",
+      "read_by": "main thread (web-reader)",
+      "main_thread": "「1998年1月5日，邓清明成为航天员大队其中一员」「邓清明作为“备份”」「首次以主份的身份在这里亮相。为了这一刻，他整整等了24年10个月」",
+      "action": "kept",
+      "why": "",
+      "round": 3
+    }
+  ],
+  "support_check_counts": {
+    "entries": 34,
+    "uncited": 7,
+    "cited_pairs_checked": 27,
+    "cited_pairs_total": 537,
+    "cited_pairs_checked_by_main_thread": 21
+  },
+  "titles": [
+    {
+      "url": "https://www.xinhuanet.com/mil/2016-09/15/c_129283254.htm",
+      "title": "欲与“天宫”试比高——长征二号Ｆ运载火箭“同胞兄弟”助推中国载人航天",
+      "date": null,
+      "how": "标题 2026-11-27 打开原文逐字核对（curl）",
+      "main_thread": "curl"
+    },
+    {
+      "url": "https://news.cctv.com/lm/950/14/74397.html",
+      "title": "“神舟”一号",
+      "date": null,
+      "how": "标题 2026-11-27 打开原文逐字核对（curl；页面没有 <title>，取正文标题）",
+      "main_thread": "curl"
+    },
+    {
+      "url": "https://www.chinanews.com.cn/gn/2011/10-31/3425781.shtml",
+      "title": "官方详解天宫一号与神舟八号交会对接全过程",
+      "date": null,
+      "how": "标题 2026-11-27 打开原文逐字核对（curl）",
+      "main_thread": "curl"
+    },
+    {
+      "url": "https://www.chinanews.com.cn/gn/2011/11-03/3433706.shtml",
+      "title": "今夜太空相会：天宫一号与神舟八号首次交会对接侧记",
+      "date": null,
+      "how": "标题 2026-11-27 打开原文逐字核对（curl）",
+      "main_thread": "curl"
+    },
+    {
+      "url": "https://tv.cctv.com/2025/11/25/VIDErXic5cNZIA6O50lhrj6q251125.shtml",
+      "title": "[视频]神舟二十二号飞船发射圆满成功 与空间站组合体完成自主快速交会对接",
+      "date": null,
+      "how": "标题 2026-11-27 打开原文逐字核对（curl）",
+      "main_thread": "curl"
+    },
+    {
+      "url": "https://m.gmw.cn/2023-10/15/content_1303541182.htm",
+      "title": "20年前，他挺过最艰难的26秒！后来“名场面”一个又一个……",
+      "date": null,
+      "how": "标题 2026-11-27 打开原文逐字核对（curl）",
+      "main_thread": "curl"
+    },
+    {
+      "url": "https://www.cnsa.gov.cn/n6758824/n6759009/n6759042/n6759059/c6780596/content.html",
+      "title": "神舟二号任务",
+      "date": "2017-05-10",
+      "how": "标题与发布日期 2026-11-27 打开原文核对（web-reader；curl 连不上该站）",
+      "main_thread": "curl"
+    },
+    {
+      "url": "https://www.cnsa.gov.cn/n6758824/n6759009/n6759042/n6759059/c6780597/content.html",
+      "title": "神舟三号任务",
+      "date": "2017-05-10",
+      "how": "标题与发布日期 2026-11-27 打开原文核对（web-reader；curl 连不上该站）",
+      "main_thread": "curl"
+    },
+    {
+      "url": "https://www.cnsa.gov.cn/n6758824/n6759009/n6759042/n6759059/c6780598/content.html",
+      "title": "神舟四号任务",
+      "date": "2017-05-10",
+      "how": "标题与发布日期 2026-11-27 打开原文核对（web-reader；curl 连不上该站）",
+      "main_thread": "curl"
+    },
+    {
+      "url": "https://www.cnsa.gov.cn/n6758824/n6759009/n6759042/n6759059/c6780599/content.html",
+      "title": "神舟五号任务",
+      "date": "2017-05-10",
+      "how": "标题与发布日期 2026-11-27 打开原文核对（web-reader；curl 连不上该站）",
+      "main_thread": "curl"
+    },
+    {
+      "url": "https://www.cnsa.gov.cn/n6758824/n6759009/n6759042/n6759059/c6780600/content.html",
+      "title": "神舟六号任务",
+      "date": "2017-05-10",
+      "how": "标题与发布日期 2026-11-27 打开原文核对（web-reader；curl 连不上该站）",
+      "main_thread": "curl"
+    },
+    {
+      "url": "https://www.cnsa.gov.cn/n6758824/n6759009/n6759042/n6759059/c6780601/content.html",
+      "title": "神舟七号任务",
+      "date": "2017-05-10",
+      "how": "标题与发布日期 2026-11-27 打开原文核对（web-reader；curl 连不上该站）",
+      "main_thread": "curl"
+    },
+    {
+      "url": "https://www.cnsa.gov.cn/n6758824/n6759008/n6759014/c6794324/content.html",
+      "title": "神舟三号",
+      "date": "2017-08-25",
+      "how": "标题与发布日期 2026-11-27 打开原文核对（web-reader；curl 连不上该站）",
+      "main_thread": "curl"
+    },
+    {
+      "url": "https://www.cnsa.gov.cn/n6758824/n6759008/n6759014/c6794323/content.html",
+      "title": "神舟四号",
+      "date": "2017-08-25",
+      "how": "标题与发布日期 2026-11-27 打开原文核对（web-reader；curl 连不上该站）",
+      "main_thread": "curl"
+    },
+    {
+      "url": "https://www.cnsa.gov.cn/n6758824/n6759008/n6759014/c6794322/content.html",
+      "title": "神舟五号",
+      "date": "2017-08-25",
+      "how": "标题与发布日期 2026-11-27 打开原文核对（web-reader；curl 连不上该站）",
+      "main_thread": "curl"
+    },
+    {
+      "url": "https://www.cnsa.gov.cn/n6758824/n6759008/n6759014/c6794321/content.html",
+      "title": "神舟六号",
+      "date": "2017-08-25",
+      "how": "标题与发布日期 2026-11-27 打开原文核对（web-reader；curl 连不上该站）",
+      "main_thread": "curl"
+    },
+    {
+      "url": "https://www.cnsa.gov.cn/n6758824/n6759008/n6759014/c6794320/content.html",
+      "title": "神舟七号",
+      "date": "2017-08-25",
+      "how": "标题与发布日期 2026-11-27 打开原文核对（web-reader；curl 连不上该站）",
+      "main_thread": "curl"
+    },
+    {
+      "url": "https://www.cnsa.gov.cn/n6758824/n6759008/n6759014/c6794319/content.html",
+      "title": "神舟八号",
+      "date": "2017-08-25",
+      "how": "标题与发布日期 2026-11-27 打开原文核对（web-reader；curl 连不上该站）",
+      "main_thread": "curl"
+    }
+  ],
+  "labels": [
+    {
+      "url": "https://www.cmse.gov.cn/fxrw/",
+      "label": "〔「飞行任务」栏目列表：天舟九号至神舟二十四号〕",
+      "main_thread": "web-reader"
+    },
+    {
+      "url": "https://www.cmse.gov.cn/fxrw/index_3.html",
+      "label": "〔「飞行任务」栏目列表：神舟七号至长征五号B首飞〕",
+      "main_thread": "web-reader"
+    },
+    {
+      "url": "https://www.cmse.gov.cn/fxrw/index_4.html",
+      "label": "〔「飞行任务」栏目列表：神舟一号至神舟六号〕",
+      "main_thread": "web-reader"
+    }
+  ],
+  "built_page": {
+    "links": 194,
+    "distinct": 194,
+    "lead_count": 194,
+    "label_note_shown": true,
+    "research_note_words": 0,
+    "build": "a12ce76b"
+  },
+  "tests": {
+    "vitest": "13 files, 126 passed (9 in tests/unit/sources-list.test.ts)",
+    "npm_run_check": "exit 0 (round 2 data)",
+    "log": "evidence/check-2.log",
+    "round_1_log": "evidence/check.log",
+    "after_round_3": "PASS：npm run check exit 0，126 项测试通过，check-assets 与 validate 均 OK；重建后的 dist 指纹仍是 a12ce76b…，与门禁绑定的一致",
+    "after_round_3_log": "evidence/check-3.log"
+  },
+  "layout_gate": {
+    "status": "PASS",
+    "run": 8,
+    "binds": "build_fingerprint",
+    "build_sha256": "a12ce76b19b71843d7468cf6da99a4a38f1b42069e774fa375cfa642aac4d3ef",
+    "summary": {
+      "clashes": 0,
+      "ghosts": 0,
+      "marks_on_text": 0,
+      "cut": 0,
+      "contrast_fails": 0,
+      "contrast_lines": 14860,
+      "labels_on_craft": 0,
+      "page_errors": 0,
+      "samples": 6848
+    },
+    "results": "../deploy/gate/results.json"
+  },
+  "not_verified": [
+    "页面上 537 对「事实—出处」，逐对核对过的是 27 对，其余仍依赖调研阶段的记录；sources.json 里 88 条记录（81 个网址）仍写着「主线程未复读」",
+    "cmse.gov.cn、cnsa.gov.cn 只能用 web-reader 读，没有第二种工具交叉核对",
+    "9 个国家航天局页面的标题和日期只经子代理读取，主线程抽查的 3 个与之逐字一致",
+    "栏目列表页会随新任务往后顺延，3 个列表页上的条目将来可能移到下一页"
+  ],
+  "status": "PASS",
+  "status_note": "出处一节：数据、构建、测试、版式门禁都已通过；逐对复核覆盖面见 not_verified"
+}

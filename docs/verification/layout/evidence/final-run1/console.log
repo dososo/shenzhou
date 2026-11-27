@@ -1,0 +1,129 @@
+# 最终门禁第一次运行 · 构建 3b886f6792d63d53758747cd0abddf8cea81897cde353522c58828fcaf9ffb0d
+# gate start 2026-11-27 12:28:40 北京时间
+# gate end 2026-11-27 13:04:49 北京时间
+# 命令：node scripts/verify-layout.mjs --out docs/verification/layout（8 个视口、三种走法、测对比度）
+# 结论：判不通过。1280×720、1366×657、768×1024 的问题都和第四批的改动有关，第五批修改后重新构建、重跑（见 VERIFICATION_REPORT.md）。
+# 本目录：results.json、layout.log（门禁自己写的日志）、shots/（每条发现一张截图），都是这次运行原样的产物，只是挪了位置。
+# 下面是这次运行的控制台输出原文（截图路径为挪动前的位置）。
+
+build 3b886f6792d63d53758747cd0abddf8cea81897cde353522c58828fcaf9ffb0d (4 html/css/js files under dist/)
+  wheel pass met resistance at y 0, 15957, 17685, 18675, 19665, 20565, 21555, 22725, 23625
+
+== 1440x900: 802 samples · 0 clashes · 0 ghosts · 0 axis marks on text · 0 cut · contrast 0 fails / 2192 lines · 0 labels on the craft · 0 page errors · copy after 407–1102 ms (median 664)
+  craft 50.4% of target (1673 px²)  [snap 29 (f 4.000)]  「对接口DOCKING PORT」 box 902,89,89,37 on 738,108,380,296
+  lowest 4.50 (min 4.5)  「冲进大气层」 span.tw-alt__l [snap 33 (f 8.000)]
+  lowest 4.50 (min 4.5)  「黑障区」 span.tw-alt__l [snap 33 (f 8.000)]
+  lowest 4.51 (min 4.5)  「三级开伞」 span.tw-alt__l [snap 33 (f 8.000)]
+  lowest 4.84 (min 4.5)  「配平攻角」 span.tw-alt__l [snap 33 (f 8.000)]
+  wheel pass met resistance at y 0, 18144, 19148, 21222, 22410, 23598, 24678, 25866, 27270, 28350
+
+== 1920x1080: 818 samples · 0 clashes · 0 ghosts · 0 axis marks on text · 0 cut · contrast 0 fails / 2192 lines · 0 labels on the craft · 0 page errors · copy after 483–1107 ms (median 657)
+  lowest 5.24 (min 4.5)  「黑障区」 span.tw-alt__l [snap 33 (f 8.000)]
+  lowest 5.28 (min 4.5)  「三级开伞」 span.tw-alt__l [snap 33 (f 8.000)]
+  lowest 5.29 (min 4.5)  「指令长」 em.mono [snap 8 (f 1.255)]
+  lowest 5.33 (min 4.5)  「冲进大气层」 span.tw-alt__l [snap 33 (f 8.000)]
+
+== 1280x720: 746 samples · 15 clashes · 15 ghosts · 0 axis marks on text · 0 cut · contrast 2 fails / 2192 lines · 0 labels on the craft · 0 page errors · copy after 403–1102 ms (median 652)
+  CLASH  17% ×1  [wheel burst 4 +0ms fleet/mission]  「2」 span in .tw-odo__s (1)  ⟂  「无人飞行」 p.fc__tag (0.4)  → docs/verification/layout/evidence/shots/1280x720-clash-01.png
+  CLASH  17% ×2  [wheel burst 5 +0ms fleet/mission]  「3」 span in .tw-odo__s (1)  ⟂  「无人飞行」 p.fc__tag (0.4)  → docs/verification/layout/evidence/shots/1280x720-clash-02.png
+  CLASH  20% ×1  [wheel burst 6 +0ms fleet/mission]  「4」 span in .tw-odo__s (1)  ⟂  「无人飞行」 p.fc__tag (0.32)  → docs/verification/layout/evidence/shots/1280x720-clash-03.png
+  CLASH  17% ×1  [wheel burst 7 +0ms fleet/mission]  「5」 span in .tw-odo__s (1)  ⟂  「无人飞行」 p.fc__tag (0.4)  → docs/verification/layout/evidence/shots/1280x720-clash-04.png
+  CLASH  17% ×2  [wheel burst 8 +0ms fleet/mission]  「6」 span in .tw-odo__s (1)  ⟂  「载人飞行」 p.fc__tag (0.4)  → docs/verification/layout/evidence/shots/1280x720-clash-05.png
+  CLASH  17% ×2  [wheel burst 9 +0ms fleet/mission]  「7」 span in .tw-odo__s (1)  ⟂  「载人飞行」 p.fc__tag (0.4)  → docs/verification/layout/evidence/shots/1280x720-clash-06.png
+  CLASH  20% ×2  [wheel burst 10 +0ms fleet/mission]  「8」 span in .tw-odo__s (1)  ⟂  「载人飞行」 p.fc__tag (0.32)  → docs/verification/layout/evidence/shots/1280x720-clash-07.png
+  CLASH  20% ×1  [wheel burst 11 +0ms fleet/mission]  「9」 span in .tw-odo__s (1)  ⟂  「无人飞行」 p.fc__tag (0.32)  → docs/verification/layout/evidence/shots/1280x720-clash-08.png
+  CLASH  17% ×2  [wheel burst 12 +0ms fleet/mission]  「0」 span in .tw-odo__s (1)  ⟂  「载人飞行」 p.fc__tag (0.4)  → docs/verification/layout/evidence/shots/1280x720-clash-09.png
+  CLASH  17% ×2  [wheel burst 13 +0ms fleet/mission]  「1」 span in .tw-odo__s (1)  ⟂  「载人飞行」 p.fc__tag (0.4)  → docs/verification/layout/evidence/shots/1280x720-clash-10.png
+  CLASH  17% ×2  [wheel burst 14 +0ms fleet/mission]  「2」 span in .tw-odo__s (1)  ⟂  「载人飞行」 p.fc__tag (0.4)  → docs/verification/layout/evidence/shots/1280x720-clash-11.png
+  CLASH  17% ×1  [wheel burst 15 +0ms fleet/mission]  「3」 span in .tw-odo__s (1)  ⟂  「载人飞行」 p.fc__tag (0.4)  → docs/verification/layout/evidence/shots/1280x720-clash-12.png
+  CLASH  20% ×2  [wheel burst 16 +0ms fleet/mission]  「4」 span in .tw-odo__s (1)  ⟂  「载人飞行」 p.fc__tag (0.4)  → docs/verification/layout/evidence/shots/1280x720-clash-13.png
+  CLASH  17% ×1  [wheel burst 17 +0ms fleet/mission]  「5」 span in .tw-odo__s (1)  ⟂  「载人飞行」 p.fc__tag (0.4)  → docs/verification/layout/evidence/shots/1280x720-clash-14.png
+  CLASH  17% ×1  [wheel burst 21 +0ms fleet/mission]  「9」 span in .tw-odo__s (1)  ⟂  「载人飞行」 p.fc__tag (0.4)  → docs/verification/layout/evidence/shots/1280x720-clash-15.png
+  GHOST  23% ×1  [stops snap 4 (f 1.109) +182ms fleet]  「2」 span in .tw-odo__s (1)  ⟂  「无人飞行」 p.fc__tag (0.13)  → docs/verification/layout/evidence/shots/1280x720-ghost-01.png
+  GHOST  23% ×2  [stops snap 5 (f 1.145) +182ms fleet]  「3」 span in .tw-odo__s (1)  ⟂  「无人飞行」 p.fc__tag (0.13)  → docs/verification/layout/evidence/shots/1280x720-ghost-02.png
+  GHOST  21% ×1  [stops snap 6 (f 1.182) +182ms fleet]  「4」 span in .tw-odo__s (1)  ⟂  「无人飞行」 p.fc__tag (0.18)  → docs/verification/layout/evidence/shots/1280x720-ghost-03.png
+  GHOST  21% ×1  [stops snap 7 (f 1.218) +182ms fleet]  「5」 span in .tw-odo__s (1)  ⟂  「无人飞行」 p.fc__tag (0.18)  → docs/verification/layout/evidence/shots/1280x720-ghost-04.png
+  GHOST  21% ×2  [stops snap 8 (f 1.255) +182ms fleet]  「6」 span in .tw-odo__s (1)  ⟂  「载人飞行」 p.fc__tag (0.18)  → docs/verification/layout/evidence/shots/1280x720-ghost-05.png
+  GHOST  23% ×2  [stops snap 9 (f 1.291) +182ms fleet]  「7」 span in .tw-odo__s (1)  ⟂  「载人飞行」 p.fc__tag (0.13)  → docs/verification/layout/evidence/shots/1280x720-ghost-06.png
+  GHOST  21% ×2  [stops snap 10 (f 1.327) +181ms fleet]  「8」 span in .tw-odo__s (1)  ⟂  「载人飞行」 p.fc__tag (0.18)  → docs/verification/layout/evidence/shots/1280x720-ghost-07.png
+  GHOST  21% ×1  [stops snap 11 (f 1.364) +182ms fleet]  「9」 span in .tw-odo__s (1)  ⟂  「无人飞行」 p.fc__tag (0.18)  → docs/verification/layout/evidence/shots/1280x720-ghost-08.png
+  GHOST  21% ×2  [stops snap 12 (f 1.400) +182ms fleet]  「0」 span in .tw-odo__s (1)  ⟂  「载人飞行」 p.fc__tag (0.18)  → docs/verification/layout/evidence/shots/1280x720-ghost-09.png
+  GHOST  23% ×2  [stops snap 13 (f 1.436) +181ms fleet]  「1」 span in .tw-odo__s (1)  ⟂  「载人飞行」 p.fc__tag (0.13)  → docs/verification/layout/evidence/shots/1280x720-ghost-10.png
+  GHOST  21% ×2  [stops snap 14 (f 1.473) +183ms fleet]  「2」 span in .tw-odo__s (1)  ⟂  「载人飞行」 p.fc__tag (0.18)  → docs/verification/layout/evidence/shots/1280x720-ghost-11.png
+  GHOST  21% ×1  [stops snap 15 (f 1.509) +183ms fleet]  「3」 span in .tw-odo__s (1)  ⟂  「载人飞行」 p.fc__tag (0.18)  → docs/verification/layout/evidence/shots/1280x720-ghost-12.png
+  GHOST  21% ×2  [stops snap 16 (f 1.545) +182ms fleet]  「4」 span in .tw-odo__s (1)  ⟂  「载人飞行」 p.fc__tag (0.18)  → docs/verification/layout/evidence/shots/1280x720-ghost-13.png
+  GHOST  21% ×1  [stops snap 17 (f 1.582) +182ms fleet]  「5」 span in .tw-odo__s (1)  ⟂  「载人飞行」 p.fc__tag (0.18)  → docs/verification/layout/evidence/shots/1280x720-ghost-14.png
+  GHOST  21% ×1  [stops snap 21 (f 1.727) +182ms fleet]  「9」 span in .tw-odo__s (1)  ⟂  「载人飞行」 p.fc__tag (0.18)  → docs/verification/layout/evidence/shots/1280x720-ghost-15.png
+  LOW   4.37 < 4.5  [snap 33 (f 8.000)]  「黑障区」 span.tw-alt__l 12px α1 on rgb(79,104,146)  → docs/verification/layout/evidence/shots/1280x720-contrast-01.png
+  LOW   4.41 < 4.5  [snap 33 (f 8.000)]  「三级开伞」 span.tw-alt__l 12px α1 on rgb(80,103,145)  → docs/verification/layout/evidence/shots/1280x720-contrast-01.png
+  lowest 4.37 (min 4.5)  「黑障区」 span.tw-alt__l [snap 33 (f 8.000)]
+  lowest 4.41 (min 4.5)  「三级开伞」 span.tw-alt__l [snap 33 (f 8.000)]
+  lowest 4.55 (min 4.5)  「冲进大气层」 span.tw-alt__l [snap 33 (f 8.000)]
+  lowest 4.85 (min 4.5)  「配平攻角」 span.tw-alt__l [snap 33 (f 8.000)]
+  wheel pass met resistance at y 0, 2542, 3658, 4550, 5443, 6336, 7229, 8122, 9014, 9907, 10800, 11693, 12586, 13478, 14371, 15264, 16157, 17050, 17942, 18835, 19728, 20621, 21514, 22406, 23299, 24192, 25531, 28296, 29880, 31464, 32904, 34488, 36360, 37800
+
+== 2560x1440: 1058 samples · 0 clashes · 0 ghosts · 0 axis marks on text · 0 cut · contrast 0 fails / 2194 lines · 0 labels on the craft · 0 page errors · copy after 482–1096 ms (median 668)
+  lowest 5.23 (min 4.5)  「黑障区」 span.tw-alt__l [snap 33 (f 8.000)]
+  lowest 5.25 (min 4.5)  「冲进大气层」 span.tw-alt__l [snap 33 (f 8.000)]
+  lowest 5.29 (min 4.5)  「指令长」 em.mono [snap 8 (f 1.255)]
+  lowest 5.31 (min 4.5)  「三级开伞」 span.tw-alt__l [snap 33 (f 8.000)]
+
+== 1366x657: 754 samples · 15 clashes · 15 ghosts · 0 axis marks on text · 0 cut · contrast 0 fails / 2190 lines · 0 labels on the craft · 0 page errors · copy after 400–1108 ms (median 663)
+  CLASH  16% ×1  [wheel burst 4 +0ms fleet/mission]  「2」 span in .tw-odo__s (1)  ⟂  「无人飞行」 p.fc__tag (0.32)  → docs/verification/layout/evidence/shots/1366x657-clash-01.png
+  CLASH  16% ×2  [wheel burst 5 +0ms fleet/mission]  「3」 span in .tw-odo__s (1)  ⟂  「无人飞行」 p.fc__tag (0.32)  → docs/verification/layout/evidence/shots/1366x657-clash-02.png
+  CLASH  16% ×1  [wheel burst 6 +0ms fleet/mission]  「4」 span in .tw-odo__s (1)  ⟂  「无人飞行」 p.fc__tag (0.32)  → docs/verification/layout/evidence/shots/1366x657-clash-03.png
+  CLASH  16% ×1  [wheel burst 7 +0ms fleet/mission]  「5」 span in .tw-odo__s (1)  ⟂  「无人飞行」 p.fc__tag (0.32)  → docs/verification/layout/evidence/shots/1366x657-clash-04.png
+  CLASH  16% ×2  [wheel burst 8 +0ms fleet/mission]  「6」 span in .tw-odo__s (1)  ⟂  「载人飞行」 p.fc__tag (0.32)  → docs/verification/layout/evidence/shots/1366x657-clash-05.png
+  CLASH  16% ×2  [wheel burst 9 +0ms fleet/mission]  「7」 span in .tw-odo__s (1)  ⟂  「载人飞行」 p.fc__tag (0.32)  → docs/verification/layout/evidence/shots/1366x657-clash-06.png
+  CLASH  16% ×2  [wheel burst 10 +0ms fleet/mission]  「8」 span in .tw-odo__s (1)  ⟂  「载人飞行」 p.fc__tag (0.32)  → docs/verification/layout/evidence/shots/1366x657-clash-07.png
+  CLASH  16% ×1  [wheel burst 11 +0ms fleet/mission]  「9」 span in .tw-odo__s (1)  ⟂  「无人飞行」 p.fc__tag (0.32)  → docs/verification/layout/evidence/shots/1366x657-clash-08.png
+  CLASH  16% ×2  [wheel burst 12 +0ms fleet/mission]  「0」 span in .tw-odo__s (1)  ⟂  「载人飞行」 p.fc__tag (0.32)  → docs/verification/layout/evidence/shots/1366x657-clash-09.png
+  CLASH  16% ×2  [wheel burst 13 +0ms fleet/mission]  「1」 span in .tw-odo__s (1)  ⟂  「载人飞行」 p.fc__tag (0.32)  → docs/verification/layout/evidence/shots/1366x657-clash-10.png
+  CLASH  16% ×2  [wheel burst 14 +0ms fleet/mission]  「2」 span in .tw-odo__s (1)  ⟂  「载人飞行」 p.fc__tag (0.32)  → docs/verification/layout/evidence/shots/1366x657-clash-11.png
+  CLASH  16% ×1  [wheel burst 15 +0ms fleet/mission]  「3」 span in .tw-odo__s (1)  ⟂  「载人飞行」 p.fc__tag (0.32)  → docs/verification/layout/evidence/shots/1366x657-clash-12.png
+  CLASH  16% ×2  [wheel burst 16 +0ms fleet/mission]  「4」 span in .tw-odo__s (1)  ⟂  「载人飞行」 p.fc__tag (0.32)  → docs/verification/layout/evidence/shots/1366x657-clash-13.png
+  CLASH  16% ×1  [wheel burst 17 +0ms fleet/mission]  「5」 span in .tw-odo__s (1)  ⟂  「载人飞行」 p.fc__tag (0.32)  → docs/verification/layout/evidence/shots/1366x657-clash-14.png
+  CLASH  16% ×1  [wheel burst 21 +0ms fleet/mission]  「9」 span in .tw-odo__s (1)  ⟂  「载人飞行」 p.fc__tag (0.32)  → docs/verification/layout/evidence/shots/1366x657-clash-15.png
+  GHOST  17% ×1  [stops snap 4 (f 1.109) +182ms fleet]  「2」 span in .tw-odo__s (1)  ⟂  「无人飞行」 p.fc__tag (0.18)  → docs/verification/layout/evidence/shots/1366x657-ghost-01.png
+  GHOST  17% ×2  [stops snap 5 (f 1.145) +183ms fleet]  「3」 span in .tw-odo__s (1)  ⟂  「无人飞行」 p.fc__tag (0.18)  → docs/verification/layout/evidence/shots/1366x657-ghost-02.png
+  GHOST  17% ×1  [stops snap 6 (f 1.182) +181ms fleet]  「4」 span in .tw-odo__s (1)  ⟂  「无人飞行」 p.fc__tag (0.18)  → docs/verification/layout/evidence/shots/1366x657-ghost-03.png
+  GHOST  17% ×1  [stops snap 7 (f 1.218) +182ms fleet]  「5」 span in .tw-odo__s (1)  ⟂  「无人飞行」 p.fc__tag (0.18)  → docs/verification/layout/evidence/shots/1366x657-ghost-04.png
+  GHOST  18% ×2  [stops snap 8 (f 1.255) +183ms fleet]  「6」 span in .tw-odo__s (1)  ⟂  「载人飞行」 p.fc__tag (0.13)  → docs/verification/layout/evidence/shots/1366x657-ghost-05.png
+  GHOST  17% ×2  [stops snap 9 (f 1.291) +182ms fleet]  「7」 span in .tw-odo__s (1)  ⟂  「载人飞行」 p.fc__tag (0.18)  → docs/verification/layout/evidence/shots/1366x657-ghost-06.png
+  GHOST  17% ×2  [stops snap 10 (f 1.327) +182ms fleet]  「8」 span in .tw-odo__s (1)  ⟂  「载人飞行」 p.fc__tag (0.18)  → docs/verification/layout/evidence/shots/1366x657-ghost-07.png
+  GHOST  17% ×1  [stops snap 11 (f 1.364) +183ms fleet]  「9」 span in .tw-odo__s (1)  ⟂  「无人飞行」 p.fc__tag (0.18)  → docs/verification/layout/evidence/shots/1366x657-ghost-08.png
+  GHOST  17% ×2  [stops snap 12 (f 1.400) +182ms fleet]  「0」 span in .tw-odo__s (1)  ⟂  「载人飞行」 p.fc__tag (0.18)  → docs/verification/layout/evidence/shots/1366x657-ghost-09.png
+  GHOST  17% ×2  [stops snap 13 (f 1.436) +182ms fleet]  「1」 span in .tw-odo__s (1)  ⟂  「载人飞行」 p.fc__tag (0.18)  → docs/verification/layout/evidence/shots/1366x657-ghost-10.png
+  GHOST  17% ×2  [stops snap 14 (f 1.473) +183ms fleet]  「2」 span in .tw-odo__s (1)  ⟂  「载人飞行」 p.fc__tag (0.18)  → docs/verification/layout/evidence/shots/1366x657-ghost-11.png
+  GHOST  17% ×1  [stops snap 15 (f 1.509) +183ms fleet]  「3」 span in .tw-odo__s (1)  ⟂  「载人飞行」 p.fc__tag (0.18)  → docs/verification/layout/evidence/shots/1366x657-ghost-12.png
+  GHOST  17% ×2  [stops snap 16 (f 1.545) +183ms fleet]  「4」 span in .tw-odo__s (1)  ⟂  「载人飞行」 p.fc__tag (0.18)  → docs/verification/layout/evidence/shots/1366x657-ghost-13.png
+  GHOST  17% ×1  [stops snap 17 (f 1.582) +183ms fleet]  「5」 span in .tw-odo__s (1)  ⟂  「载人飞行」 p.fc__tag (0.18)  → docs/verification/layout/evidence/shots/1366x657-ghost-14.png
+  GHOST  17% ×1  [stops snap 21 (f 1.727) +182ms fleet]  「9」 span in .tw-odo__s (1)  ⟂  「载人飞行」 p.fc__tag (0.18)  → docs/verification/layout/evidence/shots/1366x657-ghost-15.png
+  lowest 4.77 (min 4.5)  「三级开伞」 span.tw-alt__l [snap 33 (f 8.000)]
+  lowest 4.86 (min 4.5)  「黑障区」 span.tw-alt__l [snap 33 (f 8.000)]
+  lowest 4.99 (min 4.5)  「冲进大气层」 span.tw-alt__l [snap 33 (f 8.000)]
+  lowest 5.09 (min 4.5)  「推返」 span.tw-nav__l [snap 0 (f 0.000)]
+  wheel pass met resistance at y 0, 17203, 18156, 20122, 21248, 22374, 23399, 24525, 25856, 26880
+
+== 768x1024: 954 samples · 0 clashes · 1 ghosts · 0 axis marks on text · 0 cut · contrast 0 fails / 2149 lines · 0 labels on the craft · 0 page errors · copy after 344–1103 ms (median 664)
+  GHOST  23% ×1  [back snap 29 (f 4.000) +523ms dock]  「390 公里」 span.tw-alt__a (0.14)  ⟂  「DOCKING PORT」 span.mono (0.2)  → docs/verification/layout/evidence/shots/768x1024-ghost-01.png
+  lowest 4.89 (min 4.5)  「1999—2026」 span in .tw-kick [snap 0 (f 0.000)]
+  lowest 5.04 (min 4.5)  「ORBITAL MODULE SEPARATION」 span in .tw-kick [snap 30 (f 5.000)]
+  lowest 5.29 (min 4.5)  「指令长」 em.mono [snap 8 (f 1.255)]
+  lowest 5.67 (min 4.5)  「SERVICE MODULE SEPARATION」 span in .tw-kick [snap 31 (f 6.000)]
+  wheel pass met resistance at y 0, 14964, 16585, 17513, 19286, 20214, 22155
+
+== 390x844: 874 samples · 0 clashes · 0 ghosts · 0 axis marks on text · 0 cut · contrast 0 fails / 876 lines · 0 labels on the craft · 0 page errors · copy after 320–1103 ms (median 664)
+  lowest 5.28 (min 4.5)  「指令长」 em.mono [snap 25 (f 1.873)]
+  lowest 5.93 (min 4.5)  「1999—2026」 span in .tw-kick [snap 0 (f 0.000)]
+  lowest 6.05 (min 4.5)  「声音 · 关」 span.mono [snap 33 (f 8.000)]
+  lowest 6.13 (min 4.5)  「神舟」 span.tw-brand__n [snap 33 (f 8.000)]
+
+== 390x664: 818 samples · 0 clashes · 0 ghosts · 0 axis marks on text · 0 cut · contrast 0 fails / 876 lines · 0 labels on the craft · 0 page errors · copy after 310–1096 ms (median 663)
+  lowest 5.28 (min 4.5)  「指令长」 em.mono [snap 8 (f 1.255)]
+  lowest 5.37 (min 4.5)  「神舟」 span.tw-brand__n [snap 33 (f 8.000)]
+  lowest 5.47 (min 4.5)  「声音 · 关」 span.mono [snap 33 (f 8.000)]
+  lowest 5.94 (min 4.5)  「1999—2026」 span in .tw-kick [snap 0 (f 0.000)]
+
+layout FAIL: {"clashes":30,"ghosts":31,"marks_on_text":0,"cut":0,"contrast_fails":2,"contrast_lines":14861,"labels_on_craft":0,"page_errors":0,"samples":6824}
+exit 1

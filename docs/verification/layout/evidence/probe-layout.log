@@ -1,0 +1,300 @@
+# probe-layout · build 88252b0182e2736a2d67dcbc4a3e5bf69456131ef7f3fc3ce240e3ca466a37c6 · 2026-11-27T08:15:38.783Z
+# base http://127.0.0.1:4321/ · viewports 1440x900,1920x1080,1280x720,2560x1440,1366x657,768x1024,390x844,390x664,1024x768 · frames orbit,fleet,fleet-01,fleet-05,fleet-21,fleet-24,modules,dock,om-sep,sm-sep,reentry,home
+1440x900  orbit     dCopy 110 (sm/1999 年 11 月 ) · dRuler - · rcNav 330 · share 0.45 · globe 878,5905 r5593 (⌀11185)
+1440x900  fleet     dCopy - · dRuler - · rcNav - · share - · globe 950,396 r260 (⌀519)
+                   cards fit 1 min -
+                   axis legend↔ticks 171 · years↔ticks 11 (1999 2003 2008 2012 2016 2021 2026)
+                   orbit arcR 273 · name↔arc - · number↔arc - · number↔globe -
+1440x900  fleet-01  dCopy - · dRuler - · rcNav - · share - · globe 950,396 r260 (⌀519)
+                   cards fit 1 min 12.0px (无人飞行)
+                   axis legend↔ticks - · years↔ticks 11 (1999 2003 2008 2012 2016 2021 2026)
+                   orbit arcR 273 · name↔arc 492 · number↔arc 538 · number↔globe 536
+1440x900  fleet-05  dCopy - · dRuler - · rcNav - · share - · globe 950,396 r270 (⌀540)
+                   cards fit 1 min 12.0px (载人飞行)
+                   axis legend↔ticks - · years↔ticks 11 (1999 2003 2008 2012 2016 2021 2026)
+                   orbit arcR 283 · name↔arc 456 · number↔arc 512 · number↔globe 526
+                   labels 神舟五号@1263,221
+1440x900  fleet-21  dCopy - · dRuler - · rcNav - · share - · globe 950,396 r287 (⌀574)
+                   cards fit 1 min 12.0px (载人飞行)
+                   axis legend↔ticks - · years↔ticks 5 (1999 2003 2008 2012 2016 2021 2026)
+                   orbit arcR 302 · name↔arc 368 · number↔arc 494 · number↔globe 509
+                   labels 神舟二十一号@553,158
+1440x900  fleet-24  dCopy - · dRuler - · rcNav - · share - · globe 950,396 r288 (⌀575)
+                   cards fit 1 min 12.0px (载人飞行)
+                   axis legend↔ticks - · years↔ticks 11 (1999 2003 2008 2012 2016 2021 2026)
+                   orbit arcR 302 · name↔arc 368 · number↔arc 494 · number↔globe 508
+                   labels 神舟二十四号@1104,462P
+1440x900  modules   dCopy 45 (wing/THREE MODULE) · dRuler - · rcNav 350 · share 0.67 · globe 866,6102 r5680 (⌀11359)
+                   labels 轨道舱ORBIT@1226,236  返回舱DESCE@1101,131  推进舱SERVI@733,89
+1440x900  dock      dCopy 153 (sm/RENDEZVOUS &) · dRuler - · rcNav 528 · share 0.62 · globe 776,6440 r6069 (⌀12138)
+                   labels 对接口DOCKI@902,89P
+1440x900  om-sep    dCopy 146 (wing/ORBITAL MODU) · dRuler 66 · rcNav 513 · share 0.57 · globe 787,6010 r5652 (⌀11303)
+                   labels 轨道舱ORBIT@861,89  返回舱DESCE@550,89
+1440x900  sm-sep    dCopy 73 (sm/离) · dRuler 98 · rcNav 400 · share 0.46 · globe 944,6340 r5836 (⌀11673)
+                   labels 返回舱DESCE@852,160  推进舱SERVI@623,104
+1440x900  reentry   dCopy 199 (rc/约 80 至 40 公里) · dRuler 247 · rcNav 335 · share 0.26 · globe 783,14066 r13702 (⌀27403)
+1440x900  home      dCopy 347 (chute/距地面 1 米左右，4 ) · dRuler 111 · rcNav 98 · share 0.36 · globe -
+                   labels 主伞MAIN P@892,301
+1920x1080 orbit     dCopy 328 (sm/舟) · dRuler - · rcNav 409 · share 0.41 · globe 1171,7226 r6851 (⌀13702)
+1920x1080 fleet     dCopy - · dRuler - · rcNav - · share - · globe 1267,475 r312 (⌀623)
+                   cards fit 1 min -
+                   axis legend↔ticks 284 · years↔ticks 11 (1999 2003 2008 2012 2016 2021 2026)
+                   orbit arcR 327 · name↔arc - · number↔arc - · number↔globe -
+1920x1080 fleet-01  dCopy - · dRuler - · rcNav - · share - · globe 1267,475 r312 (⌀623)
+                   cards fit 1 min 12.0px (无人飞行)
+                   axis legend↔ticks - · years↔ticks 11 (1999 2003 2008 2012 2016 2021 2026)
+                   orbit arcR 327 · name↔arc 732 · number↔arc 786 · number↔globe 781
+1920x1080 fleet-05  dCopy - · dRuler - · rcNav - · share - · globe 1267,475 r324 (⌀648)
+                   cards fit 1 min 12.0px (载人飞行)
+                   axis legend↔ticks - · years↔ticks 11 (1999 2003 2008 2012 2016 2021 2026)
+                   orbit arcR 340 · name↔arc 687 · number↔arc 753 · number↔globe 768
+                   labels 神舟五号@1646,320
+1920x1080 fleet-21  dCopy - · dRuler - · rcNav - · share - · globe 1267,475 r344 (⌀689)
+                   cards fit 1 min 12.0px (载人飞行)
+                   axis legend↔ticks - · years↔ticks 5 (1999 2003 2008 2012 2016 2021 2026)
+                   orbit arcR 362 · name↔arc 582 · number↔arc 731 · number↔globe 748
+                   labels 神舟二十一号@822,202
+1920x1080 fleet-24  dCopy - · dRuler - · rcNav - · share - · globe 1267,475 r345 (⌀690)
+                   cards fit 1 min 12.0px (载人飞行)
+                   axis legend↔ticks - · years↔ticks 11 (1999 2003 2008 2012 2016 2021 2026)
+                   orbit arcR 362 · name↔arc 581 · number↔arc 731 · number↔globe 747
+                   labels 神舟二十四号@1436,562P
+1920x1080 modules   dCopy 155 (wing/舱) · dRuler - · rcNav 385 · share 0.61 · globe 1101,7398 r6842 (⌀13685)
+                   labels 轨道舱ORBIT@1576,354  返回舱DESCE@818,268  推进舱SERVI@459,296
+1920x1080 dock      dCopy 156 (sm/RENDEZVOUS &) · dRuler - · rcNav 549 · share 0.72 · globe 1039,8185 r7657 (⌀15314)
+                   labels 对接口DOCKI@1174,133
+1920x1080 om-sep    dCopy 215 (wing/ORBITAL MODU) · dRuler 176 · rcNav 594 · share 0.57 · globe 1041,7518 r7056 (⌀14113)
+                   labels 轨道舱ORBIT@1469,147  返回舱DESCE@774,104
+1920x1080 sm-sep    dCopy 195 (sm/离) · dRuler 101 · rcNav 483 · share 0.51 · globe 1329,8084 r7472 (⌀14943)
+                   labels 返回舱DESCE@1286,199  推进舱SERVI@569,89
+1920x1080 reentry   dCopy 435 (rc/约 80 至 40 公里) · dRuler 422 · rcNav 415 · share 0.23 · globe 1047,17271 r16833 (⌀33665)
+1920x1080 home      dCopy 544 (chute/距地面 1 米左右，4 ) · dRuler 234 · rcNav 62 · share 0.34 · globe -
+                   labels 主伞MAIN P@1491,307
+1280x720  orbit     dCopy 111 (sm/1999 年 11 月 ) · dRuler - · rcNav 250 · share 0.41 · globe 781,4818 r4567 (⌀9135)
+1280x720  fleet     dCopy - · dRuler - · rcNav - · share - · globe 845,317 r208 (⌀416)
+                   cards fit 1 min -
+                   axis legend↔ticks 88 · years↔ticks 11 (1999 2003 2008 2012 2016 2021 2026)
+                   orbit arcR 218 · name↔arc - · number↔arc - · number↔globe -
+1280x720  fleet-01  dCopy - · dRuler - · rcNav - · share - · globe 845,317 r208 (⌀416)
+                   cards fit 1 min 12.0px (无人飞行)
+                   axis legend↔ticks - · years↔ticks 11 (1999 2003 2008 2012 2016 2021 2026)
+                   orbit arcR 218 · name↔arc 470 · number↔arc 535 · number↔globe 539
+1280x720  fleet-05  dCopy - · dRuler - · rcNav - · share - · globe 845,317 r216 (⌀432)
+                   cards fit 1 min 12.0px (载人飞行)
+                   axis legend↔ticks - · years↔ticks 11 (1999 2003 2008 2012 2016 2021 2026)
+                   orbit arcR 227 · name↔arc 448 · number↔arc 520 · number↔globe 530
+                   labels 神舟五号@1090,183
+1280x720  fleet-21  dCopy - · dRuler - · rcNav - · share - · globe 845,317 r230 (⌀459)
+                   cards fit 1 min 12.0px (载人飞行)
+                   axis legend↔ticks - · years↔ticks 5 (1999 2003 2008 2012 2016 2021 2026)
+                   orbit arcR 241 · name↔arc 378 · number↔arc 505 · number↔globe 517
+                   labels 神舟二十一号@708,114P
+1280x720  fleet-24  dCopy - · dRuler - · rcNav - · share - · globe 845,317 r230 (⌀460)
+                   cards fit 1 min 12.0px (载人飞行)
+                   axis legend↔ticks - · years↔ticks 11 (1999 2003 2008 2012 2016 2021 2026)
+                   orbit arcR 242 · name↔arc 378 · number↔arc 505 · number↔globe 516
+                   labels 神舟二十四号@1041,414P
+1280x720  modules   dCopy 61 (wing/神舟由轨道舱、返回舱、推) · dRuler - · rcNav 267 · share 0.61 · globe 769,4986 r4648 (⌀9295)
+                   labels 轨道舱ORBIT@1074,168  返回舱DESCE@483,93  推进舱SERVI@687,510P
+1280x720  dock      dCopy 56 (sm/RENDEZVOUS &) · dRuler - · rcNav 409 · share 0.56 · globe 695,5261 r4964 (⌀9928)
+                   labels 对接口DOCKI@984,89
+1280x720  om-sep    dCopy 51 (wing/ORBITAL MODU) · dRuler 68 · rcNav 397 · share 0.52 · globe 701,4914 r4626 (⌀9252)
+                   labels 轨道舱ORBIT@664,265P  返回舱DESCE@732,89P
+1280x720  sm-sep    dCopy 37 (sm/离) · dRuler 85 · rcNav 307 · share 0.42 · globe 836,5187 r4783 (⌀9566)
+                   labels 返回舱DESCE@726,99  推进舱SERVI@594,89
+1280x720  reentry   dCopy 130 (rc/约 80 至 40 公里) · dRuler 214 · rcNav 254 · share 0.23 · globe 698,11514 r11222 (⌀22444)
+1280x720  home      dCopy 237 (chute/距地面 1 米左右，4 ) · dRuler 101 · rcNav 65 · share 0.32 · globe -
+                   labels 主伞MAIN P@758,250
+2560x1440 orbit     dCopy 434 (sm/舟) · dRuler - · rcNav 543 · share 0.41 · globe 1562,9635 r9135 (⌀18269)
+2560x1440 fleet     dCopy - · dRuler - · rcNav - · share - · globe 1690,634 r416 (⌀831)
+                   cards fit 1 min -
+                   axis legend↔ticks 345 · years↔ticks 17 (1999 2003 2008 2012 2016 2021 2026)
+                   orbit arcR 436 · name↔arc - · number↔arc - · number↔globe -
+2560x1440 fleet-01  dCopy - · dRuler - · rcNav - · share - · globe 1690,634 r416 (⌀831)
+                   cards fit 1 min 16.5px (无人飞行)
+                   axis legend↔ticks - · years↔ticks 17 (1999 2003 2008 2012 2016 2021 2026)
+                   orbit arcR 436 · name↔arc 973 · number↔arc 1045 · number↔globe 1037
+2560x1440 fleet-05  dCopy - · dRuler - · rcNav - · share - · globe 1690,634 r432 (⌀864)
+                   cards fit 1 min 16.5px (载人飞行)
+                   axis legend↔ticks - · years↔ticks 17 (1999 2003 2008 2012 2016 2021 2026)
+                   orbit arcR 453 · name↔arc 913 · number↔arc 1000 · number↔globe 1021
+                   labels 神舟五号@2152,438
+2560x1440 fleet-21  dCopy - · dRuler - · rcNav - · share - · globe 1690,634 r459 (⌀919)
+                   cards fit 1 min 16.5px (载人飞行)
+                   axis legend↔ticks - · years↔ticks 11 (1999 2003 2008 2012 2016 2021 2026)
+                   orbit arcR 482 · name↔arc 773 · number↔arc 971 · number↔globe 993
+                   labels 神舟二十一号@1109,293
+2560x1440 fleet-24  dCopy - · dRuler - · rcNav - · share - · globe 1690,634 r460 (⌀920)
+                   cards fit 1 min 16.5px (载人飞行)
+                   axis legend↔ticks - · years↔ticks 17 (1999 2003 2008 2012 2016 2021 2026)
+                   orbit arcR 483 · name↔arc 772 · number↔arc 970 · number↔globe 992
+                   labels 神舟二十四号@1893,764P
+2560x1440 modules   dCopy 195 (wing/舱) · dRuler - · rcNav 511 · share 0.61 · globe 1468,9864 r9123 (⌀18246)
+                   labels 轨道舱ORBIT@2091,469  返回舱DESCE@1093,351  推进舱SERVI@607,390
+2560x1440 dock      dCopy 187 (sm/RENDEZVOUS &) · dRuler - · rcNav 729 · share 0.72 · globe 1386,10914 r10209 (⌀20419)
+                   labels 对接口DOCKI@1561,146
+2560x1440 om-sep    dCopy 262 (wing/ORBITAL MODU) · dRuler 226 · rcNav 789 · share 0.57 · globe 1389,10024 r9408 (⌀18817)
+                   labels 轨道舱ORBIT@1901,225  返回舱DESCE@1056,188
+2560x1440 sm-sep    dCopy 229 (sm/离) · dRuler 126 · rcNav 641 · share 0.51 · globe 1772,10779 r9962 (⌀19924)
+                   labels 返回舱DESCE@1739,315  推进舱SERVI@784,116
+2560x1440 reentry   dCopy 557 (rc/约 80 至 40 公里) · dRuler 554 · rcNav 551 · share 0.23 · globe 1395,23028 r22444 (⌀44887)
+2560x1440 home      dCopy 702 (chute/距地面 1 米左右，4 ) · dRuler 304 · rcNav 80 · share 0.34 · globe -
+                   labels 主伞MAIN P@1925,532
+1366x657  orbit     dCopy 159 (sm/1999 年 11 月 ) · dRuler - · rcNav 222 · share 0.35 · globe 830,4587 r4357 (⌀8715)
+1366x657  fleet     dCopy - · dRuler - · rcNav - · share - · globe 902,289 r190 (⌀379)
+                   cards fit 1 min -
+                   axis legend↔ticks 34 · years↔ticks 11 (1999 2003 2008 2012 2016 2021 2026)
+                   orbit arcR 199 · name↔arc - · number↔arc - · number↔globe -
+1366x657  fleet-01  dCopy - · dRuler - · rcNav - · share - · globe 902,289 r190 (⌀379)
+                   cards fit 1 min 12.0px (无人飞行)
+                   axis legend↔ticks - · years↔ticks 11 (1999 2003 2008 2012 2016 2021 2026)
+                   orbit arcR 199 · name↔arc 540 · number↔arc 607 · number↔globe 608
+1366x657  fleet-05  dCopy - · dRuler - · rcNav - · share - · globe 902,289 r197 (⌀394)
+                   cards fit 1 min 12.0px (载人飞行)
+                   axis legend↔ticks - · years↔ticks 11 (1999 2003 2008 2012 2016 2021 2026)
+                   orbit arcR 207 · name↔arc 518 · number↔arc 591 · number↔globe 601
+                   labels 神舟五号@1132,162
+1366x657  fleet-21  dCopy - · dRuler - · rcNav - · share - · globe 902,289 r210 (⌀419)
+                   cards fit 1 min 12.0px (载人飞行)
+                   axis legend↔ticks - · years↔ticks 5 (1999 2003 2008 2012 2016 2021 2026)
+                   orbit arcR 220 · name↔arc 449 · number↔arc 578 · number↔globe 588
+                   labels 神舟二十一号@570,97
+1366x657  fleet-24  dCopy - · dRuler - · rcNav - · share - · globe 902,289 r210 (⌀420)
+                   cards fit 1 min 12.0px (载人飞行)
+                   axis legend↔ticks - · years↔ticks 11 (1999 2003 2008 2012 2016 2021 2026)
+                   orbit arcR 220 · name↔arc 449 · number↔arc 578 · number↔globe 588
+                   labels 神舟二十四号@1091,378P
+1366x657  modules   dCopy 44 (wing/神舟由轨道舱、返回舱、推) · dRuler - · rcNav 237 · share 0.52 · globe 823,4684 r4374 (⌀8747)
+                   labels 轨道舱ORBIT@1156,144  返回舱DESCE@535,89  推进舱SERVI@841,432P
+1366x657  dock      dCopy 35 (wing/RENDEZVOUS &) · dRuler - · rcNav 367 · share 0.48 · globe 744,5010 r4737 (⌀9475)
+                   labels 对接口DOCKI@1036,89
+1366x657  om-sep    dCopy 41 (wing/离) · dRuler 127 · rcNav 356 · share 0.44 · globe 752,4594 r4331 (⌀8661)
+                   labels 轨道舱ORBIT@762,89P  返回舱DESCE@790,341P
+1366x657  sm-sep    dCopy 103 (sm/推进舱约 145 公里高) · dRuler 130 · rcNav 274 · share 0.36 · globe 890,4871 r4501 (⌀9002)
+                   labels 返回舱DESCE@676,326P  推进舱SERVI@675,89
+1366x657  reentry   dCopy 182 (rc/约 80 至 40 公里) · dRuler 261 · rcNav 226 · share 0.2 · globe 748,10782 r10515 (⌀21030)
+1366x657  home      dCopy 259 (chute/距地面 1 米左右，4 ) · dRuler 152 · rcNav 53 · share 0.27 · globe -
+                   labels 主伞MAIN P@797,232
+768x1024  orbit     dCopy 140 (wing/舟) · dRuler - · rcNav 682 · share 0.41 · globe 378,3627 r3467 (⌀6935)
+768x1024  fleet     dCopy - · dRuler - · rcNav - · share - · globe 384,261 r166 (⌀332)
+                   cards fit 1 min -
+                   axis legend↔ticks 33 · years↔ticks 11 (1999 2003 2008 2012 2016 2021 2026)
+                   orbit arcR 174 · name↔arc - · number↔arc - · number↔globe -
+768x1024  fleet-01  dCopy - · dRuler - · rcNav - · share - · globe 384,317 r217 (⌀433)
+                   cards fit 1 min 12.0px (无人飞行)
+                   axis legend↔ticks - · years↔ticks 7 (1999 2003 2008 2012 2016 2021 2026)
+                   orbit arcR 228 · name↔arc 309 · number↔arc 190 · number↔globe 77
+768x1024  fleet-05  dCopy - · dRuler - · rcNav - · share - · globe 384,317 r221 (⌀442)
+                   cards fit 1 min 12.0px (载人飞行)
+                   axis legend↔ticks - · years↔ticks 6 (1999 2003 2008 2012 2016 2021 2026)
+                   orbit arcR 232 · name↔arc 165 · number↔arc 67 · number↔globe 73
+                   labels 神舟五号@648,210
+768x1024  fleet-21  dCopy - · dRuler - · rcNav - · share - · globe 384,317 r228 (⌀456)
+                   cards fit 1 min 12.0px (载人飞行)
+                   axis legend↔ticks - · years↔ticks 5 (1999 2003 2008 2012 2016 2021 2026)
+                   orbit arcR 239 · name↔arc 39 · number↔arc 54 · number↔globe 66
+                   labels 神舟二十一号@48,121
+768x1024  fleet-24  dCopy - · dRuler - · rcNav - · share - · globe 384,317 r228 (⌀456)
+                   cards fit 1 min 12.0px (载人飞行)
+                   axis legend↔ticks - · years↔ticks 7 (1999 2003 2008 2012 2016 2021 2026)
+                   orbit arcR 240 · name↔arc 39 · number↔arc 54 · number↔globe 65
+768x1024  modules   dCopy 230 (wing/THREE MODULE) · dRuler - · rcNav 593 · share 0.77 · globe 416,4047 r3719 (⌀7438)
+                   labels 轨道舱ORBIT@588,155  返回舱DESCE@121,100  推进舱SERVI@48,364P
+768x1024  dock      dCopy 230 (om/RENDEZVOUS &) · dRuler - · rcNav 601 · share 0.77 · globe 357,4513 r4116 (⌀8232)
+                   labels 对接口DOCKI@567,136
+768x1024  om-sep    dCopy 234 (rc/ORBITAL MODU) · dRuler 47 · rcNav 596 · share 0.66 · globe 314,4109 r3719 (⌀7437)
+                   labels 轨道舱ORBIT@307,160  返回舱DESCE@101,132
+768x1024  sm-sep    dCopy 269 (rc/SERVICE MODU) · dRuler 58 · rcNav 619 · share 0.64 · globe 421,4324 r3937 (⌀7873)
+                   labels 返回舱DESCE@309,139  推进舱SERVI@193,89
+768x1024  reentry   dCopy 167 (rc/REENTRY · BL) · dRuler 100 · rcNav 592 · share 0.28 · globe 376,8910 r8623 (⌀17246)
+768x1024  home      dCopy 162 (rc/HOMECOMING) · dRuler 54 · rcNav 452 · share 0.45 · globe -
+                   labels 主伞MAIN P@351,228
+390x844   orbit     dCopy 83 (wing/1999—2026) · dRuler - · rcNav 562 · share 0.67 · globe 191,2873 r2741 (⌀5483)
+390x844   fleet     dCopy - · dRuler - · rcNav - · share - · globe 195,201 r119 (⌀239)
+                   cards fit 1 min -
+                   axis legend↔ticks 35 · years↔ticks 8 (1999 2026)
+                   orbit arcR 125 · name↔arc - · number↔arc - · number↔globe -
+390x844   fleet-01  dCopy - · dRuler - · rcNav - · share - · globe 195,205 r123 (⌀247)
+                   cards fit 1 min 12.0px (无人飞行)
+                   axis legend↔ticks - · years↔ticks 8 (1999 2026)
+                   orbit arcR 130 · name↔arc 230 · number↔arc 149 · number↔globe 33
+390x844   fleet-05  dCopy - · dRuler - · rcNav - · share - · globe 195,205 r126 (⌀252)
+                   cards fit 1 min 12.0px (载人飞行)
+                   axis legend↔ticks - · years↔ticks 8 (1999 2026)
+                   orbit arcR 132 · name↔arc 180 · number↔arc 66 · number↔globe 30
+390x844   fleet-21  dCopy - · dRuler - · rcNav - · share - · globe 195,205 r130 (⌀259)
+                   cards fit 1 min 12.0px (载人飞行)
+                   axis legend↔ticks - · years↔ticks 8 (1999 2026)
+                   orbit arcR 136 · name↔arc 80 · number↔arc 20 · number↔globe 26
+390x844   fleet-24  dCopy - · dRuler - · rcNav - · share - · globe 195,205 r130 (⌀260)
+                   cards fit 1 min 12.0px (载人飞行)
+                   axis legend↔ticks - · years↔ticks 8 (1999 2026)
+                   orbit arcR 136 · name↔arc 79 · number↔arc 20 · number↔globe 26
+390x844   modules   dCopy 165 (om/THREE MODULE) · dRuler - · rcNav 500 · share 0.92 · globe 193,3010 r2741 (⌀5483)
+390x844   dock      dCopy 148 (om/RENDEZVOUS &) · dRuler - · rcNav 508 · share 0.91 · globe 175,3411 r3089 (⌀6178)
+390x844   om-sep    dCopy 166 (om/ORBITAL MODU) · dRuler - · rcNav 500 · share 0.85 · globe 182,3084 r2767 (⌀5534)
+390x844   sm-sep    dCopy 165 (rc/SERVICE MODU) · dRuler 22 · rcNav 520 · share 0.62 · globe 213,3007 r2699 (⌀5397)
+390x844   reentry   dCopy 132 (rc/REENTRY · BL) · dRuler 8 · rcNav 487 · share 0.46 · globe 189,7020 r6784 (⌀13567)
+390x844   home      dCopy 18 (rc/HOMECOMING) · dRuler 85 · rcNav 373 · share 0.73 · globe -
+390x664   orbit     dCopy 36 (wing/1999—2026) · dRuler - · rcNav 467 · share 0.48 · globe 192,2199 r2129 (⌀4258)
+390x664   fleet     dCopy - · dRuler - · rcNav - · share - · globe 195,156 r78 (⌀157)
+                   cards fit 1 min -
+                   axis legend↔ticks 35 · years↔ticks 8 (1999 2026)
+                   orbit arcR 82 · name↔arc - · number↔arc - · number↔globe -
+390x664   fleet-01  dCopy - · dRuler - · rcNav - · share - · globe 195,150 r74 (⌀147)
+                   cards fit 1 min 12.0px (无人飞行)
+                   axis legend↔ticks - · years↔ticks 8 (1999 2026)
+                   orbit arcR 77 · name↔arc 122 · number↔arc 56 · number↔globe 49
+390x664   fleet-05  dCopy - · dRuler - · rcNav - · share - · globe 195,150 r75 (⌀150)
+                   cards fit 1 min 12.0px (载人飞行)
+                   axis legend↔ticks - · years↔ticks 8 (1999 2026)
+                   orbit arcR 79 · name↔arc 76 · number↔arc 43 · number↔globe 47
+390x664   fleet-21  dCopy - · dRuler - · rcNav - · share - · globe 195,150 r77 (⌀154)
+                   cards fit 1 min 12.0px (载人飞行)
+                   axis legend↔ticks - · years↔ticks 8 (1999 2026)
+                   orbit arcR 81 · name↔arc 18 · number↔arc 41 · number↔globe 45
+390x664   fleet-24  dCopy - · dRuler - · rcNav - · share - · globe 195,150 r77 (⌀155)
+                   cards fit 1 min 12.0px (载人飞行)
+                   axis legend↔ticks - · years↔ticks 8 (1999 2026)
+                   orbit arcR 81 · name↔arc 18 · number↔arc 41 · number↔globe 45
+390x664   modules   dCopy 119 (om/THREE MODULE) · dRuler - · rcNav 382 · share 0.72 · globe 193,2402 r2190 (⌀4381)
+390x664   dock      dCopy 125 (om/RENDEZVOUS &) · dRuler - · rcNav 407 · share 0.72 · globe 179,2715 r2481 (⌀4963)
+390x664   om-sep    dCopy 121 (om/ORBITAL MODU) · dRuler - · rcNav 382 · share 0.67 · globe 185,2471 r2221 (⌀4443)
+390x664   sm-sep    dCopy 119 (rc/SERVICE MODU) · dRuler 37 · rcNav 397 · share 0.49 · globe 210,2402 r2159 (⌀4319)
+390x664   reentry   dCopy 93 (rc/REENTRY · BL) · dRuler 30 · rcNav 371 · share 0.36 · globe 190,5631 r5445 (⌀10890)
+390x664   home      dCopy 48 (rc/HOMECOMING) · dRuler 25 · rcNav 281 · share 0.57 · globe -
+1024x768  orbit     dCopy -9 (sm/1999 年 11 月 ) · dRuler - · rcNav 271 · share 0.54 · globe 625,4874 r4609 (⌀9217)
+1024x768  fleet     dCopy - · dRuler - · rcNav - · share - · globe 676,338 r222 (⌀443)
+                   cards fit 1 min -
+                   axis legend↔ticks 123 · years↔ticks 11 (1999 2003 2008 2012 2016 2021 2026)
+                   orbit arcR 233 · name↔arc - · number↔arc - · number↔globe -
+1024x768  fleet-01  dCopy - · dRuler - · rcNav - · share - · globe 676,338 r222 (⌀443)
+                   cards fit 1 min 12.0px (无人飞行)
+                   axis legend↔ticks - · years↔ticks 11 (1999 2003 2008 2012 2016 2021 2026)
+                   orbit arcR 233 · name↔arc 294 · number↔arc 366 · number↔globe 375
+1024x768  fleet-05  dCopy - · dRuler - · rcNav - · share - · globe 676,338 r230 (⌀461)
+                   cards fit 1 min 12.0px (载人飞行)
+                   axis legend↔ticks - · years↔ticks 10 (1999 2003 2008 2012 2016 2021 2026)
+                   orbit arcR 242 · name↔arc 274 · number↔arc 355 · number↔globe 366
+                   labels 神舟五号@891,201P
+1024x768  fleet-21  dCopy - · dRuler - · rcNav - · share - · globe 676,338 r245 (⌀490)
+                   cards fit 1 min 12.0px (载人飞行)
+                   axis legend↔ticks - · years↔ticks 5 (1999 2003 2008 2012 2016 2021 2026)
+                   orbit arcR 257 · name↔arc 201 · number↔arc 339 · number↔globe 351
+                   labels 神舟二十一号@535,92P
+1024x768  fleet-24  dCopy - · dRuler - · rcNav - · share - · globe 676,338 r245 (⌀491)
+                   cards fit 1 min 12.0px (载人飞行)
+                   axis legend↔ticks - · years↔ticks 11 (1999 2003 2008 2012 2016 2021 2026)
+                   orbit arcR 258 · name↔arc 200 · number↔arc 339 · number↔globe 351
+                   labels 神舟二十四号@863,440P
+1024x768  modules   dCopy -20 (wing/舱) · dRuler - · rcNav 289 · share 0.81 · globe 617,5025 r4665 (⌀9331)
+                   labels 轨道舱ORBIT@831,151  返回舱DESCE@739,476P  推进舱SERVI@514,89
+1024x768  dock      dCopy 106 (rc/RENDEZVOUS &) · dRuler - · rcNav 441 · share 0.74 · globe 542,5372 r5056 (⌀10111)
+                   labels 对接口DOCKI@831,89P
+1024x768  om-sep    dCopy 97 (sm/ORBITAL MODU) · dRuler -8 · rcNav 428 · share 0.69 · globe 556,4945 r4640 (⌀9281)
+                   labels 轨道舱ORBIT@529,282P  返回舱DESCE@579,89
+1024x768  sm-sep    dCopy 17 (sm/SERVICE MODU) · dRuler 33 · rcNav 332 · share 0.56 · globe 676,5212 r4783 (⌀9566)
+                   labels 返回舱DESCE@568,115  推进舱SERVI@536,325
+1024x768  reentry   dCopy 47 (rc/约 80 至 40 公里) · dRuler 146 · rcNav 275 · share 0.31 · globe 554,11553 r11242 (⌀22484)
+1024x768  home      dCopy 183 (chute/HOMECOMING) · dRuler 35 · rcNav 74 · share 0.43 · globe -
+                   labels 主伞MAIN P@615,264

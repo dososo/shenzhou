@@ -1,0 +1,121 @@
+@import './tokens.css';
+@import './fonts.css';
+
+/* Lengths the story stage animates (Twin.astro): registered, so a change of chapter glides instead of
+   jumping. --copy-top is measured by the HUD: the top of the current chapter's copy, in stage px;
+   --copy-fall is how far above it the phone scrim fades out. */
+@property --copy-top {
+  syntax: '<length>';
+  inherits: true;
+  initial-value: 480px;
+}
+@property --copy-fall {
+  syntax: '<length>';
+  inherits: true;
+  initial-value: 136px;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  background: var(--ink);
+  color: var(--paper);
+  font-family: var(--font-sans);
+  /* 16 px up to 1920 × 1080; larger screens grow from there, by the smaller of width and height (so
+     an ultrawide keeps the 1080 p size), to 22 px at 2560 × 1440, where the 11–13 px of the HUD read as
+     scattered beside a subject that grew with the screen (A-21). rem in the root's own font-size is the
+     initial 16 px, so a reader's larger default still scales everything. */
+  font-size: clamp(1rem, min(0.9375vw, 1.6667vh) - 0.125rem, 1.375rem);
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+  -webkit-text-size-adjust: 100%;
+  /* 1/8 ic between Han and Latin letters or digits where the data has no space (「90天」, 「2026.01.19不载人」) */
+  text-autospace: normal;
+}
+
+body {
+  margin: 0;
+  font-size: var(--fs-body);
+  line-height: 1.75;
+  font-weight: 400;
+}
+
+img,
+canvas {
+  display: block;
+  max-width: 100%;
+}
+
+a {
+  color: inherit;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 0.2em;
+}
+
+a:focus-visible,
+button:focus-visible {
+  outline: 2px solid var(--red);
+  outline-offset: 3px;
+}
+
+h1,
+h2,
+h3,
+p,
+dl,
+dd,
+ol,
+ul,
+figure {
+  margin: 0;
+}
+
+ol,
+ul {
+  padding: 0;
+  list-style: none;
+}
+
+.hud {
+  font-family: var(--font-mono);
+  font-size: var(--fs-hud);
+  line-height: 1.5;
+  font-weight: 400;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.kicker {
+  font-family: var(--font-mono);
+  font-size: var(--fs-hud);
+  letter-spacing: 0.12em;
+  color: var(--steel-2);
+}
+
+.visually-hidden {
+  position: absolute !important;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  white-space: nowrap;
+}
+
+.no-js .js-only {
+  display: none !important;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}

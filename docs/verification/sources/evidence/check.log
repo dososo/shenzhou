@@ -1,0 +1,57 @@
+
+> check
+> npm run test && node scripts/check-assets.mjs && npm run build && node scripts/validate.mjs --dist
+
+
+> test
+> vitest run
+
+
+ RUN  v5.1.2 <repo>
+
+
+ Test Files  13 passed (13)
+      Tests  126 passed (126)
+   Start at  01:36:24
+   Duration  121ms (tests 34%, import 33%, transform 25%, worker 7%)
+
+tex   earth-day.webp  4096×2048  692.2 KB  sha256 14953e4cb2fffd8a23d250676ba57651144bcf6d11d10a86a262789b2be6db4b
+tex   earth-clouds.webp  2048×1024  429.9 KB  sha256 e21722ad56739c20b83bc081c3ff9aacb8a23f510aeecae3d40c511764ec7b77
+font  barlow-condensed-100.woff2  15.3 KB  licence BarlowCondensed-OFL.txt
+font  barlow-condensed-200.woff2  15.5 KB  licence BarlowCondensed-OFL.txt
+font  barlow-condensed-300.woff2  15.8 KB  licence BarlowCondensed-OFL.txt
+font  barlow-condensed-400.woff2  15.8 KB  licence BarlowCondensed-OFL.txt
+font  barlow-condensed-500.woff2  16.0 KB  licence BarlowCondensed-OFL.txt
+font  jetbrains-mono.woff2  33.0 KB  licence JetBrainsMono-OFL.txt
+font  sz-sans-sc.woff2  321.0 KB  licence NotoSansSC-OFL.txt
+total public/ 1573.1 KB (budget 2441.4 KB)
+check-assets: OK
+
+> build
+> astro build
+
+01:36:25 [types] Generated 26ms
+01:36:25 [build] output: "static"
+01:36:25 [build] mode: "static"
+01:36:25 [build] directory: <repo>/dist/
+01:36:25 [build] Collecting build info...
+01:36:25 [build] ✓ Completed in 33ms.
+01:36:25 [build] Building static entrypoints...
+01:36:25 [vite] ✓ built in 86ms
+01:36:25 [WARN] [vite] [plugin builtin:vite-reporter] 
+(!) Some chunks are larger than 500 kB after minification. Consider:
+- Using dynamic import() to code-split the application
+- Use build.rolldownOptions.output.codeSplitting to improve chunking: https://rolldown.rs/reference/OutputOptions.codeSplitting
+- Adjust chunk size limit for this warning via build.chunkSizeWarningLimit.
+01:36:25 [vite] ✓ built in 103ms
+01:36:25 [build] Rearranging server assets...
+
+ generating static routes 
+01:36:25   ├─ /index.html (+14ms) 
+01:36:25 ✓ Completed in 19ms.
+
+01:36:25 [build] ✓ Completed in 227ms.
+01:36:25 [build] 1 page(s) built in 263ms
+01:36:25 [build] Complete!
+validate: OK (25 missions, 265 sources, 0 media)
+npm run check  2.01s user 0.54s system 204% cpu 1.244 total

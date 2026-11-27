@@ -1,0 +1,44 @@
+node_modules/
+dist/
+.astro/
+.vercel/
+.claude/
+.DS_Store
+__pycache__/
+*.pyc
+*.tmp
+test-results/
+playwright-report/
+
+# Local only: retired drafts, packed deliveries, and the research notes with the reference photos
+# (news photos used for colour and shape reference only, not ours to redistribute)
+/archive/
+/delivery/
+/research/
+# reads the research notes above, so it cannot run from this repository; its output is src/data/sources.json
+/scripts/build-sources.py
+# planning notes from the first days; the page has moved on from them
+/docs/superpowers/
+
+# Blender work from the first sample, not used by the page
+/cg/ignition/
+/cg/spacecraft/
+/cg/out/
+public/seq/_dev/
+
+# Font originals: vendor/fonts/SOURCES.md says where to get them and their SHA-256
+vendor/fonts/**/*.ttf
+vendor/fonts/**/*.otf
+
+# Promo film: everything here is rebuilt by film/build.mjs and film/master.sh
+/film/hf/
+/film/out/
+/film/.build/
+/film/score/
+
+# Screenshots are in the release (verification-shots zip), not in git; the audio plots are small
+docs/verification/**/*.png
+!docs/verification/audio/**/*.png
+
+# Covers: rebuilt by film/covers/make.mjs; the images go to the release (shenzhou_covers.zip)
+/film/covers/out/
