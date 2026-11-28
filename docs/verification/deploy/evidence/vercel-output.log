@@ -1,9 +1,9 @@
-# vercel build 产物与门禁构建的比对 2026-11-28 06:02:33 北京时间
+# vercel build 产物与门禁构建的比对 2026-11-28 08:51:24 北京时间
 # vercel build 会按 buildCommand 重新构建一次 dist/，所以三样都核对：dist/、Vercel 产物、门禁绑定的指纹
 # 指纹算法把相对路径算进去（dist/…），所以把 .vercel/output/static 软链成 dist/ 再算一次
-门禁第 10 轮绑定                 5920bc697cbb1b1fd9318029ee37b662e9b04ad7f834f53f82b4628af3b9fa24
-dist/ (vercel build 之后)        5920bc697cbb1b1fd9318029ee37b662e9b04ad7f834f53f82b4628af3b9fa24
-vercel output, as dist/          5920bc697cbb1b1fd9318029ee37b662e9b04ad7f834f53f82b4628af3b9fa24
+门禁第 11 轮绑定                 f824a6b25b6ae474d53ef3ae441236da81d879cc56b36e744f9400be78a2d103
+dist/ (vercel build 之后)        f824a6b25b6ae474d53ef3ae441236da81d879cc56b36e744f9400be78a2d103
+vercel output, as dist/          f824a6b25b6ae474d53ef3ae441236da81d879cc56b36e744f9400be78a2d103
 
 # 两边的文件清单（全部文件，不只是 HTML/CSS/JS）
 identical: 21 files

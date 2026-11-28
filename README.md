@@ -6,7 +6,7 @@
 
 从神舟一号到神舟二十四号，二十七年，二十四次飞行。这是一页网页：往下滚，镜头跟着一艘三维的神舟飞船，先看二十四次飞行各自的轨道，再看三舱构造、交会对接、返回时的两次分离、再入黑障，最后开伞着陆。
 
-- 页面上的日期、时刻、人名和数字，都摘自 193 条公开资料，每一条都标了出处；没有核实的内容不会出现在页面上
+- 页面上的日期、时刻、人名和数字，都摘自 191 条公开资料，每一条都标了出处；没有核实的内容不会出现在页面上
 - 飞船、地球、轨道和降落伞都由代码搭建（three.js）；地球影像用 NASA 的 Blue Marble
 - 配乐和音效由浏览器实时合成，没有使用任何录音素材
 - 文字互不遮挡由一道版式门禁把关：8 种屏幕尺寸，按停靠点正序、倒序和真实滚轮各走一遍，在每次转场中途反复采样，叠字和残影都必须为零
@@ -166,7 +166,7 @@ node scripts/verify-layout.mjs
 
 门禁用 Playwright 驱动 Chrome，在 8 种视口（1440×900、1920×1080、1280×720、2560×1440、1366×657、768×1024、390×844、390×664）上检查：任意两行字的墨迹不相交、时间轴刻度不压字、舞台边缘不切字、正文对比度达到 WCAG 2.2 的 4.5:1。结果写进 `results.json`，并绑定构建指纹（全部 HTML、CSS、JS 的 SHA-256），构建一变旧结果就作废。
 
-线上这一版（2026-11-28 部署，第 3 版：渲染修了三处，出处复读完其余 88 条记录）的构建指纹是 `5920bc69…`。版式门禁第 10 轮就是在这份构建上通过的：7120 个采样点，重叠、压字、裁切、对比度不足都是 0（[门禁结果](docs/verification/deploy/gate/results.json)）。部署后逐个文件下载比对，线上和本地构建一致（[部署验证报告](docs/verification/deploy/VERIFICATION_REPORT.md)）。
+线上这一版（2026-11-28 部署，第 4 版：出处按决定处理完 7 项开放决策，中文字体补了 1 个字）的构建指纹是 `f824a6b2…`。版式门禁第 11 轮就是在这份构建上通过的：7368 个采样点，重叠、压字、裁切、对比度不足都是 0（[门禁结果](docs/verification/deploy/gate/results.json)）。部署后逐个文件下载比对，线上和本地构建一致（[部署验证报告](docs/verification/deploy/VERIFICATION_REPORT.md)）。
 
 没有验过的，如实列在这里：
 
@@ -175,14 +175,14 @@ node scripts/verify-layout.mjs
 - 1024×768（接近 iPad 横放）不在门禁里，已知构造一章的太阳翼会贴近文字（[版式验证报告](docs/verification/layout/VERIFICATION_REPORT.md) K12）
 - 不支持 WebGL2 时页面会退成按章排列的纯文字，这条退路没有进门禁
 - 配乐只做了响度、频谱和事件时序的机器检查，没有逐段人耳监听
-- 出处：534 对「事实—出处」里，逐对复核过的有 201 对，其余依赖调研阶段的记录；调研时主线程没有复读的 88 条记录已经全部复读，另有 7 处出入待拍板（见[出处验证报告](docs/verification/sources/VERIFICATION_REPORT.md)）
+- 出处：527 对「事实—出处」里，逐对复核过的有 217 对，其余依赖调研阶段的记录；调研时主线程没有复读的 88 条记录已经全部复读，复读时留下的 7 处出入已按决定处理，神舟二十二号的任务详情页没读到（见[出处验证报告](docs/verification/sources/VERIFICATION_REPORT.md)）
 
 ## 出处
 
 | 发布方 | 条数 |
 |---|---|
-| 中国载人航天工程网 | 76 |
-| 国家航天局 | 27 |
+| 中国载人航天工程网 | 73 |
+| 国家航天局 | 28 |
 | 新华网 | 27 |
 | 新华社 | 18 |
 | 央视网 | 10 |
@@ -196,9 +196,9 @@ node scripts/verify-layout.mjs
 | 人民文摘 | 1 |
 | 央视国际 | 1 |
 | 中新视频 | 1 |
-| **合计** | **193** |
+| **合计** | **191** |
 
-全部链接、标题与日期见页面底部「出处」一节和 [src/data/sources.json](src/data/sources.json)。资料访问于 2026-11-25，标题复核于 2026-11-27，同日主线程复读了其余 88 条记录；页面没有使用这些来源里的图片、音频或视频。
+全部链接、标题与日期见页面底部「出处」一节和 [src/data/sources.json](src/data/sources.json)。资料访问于 2026-11-25，标题复核于 2026-11-27，同日主线程复读了其余 88 条记录；2026-11-28 撤下 3 个会随新任务翻页的栏目列表页，补了 1 页国家航天局；页面没有使用这些来源里的图片、音频或视频。
 
 代码、文案、配乐与验证由 Claude Code（Claude Opus 5.5）完成，dososo 委托并定稿。
 
@@ -238,4 +238,4 @@ Apache-2.0，见 [LICENSE](LICENSE)。字体子集按 SIL OFL 1.1；地球影像
 
 ## In English
 
-A one-page retrospective of China's Shenzhou spacecraft, from Shenzhou-1 (1999) to Shenzhou-24 (2026). Scroll and the camera follows a three.js model of the spacecraft: the twenty-four flights, the three modules, docking, the two separations on the way home, reentry through the blackout, and the parachute landing. Every date, time, name and number on the page is cited to one of 194 public sources. Music and sound are synthesized live in the browser, and an 86-second promo film is rendered frame by frame from the same scene. An unofficial, independent work, not affiliated with the China Manned Space Agency. Apache-2.0. Live at [shenzhou.win](https://shenzhou.win). Maintained by BLCaptain ([@thinkszyg](https://x.com/thinkszyg) on X).
+A one-page retrospective of China's Shenzhou spacecraft, from Shenzhou-1 (1999) to Shenzhou-24 (2026). Scroll and the camera follows a three.js model of the spacecraft: the twenty-four flights, the three modules, docking, the two separations on the way home, reentry through the blackout, and the parachute landing. Every date, time, name and number on the page is cited to one of 191 public sources. Music and sound are synthesized live in the browser, and an 86-second promo film is rendered frame by frame from the same scene. An unofficial, independent work, not affiliated with the China Manned Space Agency. Apache-2.0. Live at [shenzhou.win](https://shenzhou.win). Maintained by BLCaptain ([@thinkszyg](https://x.com/thinkszyg) on X).

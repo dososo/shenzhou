@@ -1,14 +1,14 @@
-# 第 4 次部署：渲染三处修正和出处第 4 轮复读（门禁第 10 轮，构建 5920bc69）
-deploy start 2026-11-28 06:02:33 北京时间
+# 第 5 次部署：出处第 5 轮，按决定处理 7 项开放决策（门禁第 11 轮，构建 f824a6b2）
+deploy start 2026-11-28 08:51:24 北京时间
 <claude-code-hint v="1" type="plugin" value="vercel@claude-plugins-official" />
 Vercel CLI 54.14.0 (Node.js 24.18.0)
 Retrieving project…
 Deploying <scope>/shenzhou
-Uploading [--------------------] (0.0B/979.5KB)
-Uploading [=====---------------] (250.3KB/979.5KB)
-Uploading [==========----------] (490.3KB/979.5KB)
-Uploading [===============-----] (746.3KB/979.5KB)
-Uploading [====================] (979.5KB/979.5KB)
+Uploading [--------------------] (0.0B/478.7KB)
+Uploading [=====---------------] (131.0KB/478.7KB)
+Uploading [==========----------] (249.1KB/478.7KB)
+Uploading [===============-----] (361.1KB/478.7KB)
+Uploading [====================] (478.7KB/478.7KB)
   Inspect     https://vercel.com/<scope>/shenzhou/<id>
 ▲ Production  https://<deployment>.vercel.app
 Building…
@@ -37,4 +37,4 @@ Completing…
     }
   ]
 }
-deploy end 2026-11-28 06:02:41 北京时间
+deploy end 2026-11-28 08:51:30 北京时间

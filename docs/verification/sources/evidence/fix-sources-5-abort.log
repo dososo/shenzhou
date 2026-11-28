@@ -1,0 +1,12 @@
+# Negative test, 2026-11-28 (Beijing time): fixes-5.json with access[1].from changed from pubDate 2018-03-30 to 2018-03-31 (the records hold 2018-03-30).
+# access is the last list the script applies, so the adds, cites, uncites, values and notes before it had all been made in memory.
+$ python3 -I docs/verification/sources/evidence/fix-sources-5.py docs/verification/sources/abort-test-5.json
+ABORT access sz10.S10: expected '2026-11-27 打开原文核对（web-reader）；正文不显示发布日期，metadata pubDate 是 2018-03-31；日期仍按网址路径记 2018-03-28，待确认', found '2026-11-27 打开原文核对（web-reader）；正文不显示发布日期，metadata pubDate 是 2018-03-30；日期仍按网址路径记 2018-03-28，待确认'
+exit 1
+# sha256 of src/data/sources.json and src/data/missions.json before and after:
+819c9093894fd2983ab5243168e87c7403f9c19fca3a7265ab13523d46733a9c  src/data/sources.json
+fc4d7b4b88c50c659f3112f5961f3c0cdd77240199cad97aa53a43014f7881b8  src/data/missions.json
+819c9093894fd2983ab5243168e87c7403f9c19fca3a7265ab13523d46733a9c  src/data/sources.json
+fc4d7b4b88c50c659f3112f5961f3c0cdd77240199cad97aa53a43014f7881b8  src/data/missions.json
+# unchanged: nothing was written
+# temporary files left: 0

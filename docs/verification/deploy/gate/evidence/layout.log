@@ -1,57 +1,57 @@
-build 5920bc697cbb1b1fd9318029ee37b662e9b04ad7f834f53f82b4628af3b9fa24 (4 html/css/js files under dist/)
-  wheel pass met resistance at y 0, 15957, 17685, 18675, 19665, 20565, 21555, 22725, 23625
+build f824a6b25b6ae474d53ef3ae441236da81d879cc56b36e744f9400be78a2d103 (4 html/css/js files under dist/)
+  wheel pass met resistance at y 1, 15957, 17686, 18676, 19665, 20566, 21556, 22726, 23626
 
-== 1440x900: 810 samples · 0 clashes · 0 ghosts · 0 axis marks on text · 0 cut · contrast 0 fails / 2192 lines · 0 labels on the craft · 0 page errors · copy after 408–1106 ms (median 653)
+== 1440x900: 914 samples · 0 clashes · 0 ghosts · 0 axis marks on text · 0 cut · contrast 0 fails / 2193 lines · 0 labels on the craft · 0 page errors · copy after 416–1092 ms (median 666)
   craft 50.4% of target (1673 px²)  [snap 29 (f 4.000)]  「对接口DOCKING PORT」 box 902,89,89,37 on 738,108,380,296
-  lowest 4.67 (min 4.5)  「冲进大气层」 span.tw-alt__l [snap 30 (f 5.000)]
-  lowest 4.92 (min 4.5)  「抛防热大底」 span.tw-alt__l [snap 33 (f 8.000)]
+  lowest 4.62 (min 4.5)  「冲进大气层」 span.tw-alt__l [snap 30 (f 5.000)]
+  lowest 4.88 (min 4.5)  「抛防热大底」 span.tw-alt__l [snap 33 (f 8.000)]
   lowest 5.29 (min 4.5)  「指令长」 em.mono [snap 8 (f 1.255)]
   lowest 5.39 (min 4.5)  「三级开伞」 span.tw-alt__l [snap 33 (f 8.000)]
-  wheel pass met resistance at y 0, 18144, 19149, 21222, 22410, 23598, 24678, 25866, 27270, 28350
+  wheel pass met resistance at y 0, 18144, 19149, 21223, 22411, 23599, 24679, 25867, 27270, 28350
 
-== 1920x1080: 866 samples · 0 clashes · 0 ghosts · 0 axis marks on text · 0 cut · contrast 0 fails / 2192 lines · 0 labels on the craft · 0 page errors · copy after 483–1100 ms (median 662)
+== 1920x1080: 946 samples · 0 clashes · 0 ghosts · 0 axis marks on text · 0 cut · contrast 0 fails / 2194 lines · 0 labels on the craft · 0 page errors · copy after 467–1095 ms (median 662)
   lowest 5.29 (min 4.5)  「指令长」 em.mono [snap 8 (f 1.255)]
-  lowest 5.69 (min 4.5)  「抛防热大底」 span.tw-alt__l [snap 33 (f 8.000)]
+  lowest 5.70 (min 4.5)  「抛防热大底」 span.tw-alt__l [snap 33 (f 8.000)]
   lowest 6.22 (min 4.5)  「6 公里」 span.tw-alt__a [snap 33 (f 8.000)]
-  lowest 6.33 (min 4.5)  「推返」 span.tw-nav__l [snap 0 (f 0.000)]
+  lowest 6.23 (min 4.5)  「推返」 span.tw-nav__l [snap 0 (f 0.000)]
 
-== 1280x720: 762 samples · 0 clashes · 0 ghosts · 0 axis marks on text · 0 cut · contrast 0 fails / 2192 lines · 0 labels on the craft · 0 page errors · copy after 412–1097 ms (median 657)
-  lowest 4.98 (min 4.5)  「抛防热大底」 span.tw-alt__l [snap 33 (f 8.000)]
+== 1280x720: 762 samples · 0 clashes · 0 ghosts · 0 axis marks on text · 0 cut · contrast 0 fails / 2193 lines · 0 labels on the craft · 0 page errors · copy after 408–1101 ms (median 663)
+  lowest 5.00 (min 4.5)  「抛防热大底」 span.tw-alt__l [snap 33 (f 8.000)]
   lowest 5.16 (min 4.5)  「反推着陆」 span.tw-alt__l [snap 33 (f 8.000)]
-  lowest 5.24 (min 4.5)  「黑障区」 span.tw-alt__l [snap 33 (f 8.000)]
-  lowest 5.25 (min 4.5)  「推返」 span.tw-nav__l [snap 0 (f 0.000)]
-  wheel pass met resistance at y 0, 2542, 3658, 4551, 5443, 6336, 7229, 8122, 9015, 9907, 10800, 11693, 12586, 13479, 14371, 15264, 16157, 17050, 17943, 18835, 19728, 20621, 21514, 22407, 23299, 24192, 25532, 28296, 29880, 31464, 32904, 34488, 36360, 37800
+  lowest 5.18 (min 4.5)  「推返」 span.tw-nav__l [snap 0 (f 0.000)]
+  lowest 5.25 (min 4.5)  「黑障区」 span.tw-alt__l [snap 33 (f 8.000)]
+  wheel pass met resistance at y 0, 2542, 3658, 4551, 5444, 6336, 7229, 8122, 9015, 9908, 10800, 11693, 12586, 13479, 14372, 15264, 16157, 17050, 17943, 18835, 19728, 20621, 21514, 22407, 23300, 24192, 25532, 28296, 29880, 31464, 32904, 34488, 36360, 37801
 
-== 2560x1440: 1210 samples · 0 clashes · 0 ghosts · 0 axis marks on text · 0 cut · contrast 0 fails / 2193 lines · 0 labels on the craft · 0 page errors · copy after 477–1098 ms (median 667)
+== 2560x1440: 1306 samples · 0 clashes · 0 ghosts · 0 axis marks on text · 0 cut · contrast 0 fails / 2194 lines · 0 labels on the craft · 0 page errors · copy after 473–1101 ms (median 665)
   lowest 5.29 (min 4.5)  「指令长」 em.mono [snap 8 (f 1.255)]
-  lowest 5.62 (min 4.5)  「抛防热大底」 span.tw-alt__l [snap 33 (f 8.000)]
+  lowest 5.61 (min 4.5)  「抛防热大底」 span.tw-alt__l [snap 33 (f 8.000)]
   lowest 6.05 (min 4.5)  「6 公里」 span.tw-alt__a [snap 33 (f 8.000)]
-  lowest 6.17 (min 4.5)  「推返」 span.tw-nav__l [snap 0 (f 0.000)]
+  lowest 6.28 (min 4.5)  「黑障区」 span.tw-alt__l [snap 33 (f 8.000)]
 
-== 1366x657: 762 samples · 0 clashes · 0 ghosts · 0 axis marks on text · 0 cut · contrast 0 fails / 2190 lines · 0 labels on the craft · 0 page errors · copy after 403–1094 ms (median 659)
+== 1366x657: 762 samples · 0 clashes · 0 ghosts · 0 axis marks on text · 0 cut · contrast 0 fails / 2191 lines · 0 labels on the craft · 0 page errors · copy after 415–1093 ms (median 656)
   lowest 5.09 (min 4.5)  「推返」 span.tw-nav__l [snap 0 (f 0.000)]
   lowest 5.29 (min 4.5)  「指令长」 em.mono [snap 8 (f 1.255)]
-  lowest 5.33 (min 4.5)  「06」 span.mono [snap 0 (f 0.000)]
-  lowest 5.43 (min 4.5)  「1999 年 11 月 20 日，第一艘神舟升空；」 span in .tw-hero__lead [snap 0 (f 0.000)]
-  wheel pass met resistance at y 0, 17203, 18156, 20122, 21248, 22375, 23399, 24525, 25857, 26880
+  lowest 5.37 (min 4.5)  「06」 span.mono [snap 0 (f 0.000)]
+  lowest 5.42 (min 4.5)  「三级开伞」 span.tw-alt__l [snap 31 (f 6.000)]
+  wheel pass met resistance at y 1, 17204, 18156, 20122, 21249, 22375, 23399, 24525, 25857, 26881
 
-== 768x1024: 970 samples · 0 clashes · 0 ghosts · 0 axis marks on text · 0 cut · contrast 0 fails / 2149 lines · 0 labels on the craft · 0 page errors · copy after 337–1089 ms (median 656)
-  lowest 4.90 (min 4.5)  「1999—2026」 span in .tw-kick [snap 0 (f 0.000)]
-  lowest 4.97 (min 4.5)  「SERVICE MODULE SEPARATION」 span in .tw-kick [snap 31 (f 6.000)]
+== 768x1024: 946 samples · 0 clashes · 0 ghosts · 0 axis marks on text · 0 cut · contrast 0 fails / 2150 lines · 0 labels on the craft · 0 page errors · copy after 328–1100 ms (median 659)
+  lowest 4.99 (min 4.5)  「ORBITAL MODULE SEPARATION」 span in .tw-kick [snap 30 (f 5.000)]
+  lowest 5.10 (min 4.5)  「1999—2026」 span in .tw-kick [snap 0 (f 0.000)]
   lowest 5.29 (min 4.5)  「指令长」 em.mono [snap 8 (f 1.255)]
-  lowest 5.56 (min 4.5)  「ORBITAL MODULE SEPARATION」 span in .tw-kick [snap 30 (f 5.000)]
+  lowest 5.70 (min 4.5)  「SERVICE MODULE SEPARATION」 span in .tw-kick [snap 31 (f 6.000)]
   wheel pass met resistance at y 1, 14965, 16585, 17514, 19286, 20214, 22156
 
-== 390x844: 914 samples · 0 clashes · 0 ghosts · 0 axis marks on text · 0 cut · contrast 0 fails / 876 lines · 0 labels on the craft · 0 page errors · copy after 309–1095 ms (median 647)
+== 390x844: 906 samples · 0 clashes · 0 ghosts · 0 axis marks on text · 0 cut · contrast 0 fails / 877 lines · 0 labels on the craft · 0 page errors · copy after 304–1091 ms (median 664)
   lowest 5.28 (min 4.5)  「指令长」 em.mono [snap 25 (f 1.873)]
   lowest 5.93 (min 4.5)  「1999—2026」 span in .tw-kick [snap 0 (f 0.000)]
   lowest 6.05 (min 4.5)  「声音 · 关」 span.mono [snap 33 (f 8.000)]
   lowest 6.86 (min 4.5)  「·」 span.tw-hint__sep [snap 0 (f 0.000)]
 
-== 390x664: 826 samples · 0 clashes · 0 ghosts · 0 axis marks on text · 0 cut · contrast 0 fails / 876 lines · 0 labels on the craft · 0 page errors · copy after 314–1096 ms (median 647)
+== 390x664: 826 samples · 0 clashes · 0 ghosts · 0 axis marks on text · 0 cut · contrast 0 fails / 877 lines · 0 labels on the craft · 0 page errors · copy after 314–1095 ms (median 646)
   lowest 5.28 (min 4.5)  「指令长」 em.mono [snap 8 (f 1.255)]
   lowest 5.47 (min 4.5)  「声音 · 关」 span.mono [snap 33 (f 8.000)]
   lowest 5.94 (min 4.5)  「1999—2026」 span in .tw-kick [snap 0 (f 0.000)]
   lowest 6.43 (min 4.5)  「神舟」 span.tw-brand__n [snap 33 (f 8.000)]
 
-layout PASS: {"clashes":0,"ghosts":0,"marks_on_text":0,"cut":0,"contrast_fails":0,"contrast_lines":14860,"labels_on_craft":0,"page_errors":0,"samples":7120}
+layout PASS: {"clashes":0,"ghosts":0,"marks_on_text":0,"cut":0,"contrast_fails":0,"contrast_lines":14869,"labels_on_craft":0,"page_errors":0,"samples":7368}

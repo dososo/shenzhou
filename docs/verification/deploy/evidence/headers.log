@@ -1,4 +1,4 @@
-# 响应头与证书 2026-11-28 06:02:51 北京时间（curl 8.7.1）
+# 响应头与证书 2026-11-28 08:51:41 北京时间（curl 8.7.1）
 
 ## https://shenzhou.win/
 HTTP/1.1 200 Connection established
@@ -11,7 +11,7 @@ referrer-policy: strict-origin-when-cross-origin
 strict-transport-security: max-age=63072000
 x-content-type-options: nosniff
 x-frame-options: DENY
-content-length: 153981
+content-length: 153652
 
 ## https://shenzhou.win/og.jpg
 HTTP/1.1 200 Connection established

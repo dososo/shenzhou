@@ -1,5 +1,5 @@
-# live check 2026-11-27T22:02:41.423Z
-base https://shenzhou.win/  dist dist  21 files  local build 5920bc697cbb1b1fd9318029ee37b662e9b04ad7f834f53f82b4628af3b9fa24
+# live check 2026-11-28T00:51:30.456Z
+base https://shenzhou.win/  dist dist  21 files  local build f824a6b25b6ae474d53ef3ae441236da81d879cc56b36e744f9400be78a2d103
 same  200  dist/THIRD-PARTY-NOTICES.txt  text/plain; charset=utf-8  cache=public, max-age=0, must-revalidate
 same  200  dist/_astro/index.BneFg1c5.css  text/css; charset=utf-8  cache=public, max-age=31536000, immutable
 same  200  dist/_astro/index.astro_astro_type_script_index_0_lang.DP5eWzhr.js  application/javascript; charset=utf-8  cache=public, max-age=31536000, immutable
@@ -21,6 +21,6 @@ same  200  dist/og.jpg  image/jpeg  cache=public, max-age=0, must-revalidate
 same  200  dist/tex/SOURCES.md  text/markdown; charset=utf-8  cache=public, max-age=86400, stale-while-revalidate=604800
 same  200  dist/tex/earth-clouds.webp  image/webp  cache=public, max-age=86400, stale-while-revalidate=604800
 same  200  dist/tex/earth-day.webp  image/webp  cache=public, max-age=86400, stale-while-revalidate=604800
-served build 5920bc697cbb1b1fd9318029ee37b662e9b04ad7f834f53f82b4628af3b9fa24 (equals the local build)
+served build f824a6b25b6ae474d53ef3ae441236da81d879cc56b36e744f9400be78a2d103 (equals the local build)
 ok    redirect https://www.shenzhou.win/ → 308 https://shenzhou.win/
 ok    redirect http://shenzhou.win/ → 308 https://shenzhou.win/

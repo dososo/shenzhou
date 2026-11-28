@@ -1,0 +1,156 @@
+# Main-thread re-read, round 5, 2026-11-28 (Beijing time).
+# Scope: the pages opened for the seven decisions of round 4. The flight-mission list pages and the missions' own
+# detail pages (decision 7); the sources kept after the list pages were uncited; the three sources newly cited
+# (decisions 2, 3, 7). Every page was opened by the main thread; nothing here is a subagent reading.
+# Tools: web-reader (text or markdown mode, no images, no cache) for every page; curl cannot reach cmse.gov.cn or
+# cnsa.gov.cn. web_search_prime only found the URLs of the detail pages; no search result is cited.
+# Verdicts: supports / partial / no (conventions in main-thread-reread-5.json). For a list page, "no" means the page
+# no longer lists that mission. Actions: uncited (taken out of the fact's src), kept, cited (added this round).
+# Totals: 21 pages read (4 list, 7 detail, 10 sources), 1 page not read (SZ22); 26 pairs: no 11, partial 2, supports 13.
+
+q00 https://www.cmse.gov.cn/fxrw/   (list page; cu1724.C16, sz21.S1) · web-reader
+  lists  神舟二十四号载人发射任务 / 神舟二十三号载人飞行任务 / 天舟十号飞行任务 / 神舟二十二号飞行任务 / 神舟二十一号载人飞行任务 / 天舟九号飞行任务
+  supports  uncited  program.emergency_launch@cu1724.C16  「本次任务是中国载人航天工程立项实施以来的第38次发射任务，也是中国载人航天工程第1次应急发射任务。」
+  supports  uncited  sz21.launch_bjt@sz21.S1  「2025年10月31日23时44分」
+  supports  uncited  sz21.launch_site@sz21.S1  「酒泉卫星发射中心」
+  note   和 2026-11-27 第一轮读到的 6 条相同。这一页按发射时间倒排，新任务上线后神舟二十二号、神舟二十一号会挪到后面的页。三对都还支持，按决策 7 一起撤下；留下的出处是 C17、sz21.S4（见 q12、q18）
+
+q01 https://www.cmse.gov.cn/fxrw/index_3.html   (list page; ms0916.M6, sz9.S1, sz10.S1) · web-reader
+  lists  神舟十四号载人飞行任务 / 天舟四号货运飞船飞行任务 / 神舟十三号载人飞船飞行任务 / 天舟三号货运飞船飞行任务 / 神舟十二号载人飞船飞行任务 / 天舟二号货运飞船飞行任务
+  no        uncited  program.cz5b_maiden_bjt@ms0916.M6  （本页已不列这项任务）
+  no        uncited  sz9.launch_bjt@sz9.S1  （本页已不列这项任务）
+  no        uncited  sz9.launch_site@sz9.S1  （本页已不列这项任务）
+  no        uncited  sz9.rocket@sz9.S1  （本页已不列这项任务）
+  no        uncited  sz10.launch_bjt@sz10.S1  （本页已不列这项任务）
+  no        uncited  sz10.launch_site@sz10.S1  （本页已不列这项任务）
+  no        uncited  sz10.rocket@sz10.S1  （本页已不列这项任务）
+  note   2026-11-27 第一轮读时，这一页列的是长征五号B首飞至神舟七号，分页条写「共5页」。现在列的是神舟十四号至天舟二号，长征五号B首飞、神舟十号、神舟九号挪到了 index_4（q02）。七对的「no」只是说本页已不列这些任务，值本身没错
+
+q02 https://www.cmse.gov.cn/fxrw/index_4.html   (list page; sz1.S13, sz5.S12, sz6.S11) · web-reader
+  lists  空间站天和核心舱飞行任务 / 长征五号B运载火箭首飞任务 / 空间实验室飞行任务 / 天宫一号与神舟十号 / 天宫一号与神舟九号 / 天宫一号与神舟八号
+  seen   「2020年5月5日18时00分」 「2013年6月11日17时38分」 「长征二号F遥十火箭」 「2012年6月16日18时37分」 「新型长征二号F遥九火箭」
+  no        uncited  sz1.launch_bjt@sz1.S13  （本页已不列这项任务）
+  no        uncited  sz5.launch_bjt@sz5.S12  （本页已不列这项任务）
+  no        uncited  sz5.rocket@sz5.S12  （本页已不列这项任务）
+  no        uncited  sz6.rocket@sz6.S11  （本页已不列这项任务）
+  note   2026-11-27 第一轮读时，这一页列的是神舟六号至神舟一号。现在神舟一号、五号、六号都不在这一页。这一页现在列着长征五号B首飞、神舟十号、神舟九号，时刻和火箭与网站页面上的值相同（见 seen），只是换了页。同一网址读了两次，内容相同
+
+q03 https://www.cmse.gov.cn/fxrw/index_5.html   (list page) · web-reader
+  lists  神舟七号 / 神舟六号 / 神舟五号 / 神舟四号 / 神舟三号 / 神舟二号
+  note   不是出处。读它是为了确认神舟五号、六号挪到了哪一页。神舟一号按顺序应在 index_6，没有读
+
+q04 https://www.cmse.gov.cn/fxrw/czwhbyzhj/   (detail page) · web-reader
+  for    program.cz5b_maiden_bjt
+  finds  只有「任务动态」「综合新闻」两个新闻列表。页面上唯一的时刻是试验船返回舱着陆：「2020年5月8日13时49分」。没有发射时刻
+         「2020年5月8日13时49分，我国新一代载人飞船试验船返回舱在东风着陆场预定区域成功着陆」
+
+q05 https://www.cmse.gov.cn/fxrw/szyh/   (detail page) · web-reader
+  for    sz1.launch_bjt
+  finds  只写到月份，没有发射时刻
+         「1999年11月，神舟一号无人飞船在酒泉卫星发射中心发射升空」
+
+q06 https://www.cmse.gov.cn/fxrw/szwh/   (detail page) · web-reader
+  for    sz5.launch_bjt, sz5.rocket
+  finds  只写到月份，火箭只写「长征二号F」，没有「遥五」
+         「2003年10月，航天员杨利伟搭乘神舟五号飞船由长征二号F运载火箭发射升空」
+
+q07 https://www.cmse.gov.cn/fxrw/szlh/   (detail page) · web-reader
+  for    sz6.rocket
+  finds  火箭只写「长征二号F」，没有「遥六」
+         「2005年10月，航天员费俊龙、聂海胜搭乘神舟六号飞船由长征二号F运载火箭发射升空」
+
+q08 https://www.cmse.gov.cn/fxrw/tgyhyszjh/   (detail page) · web-reader
+  for    sz9.launch_bjt, sz9.launch_site, sz9.rocket
+  finds  「天宫一号与神舟九号 > 动态要闻」，只有新闻列表（共4页），没有发射时刻、地点和火箭
+         「当前位置: 首页 > 飞行任务 > 天宫一号与神舟九号 > 动态要闻」
+
+q09 https://www.cmse.gov.cn/fxrw/tgyhyszsh/   (detail page) · web-reader
+  for    sz10.launch_bjt, sz10.launch_site, sz10.rocket
+  finds  「天宫一号与神舟十号 > 动态要闻」，只有新闻列表（共2页），没有发射时刻、地点和火箭
+         「当前位置: 首页 > 飞行任务 > 天宫一号与神舟十号 > 动态要闻」
+
+q10 https://www.cmse.gov.cn/fxrw/SZ21/   (detail page) · web-reader
+  for    sz21.launch_bjt, sz21.launch_site
+  finds  只有「任务动态」「综合新闻」新闻列表，没有发射时刻和地点
+         「首页>飞行任务>神舟二十一号」
+
+q11 https://www.cmse.gov.cn/fxrw/SZ22/   (detail page) · web-reader
+  for    program.emergency_launch
+  finds  web-reader 两次都返回 500「网络错误」：08:11:12 与 08:15:54（北京时间，取自错误 id）。没有读到，待确认
+
+q12 https://www.news.cn/tech/20251101/258dac08771e49b5b5717f517e69629d/c.html   (source; sz21.S4) · web-reader
+  page   神舟二十一号载人飞船与空间站组合体完成自主快速交会对接 · 2025-11-01 03:29:18 · 来源：新华网
+  record sz21.S4  title ok · date ok · publisher ok
+  supports  kept     sz21.launch_bjt@sz21.S4  「10月31日23时44分，搭载神舟二十一号载人飞船的长征二号F遥二十一运载火箭在酒泉卫星发射中心点火发射」
+  supports  kept     sz21.launch_site@sz21.S4  「在酒泉卫星发射中心点火发射」
+  note   撤下 sz21.S1 以后，这两条事实只剩这一个出处
+
+q13 https://www.cnsa.gov.cn/n6758824/n6759009/n6759042/n6759059/c6780594/content.html   (source; sz1.S1) · web-reader
+  page   神舟一号任务 · 发布日期：2017年05月10日 · 国家航天局网（页面不写来源）
+  record sz1.S1  title ok · date ok · publisher ok
+  supports  kept     sz1.launch_bjt@sz1.S1  「发射时间 ： 1999年11月20日6时30分7秒」
+
+q14 https://www.cnsa.gov.cn/n6758824/n6759009/n6759042/n6759059/c6780599/content.html   (source; sz5.S1) · web-reader
+  page   神舟五号任务 · 发布日期：2017年05月10日 · 国家航天局网（页面不写来源）
+  record sz5.S1  title ok · date ok · publisher ok
+  supports  kept     sz5.launch_bjt@sz5.S1  「发射时间 ： 2003年10月15日9时整」
+  supports  kept     sz5.rocket@sz5.S1  「运载火箭 ： 新型长征二号F遥五火箭」
+
+q15 https://www.cnsa.gov.cn/n6758824/n6759009/n6759042/n6759059/c6780600/content.html   (source; sz6.S1) · web-reader
+  page   神舟六号任务 · 发布日期：2017年05月10日 · 国家航天局网（页面不写来源）
+  record sz6.S1  title ok · date ok · publisher ok
+  supports  kept     sz6.rocket@sz6.S1  「运载火箭 ： 新型长征二号F遥六火箭」
+
+q16 https://www.chinanews.com.cn/gn/2011/09-27/3356597.shtml   (source; sz1.S5, bg0108.B13) · web-reader
+  page   背景知识：神舟一号飞船概述 · 2011年09月27日 11:50 · 来源：中国载人航天工程网
+  record sz1.S5  title ok · date ok · publisher ok
+  record bg0108.B13  title ok · date ok · publisher ok
+  partial   kept     sz1.launch_bjt@sz1.S5  「飞船于1999年11月20日凌晨6点在酒泉航天发射场发射升空」
+  note   只写到「凌晨6点」，6时30分由 sz1.S1 支持（q13）
+
+q17 https://m.spacechina.com/n146/n238/n12987/c15411/content.html   (source; sz5.S10, sz6.S9) · web-reader
+  page   （web-reader 只返回了站名「中国航天科技集团有限公司」和正文） · （没有返回） · 中国航天科技集团有限公司
+  record sz5.S10  title 和 date 这次没读到，沿用原记录 · publisher ok
+  record sz6.S9  title 和 date 这次没读到，沿用原记录 · publisher ok
+  supports  kept     sz5.launch_bjt@sz5.S10  「2003年10月15日9时整，我国自行研制的“神舟”五号载人飞船在中国酒泉卫星发射中心发射升空」
+
+q18 https://paper.people.com.cn/rmrb/pc/content/202511/26/content_30116916.html   (source; cu1724.C17, sz22.S1) · web-reader
+  page   神舟二十二号飞船发射任务取得圆满成功 · 人民日报 2025年11月26日 第 01 版 · 人民日报；本报北京11月25日电（记者刘诗瑶）
+  record cu1724.C17  title ok · date ok · publisher ok
+  record sz22.S1  title ok · date ok · publisher ok
+  supports  kept     program.emergency_launch@cu1724.C17  「北京时间11月25日12时11分，搭载神舟二十二号飞船的长征二号F遥二十二运载火箭，在酒泉卫星发射中心点火发射，约10分钟后，飞船与火箭成功分离并进入预定轨道，中国载人航天工程首次应急发射任务取得圆满成功」
+  note   撤下 cu1724.C16 以后，这条事实只剩这一个出处
+
+q19 https://www.cnsa.gov.cn/n6758823/n6758838/c6809491/content.html   (source; ms0916.M18) · web-reader
+  page   长征五号B运载火箭首飞成功 · 发布日期：2020年05月06日 · 来源 : 中国航天日微信公众号
+  record ms0916.M18  新增记录；title、date、publisher 照页面写
+  supports  cited    program.cz5b_maiden_bjt@ms0916.M18  「2020年5月5日18时00分，长征五号B运载火箭搭载新一代载人飞船试验船和柔性充气式货物返回舱试验舱，在我国文昌航天发射场点火升空」
+  note   决策 7 补的出处。撤下 ms0916.M6 以后，大事记 M1 只写日期，发射时刻由这一页支持
+
+q20 https://www.cmse.gov.cn/xwzx/202212/t20221204_51788.html   (source; sz14.S7, sz15.S18) · web-reader
+  page   神舟十四号载人飞船返回舱成功着陆 神舟十四号载人飞行任务取得圆满成功 · 发布日期: 2022-12-04 · 信息来源: 中国载人航天工程网
+  record sz14.S7  title ok · date ok · publisher ok
+  record sz15.S18  新增记录，抄自 sz14.S7
+  supports  cited    sz15.headline@sz15.S18  「与神舟十五号航天员首次完成在轨交接班」
+  note   决策 2。出处按任务分组，同一页给神舟十五号另记一条 sz15.S18，页面上仍只列一次
+
+q21 https://www.news.cn/2022-04/16/c_1128565870.htm   (source; sz13.S11) · web-reader
+  page   神舟十三号载人飞船返回舱成功着陆 飞行任务取得圆满成功（网页标题后缀「-新华网」） · （web-reader 文本里没有发布时间；网址路径 2022-04/16） · 新华社酒泉4月16日电（记者丁增义、黄一宸）
+  record sz13.S11  title ok · date 沿用第 4 轮 curl 核对 · publisher ok
+  partial   cited    sz13.eva@sz13.S11  「航天员在轨飞行期间，先后进行了2次出舱活动」
+  note   决策 3。这一页只写次数；两次出舱的人员和时长由 S5—S8 支持（第 4 轮已读）
+
+searches (only to find URLs; nothing cited from them)
+  天宫一号与神舟十号 飞行任务 发射时间 2013年6月11日17时38分
+  长征五号B运载火箭首飞任务 发射时间 2020年5月5日18时00分
+  神舟二十二号飞行任务 第1次应急发射任务
+  神舟五号 飞行任务 发射时间 2003年10月15日9时
+  神舟二十一号载人飞行任务 中国载人航天官方网站 飞行任务
+  天宫一号与神舟九号 中国载人航天官方网站 飞行任务
+  神舟二十二号 中国载人航天官方网站 飞行任务 任务动态
+  天宫一号与神舟十号 任务专题 中国载人航天官方网站
+
+not re-read this round
+  sz11.duration@sz11.S7: read on 2026-11-27 (round 4, curl, p01): 「2名航天员在天宫二号与神舟十一号组合体内开展了为期30天的驻留」; uncited by decision 1
+  sz11.landing_bjt: its five sources were read on 2026-11-27 (round 4: p01, p11, p12, p13, p79); decision 6 set the value to 13:59
+  kept sources of sz9 and sz10: sz9.S2, sz9.S7, sz9.S8, sz10.S2, sz10.S6 were read on 2026-11-27 (round 4) and support the same values

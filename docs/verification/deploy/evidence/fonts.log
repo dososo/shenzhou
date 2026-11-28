@@ -1,0 +1,59 @@
+# 重新生成中文字体子集 2026-11-28 08:37–08:50 北京时间
+# 起因：第 5 轮补的 ms0916.M18 来源栏写「国家航天局（来源：中国航天日微信公众号）」，页面上显示「来源：中国航天日微信公众号」；
+#       「众」U+4F17 不在 9537703 生成的字体子集里（直接读字体的 cmap 查出来的，见 glyphs.log）。
+# 环境：python 3.10.18  fontTools 4.61.1（与 scripts/requirements-fonts.txt 一致）。
+#       本机没装 brotli 的 Python 包，没有下载；改用 Homebrew 的 libbrotlienc / libbrotlidec 1.2.0
+#       （与固定的 brotli==1.2.0 是同一个 C 库版本），用 ctypes 接给 fontTools，压缩调用方式照 brotli 包的 compress()。
+# 字体原件：vendor/fonts/ 下 7 个原件（.ttf）的 SHA-256 与 vendor/fonts/SOURCES.md 的记录一致。
+# 做法：在两份临时副本里跑 scripts/subset-fonts.py，不碰仓库：
+#   A：9537703 的 src/ 和脚本，核对这套环境能不能重做出已提交的字体；
+#   B：现在的 src/（第 5 轮数据）和 HEAD 的脚本，生成新子集。
+== A
+public/fonts/sz-sans-sc.woff2	332864	bytes
+public/fonts/jetbrains-mono.woff2	33832	bytes
+public/fonts/barlow-condensed-100.woff2	15680	bytes
+public/fonts/barlow-condensed-200.woff2	15884	bytes
+public/fonts/barlow-condensed-300.woff2	16128	bytes
+public/fonts/barlow-condensed-400.woff2	16180	bytes
+public/fonts/barlow-condensed-500.woff2	16420	bytes
+glyph text: 1174 chars (1022 CJK)
+== B
+public/fonts/sz-sans-sc.woff2	333440	bytes
+public/fonts/jetbrains-mono.woff2	33832	bytes
+public/fonts/barlow-condensed-100.woff2	15680	bytes
+public/fonts/barlow-condensed-200.woff2	15884	bytes
+public/fonts/barlow-condensed-300.woff2	16128	bytes
+public/fonts/barlow-condensed-400.woff2	16180	bytes
+public/fonts/barlow-condensed-500.woff2	16420	bytes
+glyph text: 1175 chars (1023 CJK)
+== compare with the committed fonts (HEAD)
+LICENSES/BarlowCondensed-OFL.txt  HEAD 186d750eb496a4c1…  A same  B same
+LICENSES/JetBrainsMono-OFL.txt  HEAD b2fe5e8987594e9f…  A same  B same
+LICENSES/NotoSansSC-OFL.txt  HEAD 1c05c68c34f97084…  A same  B same
+barlow-condensed-100.woff2  HEAD 571ecd9b22131049…  A same  B same
+barlow-condensed-200.woff2  HEAD 4189f4821a7e292b…  A same  B same
+barlow-condensed-300.woff2  HEAD 9cffbdd06c47f261…  A same  B same
+barlow-condensed-400.woff2  HEAD 0b5dc5e735c71ddd…  A same  B same
+barlow-condensed-500.woff2  HEAD c63ebeff1f566d66…  A same  B same
+jetbrains-mono.woff2  HEAD bba86213a9494d3f…  A same  B same
+sz-sans-sc.woff2  HEAD 93510a192a7e550f…  A DIFF ea0024c97ed34e86b95eb90bc948e86afd082dc4d8843e64ef6ae5124261c686  B DIFF a56d4e9e67dd10a2377e3730582c957875a57d56288c5ae9ef51870570f14ef1
+files: A wrote 10, HEAD has 10
+B changed: sz-sans-sc.woff2
+== A 的 sz-sans-sc.woff2 为什么和已提交的不一样
+解压后 23 张表里 21 张逐字节相同；不同的只有 GPOS（11568 → 11564 字节）和 head（只差 checksumAdjustment，跟着 GPOS 变）。
+两份的 GPOS、GSUB、cmap、hmtx 反编译成 XML 比较：完全相同。差别只在 GPOS 的二进制排布，不在内容。
+同样的输入换 PYTHONHASHSEED=0/1/2、换 fontTools 4.63.0 各生成一次：
+  committed 93510a192a7e550f 332632
+  A/public/fonts/sz-sans-sc.woff2 ea0024c97ed34e86 332864
+  v-ft4611-seed0.woff2 ea0024c97ed34e86 332864
+  v-ft4611-seed1.woff2 ea0024c97ed34e86 332864
+  v-ft4611-seed2.woff2 ea0024c97ed34e86 332864
+  v-ft4630.woff2 ea0024c97ed34e86 332864
+结果全是 ea0024c97ed34e86…（332864 字节），输出稳定。
+推测：已提交的那份是在装了 uharfbuzz 的环境里生成的（fontTools 找得到 uharfbuzz 时用 HarfBuzz 的 repacker 排 GSUB/GPOS），
+本机两个 Python 都没装 uharfbuzz。这一条待确认。
+== 新子集（B），装进 public/fonts/
+sz-sans-sc.woff2  a56d4e9e67dd10a2377e3730582c957875a57d56288c5ae9ef51870570f14ef1  333440 字节（原 332632，多 808）
+字符 1175 个（汉字 1023），比原来多 1 个：众 U+4F17；字宽 1000/1000 em，与「中」相同，换字体不改变行宽。
+其余 6 个字体文件和 3 份许可证与已提交的逐字节相同，没有改。
+result ok

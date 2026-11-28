@@ -120,13 +120,6 @@
       "date": "2024-04-24",
       "accessed": "2026-11-25"
     },
-    "cu1724.C16": {
-      "url": "https://www.cmse.gov.cn/fxrw/",
-      "publisher": "中国载人航天工程网",
-      "title": "〔「飞行任务」栏目列表：天舟九号至神舟二十四号〕",
-      "accessed": "2026-11-25",
-      "access": "标题为本站所加说明：栏目列表首页，没有文章标题；2026-11-27 打开原文核对（web-reader），这一页依次列有神舟二十四号载人发射任务、神舟二十三号载人飞行任务、天舟十号飞行任务、神舟二十二号飞行任务、神舟二十一号载人飞行任务、天舟九号飞行任务；列表会随新任务往后顺延"
-    },
     "cu1724.C17": {
       "url": "https://paper.people.com.cn/rmrb/pc/content/202511/26/content_30116916.html",
       "publisher": "人民日报",
@@ -254,13 +247,6 @@
       "accessed": "2026-11-25",
       "access": "2026-11-27 打开原文核对（web-reader）"
     },
-    "ms0916.M6": {
-      "url": "https://www.cmse.gov.cn/fxrw/index_3.html",
-      "publisher": "中国载人航天工程网",
-      "title": "〔「飞行任务」栏目列表：神舟七号至长征五号B首飞〕",
-      "accessed": "2026-11-25",
-      "access": "标题为本站所加说明：栏目列表页，没有文章标题；2026-11-27 打开原文核对（web-reader），这一页依次列有长征五号B运载火箭首飞任务、空间实验室飞行任务、天宫一号与神舟十号、天宫一号与神舟九号、天宫一号与神舟八号、神舟七号；列表会随新任务往后顺延"
-    },
     "ms0916.M7": {
       "url": "https://www.cmse.gov.cn/fxrw/kjzthhxcrw/rwdt/202104/t20210429_47773.html",
       "publisher": "中国载人航天工程网",
@@ -284,6 +270,14 @@
       "date": "2022-10-31",
       "accessed": "2026-11-25",
       "access": "2026-11-27 打开原文核对（web-reader）"
+    },
+    "ms0916.M18": {
+      "url": "https://www.cnsa.gov.cn/n6758823/n6758838/c6809491/content.html",
+      "publisher": "国家航天局（来源：中国航天日微信公众号）",
+      "title": "长征五号B运载火箭首飞成功",
+      "date": "2020-05-06",
+      "accessed": "2026-11-28",
+      "access": "2026-11-28 打开原文核对（web-reader；curl 连不上该站）；页面写「发布日期：2020年05月06日」「来源 : 中国航天日微信公众号」"
     },
     "sz1.S1": {
       "url": "https://www.cnsa.gov.cn/n6758824/n6759009/n6759042/n6759059/c6780594/content.html",
@@ -316,13 +310,6 @@
       "date": "2026-11-25",
       "accessed": "2026-11-25",
       "access": "已打开原文"
-    },
-    "sz1.S13": {
-      "url": "https://www.cmse.gov.cn/fxrw/index_4.html",
-      "publisher": "中国载人航天工程网",
-      "title": "〔「飞行任务」栏目列表：神舟一号至神舟六号〕",
-      "accessed": "2026-11-25",
-      "access": "已打开原文；标题为本站所加说明：栏目列表页，没有文章标题；2026-11-27 打开原文核对（web-reader），这一页依次列有神舟六号至神舟一号；列表会随新任务往后顺延"
     },
     "sz1.S15": {
       "url": "https://www.xinhuanet.com/tech/2021-06/17/c_1127572883.htm",
@@ -371,20 +358,13 @@
       "accessed": "2026-11-25",
       "access": "已打开原文；URL 路径为 2019/8/23"
     },
-    "sz10.S1": {
-      "url": "https://www.cmse.gov.cn/fxrw/index_3.html",
-      "publisher": "中国载人航天工程网",
-      "title": "〔「飞行任务」栏目列表：神舟七号至长征五号B首飞〕",
-      "accessed": "2026-11-25",
-      "access": "标题为本站所加说明：栏目列表页，没有文章标题；2026-11-27 打开原文核对（web-reader），这一页依次列有长征五号B运载火箭首飞任务、空间实验室飞行任务、天宫一号与神舟十号、天宫一号与神舟九号、天宫一号与神舟八号、神舟七号；列表会随新任务往后顺延"
-    },
     "sz10.S10": {
       "url": "https://www.cmse.gov.cn/art/2018/3/28/art_1821_32403.html",
       "publisher": "中国载人航天工程网（中国航天员科研训练中心黄伟芬供稿）",
       "title": "天宫一号，航天员的“太空之家”",
       "date": "2018-03-28",
       "accessed": "2026-11-25",
-      "access": "2026-11-27 打开原文核对（web-reader）；正文不显示发布日期，metadata pubDate 是 2018-03-30；日期仍按网址路径记 2018-03-28，待确认"
+      "access": "2026-11-27 打开原文核对（web-reader）；正文不显示发布日期，metadata pubDate 是 2018-03-30；日期按网址路径记 2018-03-28（工程网 art/ 下的 pubDate 不可靠，2026-11-28 定）"
     },
     "sz10.S11": {
       "url": "https://news.cctv.com/2018/01/30/ARTIwmdQ5Ndt4NtGyz7nJQlr180130.shtml",
@@ -544,7 +524,7 @@
       "title": "强国雄心 逐梦天宫——记中国载人航天工程砥砺奋进的五年",
       "date": "2017-09-25",
       "accessed": "2026-11-25",
-      "access": "2026-11-27 打开原文核对（web-reader）；正文不显示发布日期，metadata pubDate 是 2017-12-08；日期仍按网址路径记 2017-09-25，待确认"
+      "access": "2026-11-27 打开原文核对（web-reader）；正文不显示发布日期，metadata pubDate 是 2017-12-08；日期按网址路径记 2017-09-25（工程网 art/ 下的 pubDate 不可靠，2026-11-28 定）"
     },
     "sz12.S1": {
       "url": "https://www.cmse.gov.cn/xwzx/yzjz/202106/t20210616_48135.html",
@@ -905,6 +885,14 @@
       "date": "2022-11-28",
       "accessed": "2026-11-25",
       "access": "2026-11-27 打开原文核对（web-reader）"
+    },
+    "sz15.S18": {
+      "url": "https://www.cmse.gov.cn/xwzx/202212/t20221204_51788.html",
+      "publisher": "中国载人航天工程网",
+      "title": "神舟十四号载人飞船返回舱成功着陆 神舟十四号载人飞行任务取得圆满成功",
+      "date": "2022-12-04",
+      "accessed": "2026-11-28",
+      "access": "2026-11-28 打开原文核对（web-reader）；与 sz14.S7 是同一页"
     },
     "sz16.S1": {
       "url": "https://www.cmse.gov.cn/xwzx/202305/t20230529_53634.html",
@@ -1292,13 +1280,6 @@
       "date": "2025-09-26",
       "accessed": "2026-11-25"
     },
-    "sz21.S1": {
-      "url": "https://www.cmse.gov.cn/fxrw/",
-      "publisher": "中国载人航天工程网",
-      "title": "〔「飞行任务」栏目列表：天舟九号至神舟二十四号〕",
-      "accessed": "2026-11-25",
-      "access": "标题为本站所加说明：栏目列表首页，没有文章标题；2026-11-27 打开原文核对（web-reader），这一页依次列有神舟二十四号载人发射任务、神舟二十三号载人飞行任务、天舟十号飞行任务、神舟二十二号飞行任务、神舟二十一号载人飞行任务、天舟九号飞行任务；列表会随新任务往后顺延"
-    },
     "sz21.S10": {
       "url": "https://www.news.cn/20251114/cef47c5a15fd47ce967fd6f82e9510ac/c.html",
       "publisher": "新华网",
@@ -1622,13 +1603,6 @@
       "accessed": "2026-11-25",
       "access": "已打开原文"
     },
-    "sz5.S12": {
-      "url": "https://www.cmse.gov.cn/fxrw/index_4.html",
-      "publisher": "中国载人航天工程网",
-      "title": "〔「飞行任务」栏目列表：神舟一号至神舟六号〕",
-      "accessed": "2026-11-25",
-      "access": "已打开原文；标题为本站所加说明：栏目列表页，没有文章标题；2026-11-27 打开原文核对（web-reader），这一页依次列有神舟六号至神舟一号；列表会随新任务往后顺延"
-    },
     "sz5.S13": {
       "url": "https://www.chinanews.com/n/2003-10-19/26/358735.html",
       "publisher": "中国新闻网",
@@ -1708,13 +1682,6 @@
       "accessed": "2026-11-25",
       "access": "已打开原文；标题与发布日期 2026-11-27 打开原文核对（web-reader；curl 连不上该站）",
       "date": "2017-05-10"
-    },
-    "sz6.S11": {
-      "url": "https://www.cmse.gov.cn/fxrw/index_4.html",
-      "publisher": "中国载人航天工程网",
-      "title": "〔「飞行任务」栏目列表：神舟一号至神舟六号〕",
-      "accessed": "2026-11-25",
-      "access": "已打开原文；标题为本站所加说明：栏目列表页，没有文章标题；2026-11-27 打开原文核对（web-reader），这一页依次列有神舟六号至神舟一号；列表会随新任务往后顺延"
     },
     "sz6.S2": {
       "url": "https://www.cnsa.gov.cn/n6758824/n6759008/n6759014/c6794321/content.html",
@@ -1929,20 +1896,13 @@
       "accessed": "2026-11-25",
       "access": "已打开原文"
     },
-    "sz9.S1": {
-      "url": "https://www.cmse.gov.cn/fxrw/index_3.html",
-      "publisher": "中国载人航天工程网",
-      "title": "〔「飞行任务」栏目列表：神舟七号至长征五号B首飞〕",
-      "accessed": "2026-11-25",
-      "access": "标题为本站所加说明：栏目列表页，没有文章标题；2026-11-27 打开原文核对（web-reader），这一页依次列有长征五号B运载火箭首飞任务、空间实验室飞行任务、天宫一号与神舟十号、天宫一号与神舟九号、天宫一号与神舟八号、神舟七号；列表会随新任务往后顺延"
-    },
     "sz9.S10": {
       "url": "https://www.cmse.gov.cn/art/2018/3/28/art_1821_32403.html",
       "publisher": "中国载人航天工程网（中国航天员科研训练中心黄伟芬供稿）",
       "title": "天宫一号，航天员的“太空之家”",
       "date": "2018-03-28",
       "accessed": "2026-11-25",
-      "access": "2026-11-27 打开原文核对（web-reader）；正文不显示发布日期，metadata pubDate 是 2018-03-30；日期仍按网址路径记 2018-03-28，待确认"
+      "access": "2026-11-27 打开原文核对（web-reader）；正文不显示发布日期，metadata pubDate 是 2018-03-30；日期按网址路径记 2018-03-28（工程网 art/ 下的 pubDate 不可靠，2026-11-28 定）"
     },
     "sz9.S2": {
       "url": "https://www.cmse.gov.cn/ztbd/xwfbh/201206/t20120615_43187.html",

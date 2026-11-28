@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
-  "checked_at": "2026-11-27T22:02:51.800Z",
+  "checked_at": "2026-11-28T00:51:41.642Z",
   "base": "https://shenzhou.win/",
   "build": {
-    "sha256": "5920bc697cbb1b1fd9318029ee37b662e9b04ad7f834f53f82b4628af3b9fa24",
-    "served_sha256": "5920bc697cbb1b1fd9318029ee37b662e9b04ad7f834f53f82b4628af3b9fa24",
+    "sha256": "f824a6b25b6ae474d53ef3ae441236da81d879cc56b36e744f9400be78a2d103",
+    "served_sha256": "f824a6b25b6ae474d53ef3ae441236da81d879cc56b36e744f9400be78a2d103",
     "same": true
   },
   "files": [
@@ -149,7 +149,7 @@
       "status": 200,
       "type": "font/woff2",
       "cache": "public, max-age=86400, stale-while-revalidate=604800",
-      "sha256": "93510a192a7e550f2134a1be5cd45df517417d00d49aadade166eb87675bc1c2",
+      "sha256": "a56d4e9e67dd10a2377e3730582c957875a57d56288c5ae9ef51870570f14ef1",
       "same": true
     },
     {
@@ -158,7 +158,7 @@
       "status": 200,
       "type": "text/html; charset=utf-8",
       "cache": "public, max-age=0, must-revalidate",
-      "sha256": "b340a12f50f0c32ace3ee2b703d80af0d5c88c72cbdcf8dcc6858b2f2b09592c",
+      "sha256": "cd7709fac72e6eb76dd8639efaf446edb02cebdf85b2739c1143af0f0796ddc0",
       "same": true
     },
     {

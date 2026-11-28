@@ -1,13 +1,13 @@
 {
-  "schema_version": "1.2",
-  "checked_at": "2026-11-28T06:02:13+08:00",
-  "step": "出处一节：第 1—3 轮在第 6 步「上线前补齐」；第 4 轮（复读其余 88 条记录）在下一版修订的第 5 步「验证」· 执行方 Claude Code",
+  "schema_version": "1.3",
+  "checked_at": "2026-11-28T08:52:03+08:00",
+  "step": "出处一节：第 1—3 轮在第 6 步「上线前补齐」；第 4 轮（复读其余 88 条记录）在下一版修订的第 5 步「验证」；第 5 轮（按用户 2026-11-28 的决定处理 7 项开放决策）从第 4 步「开发」到第 5 步「验证」· 执行方 Claude Code",
   "data_sha256": {
-    "src/data/sources.json": "819c9093894fd2983ab5243168e87c7403f9c19fca3a7265ab13523d46733a9c",
-    "src/data/missions.json": "fc4d7b4b88c50c659f3112f5961f3c0cdd77240199cad97aa53a43014f7881b8"
+    "src/data/sources.json": "ac4b03c1e762b5b2269918bf58a6c7a8ce4f79de1ab4d1a0e64744145d93fd50",
+    "src/data/missions.json": "204a44a3795584a4094326387036ad99d7341deef9f2c3fc9330c899217a22bf"
   },
-  "build_fingerprint": "5920bc697cbb1b1fd9318029ee37b662e9b04ad7f834f53f82b4628af3b9fa24",
-  "build_fingerprint_note": "第 4 轮改了上页面的数据（1 处标题、2 处日期、撤下 3 处出处、删掉 1 条记录），和网站代码的 3 处修改一起重新构建；版式门禁第 10 轮绑定这个指纹",
+  "build_fingerprint": "f824a6b25b6ae474d53ef3ae441236da81d879cc56b36e744f9400be78a2d103",
+  "build_fingerprint_note": "第 5 轮改了上页面的数据：sz11 着陆时刻上页面，撤下 15 处出处，新增 2 条记录，删掉 8 条栏目列表页记录；网站代码没改。版式门禁第 11 轮绑定这个指纹",
   "before": {
     "page_items": 259,
     "distinct_pages_on_page": 195,
@@ -15,14 +15,15 @@
     "verified_fact_source_pairs": 544
   },
   "after": {
-    "page_items": 193,
-    "distinct_pages_on_page": 193,
-    "records": 263,
-    "pages_in_data": 195,
-    "verified_fact_source_pairs": 534,
-    "labelled_pages": 3,
+    "page_items": 191,
+    "distinct_pages_on_page": 191,
+    "records": 257,
+    "pages_in_data": 193,
+    "verified_fact_source_pairs": 527,
+    "labelled_pages": 0,
     "records_marked_not_reread": 0,
-    "note": "数据里有 195 个网址，其中 2 个只被未上页面的事实引用（例如 sz23.S10 只支撑待确认条目），所以页面列 193 条；第 4 轮删掉的 sz12.S8 原本只支撑 sz12.docking"
+    "records_marked_open": 0,
+    "note": "数据里有 193 个网址，其中 2 个只被未上页面的事实引用（例如 sz23.S10 只支撑待确认条目），所以页面列 191 条。第 5 轮撤下 3 个栏目列表页（8 条记录），补了国家航天局 1 页（ms0916.M18）；新增的 sz15.S18 与 sz14.S7 是同一网址，页面条数不变"
   },
   "rounds": [
     {
@@ -81,6 +82,24 @@
       "records_dropped": 1,
       "stale_access_notes_replaced": 88,
       "why": "复读 sources.json 里其余写着「主线程未复读」的 88 条记录（81 个网址）：主线程逐页打开原文，比对标题、日期、发布方和它们支撑的 189 对「事实—出处」"
+    },
+    {
+      "round": 5,
+      "spec": "fixes-5.json",
+      "script": "evidence/fix-sources-5.py",
+      "log": "evidence/fix-sources-5.log",
+      "abort_test": "evidence/fix-sources-5-abort.log",
+      "reread": "evidence/main-thread-reread-5.log",
+      "reread_json": "evidence/main-thread-reread-5.json",
+      "total": 39,
+      "records_added": 2,
+      "cited": 3,
+      "uncited": 15,
+      "values": 2,
+      "notes": 6,
+      "access_notes": 3,
+      "records_dropped": 8,
+      "why": "用户 2026-11-28（北京时间）要求按建议处理第 4 轮开放决策清单的 7 项。第 7 项的原建议（改引各任务自己的详情页）做不了：工程网各任务的详情页正文没有发射时刻、火箭型号和发射地点，这些只写在「飞行任务」栏目列表页上；而列表页 2026-11-28 再读时已整体挪了 7 位。用户改选：撤下 8 条列表页记录（3 个网址），其余出处当天复读过、原文写着同样的值；只有长征五号B首飞的发射时刻需要补一篇。第 4 项按建议 B 不改数据，第 5 项按建议 A 保持日期、只把备注里的「待确认」改成已定。"
     }
   ],
   "support_checks": [
@@ -2090,18 +2109,260 @@
       "action": "kept",
       "why": "",
       "round": 4
+    },
+    {
+      "pair": "program.emergency_launch@cu1724.C16",
+      "verdict": "supports",
+      "read_by": "main thread (web-reader)",
+      "main_thread": "「本次任务是中国载人航天工程立项实施以来的第38次发射任务，也是中国载人航天工程第1次应急发射任务。」",
+      "action": "uncited",
+      "why": "决策 7：「飞行任务」栏目列表首页随新任务往后挪。2026-11-28 再读，这一页仍列有神舟二十二号、神舟二十一号，下一次任务上线就会挪到后面的页；任务自己的详情页（工程网「飞行任务」下各任务的栏目页）正文没有这项数据",
+      "round": 5
+    },
+    {
+      "pair": "sz21.launch_bjt@sz21.S1",
+      "verdict": "supports",
+      "read_by": "main thread (web-reader)",
+      "main_thread": "「2025年10月31日23时44分」",
+      "action": "uncited",
+      "why": "决策 7：「飞行任务」栏目列表首页随新任务往后挪。2026-11-28 再读，这一页仍列有神舟二十二号、神舟二十一号，下一次任务上线就会挪到后面的页；任务自己的详情页（工程网「飞行任务」下各任务的栏目页）正文没有这项数据",
+      "round": 5
+    },
+    {
+      "pair": "sz21.launch_site@sz21.S1",
+      "verdict": "supports",
+      "read_by": "main thread (web-reader)",
+      "main_thread": "「酒泉卫星发射中心」",
+      "action": "uncited",
+      "why": "决策 7：「飞行任务」栏目列表首页随新任务往后挪。2026-11-28 再读，这一页仍列有神舟二十二号、神舟二十一号，下一次任务上线就会挪到后面的页；任务自己的详情页（工程网「飞行任务」下各任务的栏目页）正文没有这项数据",
+      "round": 5
+    },
+    {
+      "pair": "program.cz5b_maiden_bjt@ms0916.M6",
+      "verdict": "no",
+      "read_by": "main thread (web-reader)",
+      "main_thread": "",
+      "action": "uncited",
+      "why": "决策 7：「飞行任务」栏目列表页的条目会往后挪。2026-11-28 再读，index_3 列的是神舟十四号至天舟二号，长征五号B首飞、神舟九号、神舟十号已挪到 index_4；任务自己的详情页（工程网「飞行任务」下各任务的栏目页）正文没有这项数据",
+      "round": 5
+    },
+    {
+      "pair": "sz9.launch_bjt@sz9.S1",
+      "verdict": "no",
+      "read_by": "main thread (web-reader)",
+      "main_thread": "",
+      "action": "uncited",
+      "why": "决策 7：「飞行任务」栏目列表页的条目会往后挪。2026-11-28 再读，index_3 列的是神舟十四号至天舟二号，长征五号B首飞、神舟九号、神舟十号已挪到 index_4；任务自己的详情页（工程网「飞行任务」下各任务的栏目页）正文没有这项数据",
+      "round": 5
+    },
+    {
+      "pair": "sz9.launch_site@sz9.S1",
+      "verdict": "no",
+      "read_by": "main thread (web-reader)",
+      "main_thread": "",
+      "action": "uncited",
+      "why": "决策 7：「飞行任务」栏目列表页的条目会往后挪。2026-11-28 再读，index_3 列的是神舟十四号至天舟二号，长征五号B首飞、神舟九号、神舟十号已挪到 index_4；任务自己的详情页（工程网「飞行任务」下各任务的栏目页）正文没有这项数据",
+      "round": 5
+    },
+    {
+      "pair": "sz9.rocket@sz9.S1",
+      "verdict": "no",
+      "read_by": "main thread (web-reader)",
+      "main_thread": "",
+      "action": "uncited",
+      "why": "决策 7：「飞行任务」栏目列表页的条目会往后挪。2026-11-28 再读，index_3 列的是神舟十四号至天舟二号，长征五号B首飞、神舟九号、神舟十号已挪到 index_4；任务自己的详情页（工程网「飞行任务」下各任务的栏目页）正文没有这项数据",
+      "round": 5
+    },
+    {
+      "pair": "sz10.launch_bjt@sz10.S1",
+      "verdict": "no",
+      "read_by": "main thread (web-reader)",
+      "main_thread": "",
+      "action": "uncited",
+      "why": "决策 7：「飞行任务」栏目列表页的条目会往后挪。2026-11-28 再读，index_3 列的是神舟十四号至天舟二号，长征五号B首飞、神舟九号、神舟十号已挪到 index_4；任务自己的详情页（工程网「飞行任务」下各任务的栏目页）正文没有这项数据",
+      "round": 5
+    },
+    {
+      "pair": "sz10.launch_site@sz10.S1",
+      "verdict": "no",
+      "read_by": "main thread (web-reader)",
+      "main_thread": "",
+      "action": "uncited",
+      "why": "决策 7：「飞行任务」栏目列表页的条目会往后挪。2026-11-28 再读，index_3 列的是神舟十四号至天舟二号，长征五号B首飞、神舟九号、神舟十号已挪到 index_4；任务自己的详情页（工程网「飞行任务」下各任务的栏目页）正文没有这项数据",
+      "round": 5
+    },
+    {
+      "pair": "sz10.rocket@sz10.S1",
+      "verdict": "no",
+      "read_by": "main thread (web-reader)",
+      "main_thread": "",
+      "action": "uncited",
+      "why": "决策 7：「飞行任务」栏目列表页的条目会往后挪。2026-11-28 再读，index_3 列的是神舟十四号至天舟二号，长征五号B首飞、神舟九号、神舟十号已挪到 index_4；任务自己的详情页（工程网「飞行任务」下各任务的栏目页）正文没有这项数据",
+      "round": 5
+    },
+    {
+      "pair": "sz1.launch_bjt@sz1.S13",
+      "verdict": "no",
+      "read_by": "main thread (web-reader)",
+      "main_thread": "",
+      "action": "uncited",
+      "why": "决策 7：「飞行任务」栏目列表页的条目会往后挪。2026-11-28 再读，index_4 列的是天和核心舱至神舟八号，index_5 列的是神舟七号至神舟二号；神舟一号、五号、六号都已不在 index_4；任务自己的详情页（工程网「飞行任务」下各任务的栏目页）正文没有这项数据",
+      "round": 5
+    },
+    {
+      "pair": "sz5.launch_bjt@sz5.S12",
+      "verdict": "no",
+      "read_by": "main thread (web-reader)",
+      "main_thread": "",
+      "action": "uncited",
+      "why": "决策 7：「飞行任务」栏目列表页的条目会往后挪。2026-11-28 再读，index_4 列的是天和核心舱至神舟八号，index_5 列的是神舟七号至神舟二号；神舟一号、五号、六号都已不在 index_4；任务自己的详情页（工程网「飞行任务」下各任务的栏目页）正文没有这项数据",
+      "round": 5
+    },
+    {
+      "pair": "sz5.rocket@sz5.S12",
+      "verdict": "no",
+      "read_by": "main thread (web-reader)",
+      "main_thread": "",
+      "action": "uncited",
+      "why": "决策 7：「飞行任务」栏目列表页的条目会往后挪。2026-11-28 再读，index_4 列的是天和核心舱至神舟八号，index_5 列的是神舟七号至神舟二号；神舟一号、五号、六号都已不在 index_4；任务自己的详情页（工程网「飞行任务」下各任务的栏目页）正文没有这项数据",
+      "round": 5
+    },
+    {
+      "pair": "sz6.rocket@sz6.S11",
+      "verdict": "no",
+      "read_by": "main thread (web-reader)",
+      "main_thread": "",
+      "action": "uncited",
+      "why": "决策 7：「飞行任务」栏目列表页的条目会往后挪。2026-11-28 再读，index_4 列的是天和核心舱至神舟八号，index_5 列的是神舟七号至神舟二号；神舟一号、五号、六号都已不在 index_4；任务自己的详情页（工程网「飞行任务」下各任务的栏目页）正文没有这项数据",
+      "round": 5
+    },
+    {
+      "pair": "sz21.launch_bjt@sz21.S4",
+      "verdict": "supports",
+      "read_by": "main thread (web-reader)",
+      "main_thread": "「10月31日23时44分，搭载神舟二十一号载人飞船的长征二号F遥二十一运载火箭在酒泉卫星发射中心点火发射」",
+      "action": "kept",
+      "why": "撤下 sz21.S1 以后，这两条事实只剩这一个出处",
+      "round": 5
+    },
+    {
+      "pair": "sz21.launch_site@sz21.S4",
+      "verdict": "supports",
+      "read_by": "main thread (web-reader)",
+      "main_thread": "「在酒泉卫星发射中心点火发射」",
+      "action": "kept",
+      "why": "撤下 sz21.S1 以后，这两条事实只剩这一个出处",
+      "round": 5
+    },
+    {
+      "pair": "sz1.launch_bjt@sz1.S1",
+      "verdict": "supports",
+      "read_by": "main thread (web-reader)",
+      "main_thread": "「发射时间 ： 1999年11月20日6时30分7秒」",
+      "action": "kept",
+      "why": "",
+      "round": 5
+    },
+    {
+      "pair": "sz5.launch_bjt@sz5.S1",
+      "verdict": "supports",
+      "read_by": "main thread (web-reader)",
+      "main_thread": "「发射时间 ： 2003年10月15日9时整」",
+      "action": "kept",
+      "why": "",
+      "round": 5
+    },
+    {
+      "pair": "sz5.rocket@sz5.S1",
+      "verdict": "supports",
+      "read_by": "main thread (web-reader)",
+      "main_thread": "「运载火箭 ： 新型长征二号F遥五火箭」",
+      "action": "kept",
+      "why": "",
+      "round": 5
+    },
+    {
+      "pair": "sz6.rocket@sz6.S1",
+      "verdict": "supports",
+      "read_by": "main thread (web-reader)",
+      "main_thread": "「运载火箭 ： 新型长征二号F遥六火箭」",
+      "action": "kept",
+      "why": "",
+      "round": 5
+    },
+    {
+      "pair": "sz1.launch_bjt@sz1.S5",
+      "verdict": "partial",
+      "read_by": "main thread (web-reader)",
+      "main_thread": "「飞船于1999年11月20日凌晨6点在酒泉航天发射场发射升空」",
+      "action": "kept",
+      "why": "只写到「凌晨6点」，6时30分由 sz1.S1 支持（q13）",
+      "round": 5
+    },
+    {
+      "pair": "sz5.launch_bjt@sz5.S10",
+      "verdict": "supports",
+      "read_by": "main thread (web-reader)",
+      "main_thread": "「2003年10月15日9时整，我国自行研制的“神舟”五号载人飞船在中国酒泉卫星发射中心发射升空」",
+      "action": "kept",
+      "why": "",
+      "round": 5
+    },
+    {
+      "pair": "program.emergency_launch@cu1724.C17",
+      "verdict": "supports",
+      "read_by": "main thread (web-reader)",
+      "main_thread": "「北京时间11月25日12时11分，搭载神舟二十二号飞船的长征二号F遥二十二运载火箭，在酒泉卫星发射中心点火发射，约10分钟后，飞船与火箭成功分离并进入预定轨道，中国载人航天工程首次应急发射任务取得圆满成功」",
+      "action": "kept",
+      "why": "撤下 cu1724.C16 以后，这条事实只剩这一个出处",
+      "round": 5
+    },
+    {
+      "pair": "program.cz5b_maiden_bjt@ms0916.M18",
+      "verdict": "supports",
+      "read_by": "main thread (web-reader)",
+      "main_thread": "「2020年5月5日18时00分，长征五号B运载火箭搭载新一代载人飞船试验船和柔性充气式货物返回舱试验舱，在我国文昌航天发射场点火升空」",
+      "action": "cited",
+      "why": "决策 7",
+      "round": 5
+    },
+    {
+      "pair": "sz15.headline@sz15.S18",
+      "verdict": "supports",
+      "read_by": "main thread (web-reader)",
+      "main_thread": "「与神舟十五号航天员首次完成在轨交接班」",
+      "action": "cited",
+      "why": "决策 2",
+      "round": 5
+    },
+    {
+      "pair": "sz13.eva@sz13.S11",
+      "verdict": "partial",
+      "read_by": "main thread (web-reader)",
+      "main_thread": "「航天员在轨飞行期间，先后进行了2次出舱活动」",
+      "action": "cited",
+      "why": "决策 3：次数出自这一页，两次出舱的人员和时长出自 S5—S8",
+      "round": 5
+    },
+    {
+      "pair": "sz11.duration@sz11.S7",
+      "verdict": "no",
+      "read_by": "main thread (curl, 2026-11-27 第 4 轮)",
+      "main_thread": "「2名航天员在天宫二号与神舟十一号组合体内开展了为期30天的驻留」",
+      "action": "uncited",
+      "why": "决策 1：该页只写「2名航天员在天宫二号与神舟十一号组合体内开展了为期30天的驻留」，说的是组合体驻留，不支撑「33天」",
+      "round": 5
     }
   ],
   "support_check_counts": {
-    "entries": 223,
-    "uncited": 10,
-    "cited_pairs_checked": 201,
-    "cited_pairs_total": 534,
-    "cited_pairs_checked_by_main_thread": 197,
+    "entries": 250,
+    "uncited": 25,
+    "cited_pairs_checked": 217,
+    "cited_pairs_total": 527,
+    "cited_pairs_checked_by_main_thread": 213,
     "cited_pairs_checked_verdicts": {
-      "supports": 148,
-      "partial": 52,
-      "no": 1
+      "partial": 54,
+      "supports": 163
     },
     "round_4": {
       "pages": 81,
@@ -2115,6 +2376,21 @@
       "uncited": 3,
       "pairs_of_facts_not_on_page": 10,
       "note": "189 对里有 10 对属于不上页面的条目（sz11.landing_bjt 的 5 对是 conflict，sz9、sz10、sz11 的「无出舱」5 对是 na），核对的是注释里写这一页的那句话"
+    },
+    "round_5": {
+      "pages_read": 21,
+      "pages_not_read": [
+        "https://www.cmse.gov.cn/fxrw/SZ22/"
+      ],
+      "pairs_read": 26,
+      "verdicts": {
+        "no": 11,
+        "partial": 2,
+        "supports": 13
+      },
+      "uncited": 15,
+      "cited": 3,
+      "note": "26 对是 2026-11-28 读到的；sz11.duration@sz11.S7 按第 4 轮的读取撤下，不在 26 对里。栏目列表页的 no 指那一页已不列这项任务，值本身没错。sz11.landing_bjt 改成 verified 以后，它的 5 对按第 4 轮的读取计入已核对"
     }
   },
   "titles": [
@@ -2257,24 +2533,27 @@
     {
       "url": "https://www.cmse.gov.cn/fxrw/",
       "label": "〔「飞行任务」栏目列表：天舟九号至神舟二十四号〕",
-      "main_thread": "web-reader"
+      "main_thread": "web-reader",
+      "removed": "第 5 轮（决策 7）：这个列表页的记录全部撤下"
     },
     {
       "url": "https://www.cmse.gov.cn/fxrw/index_3.html",
       "label": "〔「飞行任务」栏目列表：神舟七号至长征五号B首飞〕",
-      "main_thread": "web-reader"
+      "main_thread": "web-reader",
+      "removed": "第 5 轮（决策 7）：这个列表页的记录全部撤下"
     },
     {
       "url": "https://www.cmse.gov.cn/fxrw/index_4.html",
       "label": "〔「飞行任务」栏目列表：神舟一号至神舟六号〕",
-      "main_thread": "web-reader"
+      "main_thread": "web-reader",
+      "removed": "第 5 轮（决策 7）：这个列表页的记录全部撤下"
     }
   ],
   "built_page": {
-    "links": 193,
-    "distinct": 193,
-    "lead_count": 193,
-    "label_note_shown": true,
+    "links": 191,
+    "distinct": 191,
+    "lead_count": 191,
+    "label_note_shown": false,
     "research_note_words": 0,
     "research_note_words_checked": [
       "主线程",
@@ -2290,7 +2569,9 @@
       "疑似截断",
       "王兆耀通报任务情况"
     ],
-    "build": "5920bc69"
+    "open_word_in_html": 0,
+    "sz11_landing_shown": true,
+    "build": "f824a6b2"
   },
   "tests": {
     "vitest": "13 files, 126 passed (9 in tests/unit/sources-list.test.ts)",
@@ -2300,36 +2581,39 @@
     "after_round_3": "PASS：npm run check exit 0，126 项测试通过，check-assets 与 validate 均 OK；重建后的 dist 指纹仍是 a12ce76b…，与门禁绑定的一致",
     "after_round_3_log": "evidence/check-3.log",
     "after_round_4": "PASS：npm run check exit 0，13 个测试文件 126 项通过，check-assets 与 validate 均 OK（25 次任务、263 条出处）；dist 指纹 5920bc69…",
-    "after_round_4_log": "evidence/check-4.log"
+    "after_round_4_log": "evidence/check-4.log",
+    "after_round_5": "PASS：npm run check exit 0，13 个测试文件 126 项通过，check-assets 与 validate 均 OK（25 次任务、257 条出处）；dist 指纹 f824a6b2…",
+    "after_round_5_log": "evidence/check-5.log"
   },
   "layout_gate": {
     "status": "PASS",
-    "run": 10,
+    "run": 11,
     "binds": "build_fingerprint",
-    "build_sha256": "5920bc697cbb1b1fd9318029ee37b662e9b04ad7f834f53f82b4628af3b9fa24",
+    "build_sha256": "f824a6b25b6ae474d53ef3ae441236da81d879cc56b36e744f9400be78a2d103",
     "summary": {
       "clashes": 0,
       "ghosts": 0,
       "marks_on_text": 0,
       "cut": 0,
       "contrast_fails": 0,
-      "contrast_lines": 14860,
+      "contrast_lines": 14869,
       "labels_on_craft": 0,
       "page_errors": 0,
-      "samples": 7120
+      "samples": 7368
     },
     "results": "../deploy/gate/results.json"
   },
   "not_verified": [
-    "页面上 534 对「事实—出处」，逐对核对过 201 对（主线程 197 对，另外 4 对只有子代理读过）；其余 333 对仍依赖调研阶段的记录（备注是「已打开原文」或没有备注），这几轮没有逐对重读。sources.json 里已经没有写着「主线程未复读」的记录",
+    "页面上 527 对「事实—出处」，逐对核对过 217 对（主线程 213 对，另外 4 对只有子代理读过）；其余 310 对仍依赖调研阶段的记录（备注是「已打开原文」或没有备注），这几轮没有逐对重读",
     "cmse.gov.cn、cnsa.gov.cn、www.gov.cn、big5.cctv.com、epaper.gmw.cn 从本机用 curl 读不到（连不上、403、空回复或证书错误），只用 web-reader 读过，没有第二种工具交叉核对",
     "9 个国家航天局页面的标题和日期只经子代理读取，主线程抽查的 3 个与之逐字一致",
-    "栏目列表页会随新任务往后顺延，3 个列表页上的条目将来可能移到下一页",
-    "program.cz5b_maiden_bjt 的时刻 18:00 只由栏目列表页 ms0916.M6 支持，这一对没有逐对复读；ms0916.M1（大事记）只写日期",
-    "3 条记录的日期待确认：sz11.S9（网址路径 2017-09-25，metadata pubDate 2017-12-08），sz10.S10 与 sz9.S10（同一网址，路径 2018-03-28，pubDate 2018-03-30）；页面正文都不显示日期，暂按网址路径记"
+    "撤下栏目列表页时写的理由里有一句「任务自己的详情页正文没有这项数据」。7 个详情页读到了，确实没有；神舟二十二号的详情页 /fxrw/SZ22/ 两次 web-reader 都返回 500，没有读到，这一句对它待确认。撤下 cu1724.C16 不靠这一句：用户选的是撤下全部列表页记录，留下的 cu1724.C17 写着同样的内容",
+    "sz11.S9、sz10.S10、sz9.S10 的日期按网址路径记（决策 5 选 A）：正文不显示日期，metadata pubDate 不可靠，没有第三种依据",
+    "sz13.S4、sz13.S13 的发布方没改（决策 4 选 B），等统一核对 38 条「新华网」记录的来源栏时一起改",
+    "sz5.S10（中国航天科技集团「载人飞船」页）这一轮 web-reader 只返回了正文，标题和日期没读到，沿用调研时的记录"
   ],
   "status": "PASS",
-  "status_note": "出处一节第 4 轮：88 条记录全部由主线程复读，数据、构建、测试、版式门禁都已通过；逐对复核覆盖面见 not_verified，需要拍板的见 open_decisions",
+  "status_note": "出处一节第 5 轮：7 项开放决策按用户 2026-11-28 的决定处理完，数据、构建、测试、版式门禁第 11 轮都已通过；新数据带来 1 个字体子集里没有的字，字体已按 src/ 重新生成，见 font_subset；覆盖面和没读到的页面见 not_verified",
   "dates": [
     {
       "url": "https://news.cctv.com/2018/01/30/ARTIwmdQ5Ndt4NtGyz7nJQlr180130.shtml",
@@ -2361,7 +2645,14 @@
         "A 撤下 S7，注释里引 S7 的半句一并改掉",
         "B 保留"
       ],
-      "recommend": "A"
+      "recommend": "A",
+      "resolved": {
+        "date": "2026-11-28",
+        "by": "用户",
+        "choice": "A",
+        "done": "撤下 sz11.S7，注释里引 S7 的半句删掉；sz11.duration 留下 S9、S10，两页都写「33天」",
+        "round": 5
+      }
     },
     {
       "id": 2,
@@ -2371,7 +2662,14 @@
         "A 给 sz15.headline 加引 sz14.S7（修复脚本要新增「加引」操作）",
         "B 保持现状"
       ],
-      "recommend": "A"
+      "recommend": "A",
+      "resolved": {
+        "date": "2026-11-28",
+        "by": "用户",
+        "choice": "A",
+        "done": "新增 sz15.S18（与 sz14.S7 同一页），加引到 sz15.headline；注释补上结果的出处",
+        "round": 5
+      }
     },
     {
       "id": 3,
@@ -2381,7 +2679,14 @@
         "A 给 sz13.eva 加引 sz13.S11",
         "B 保持现状"
       ],
-      "recommend": "A"
+      "recommend": "A",
+      "resolved": {
+        "date": "2026-11-28",
+        "by": "用户",
+        "choice": "A",
+        "done": "给 sz13.eva 加引 sz13.S11（部分支持：只写次数）",
+        "round": 5
+      }
     },
     {
       "id": 4,
@@ -2391,7 +2696,14 @@
         "A 改成「新华网（来源：新华每日电讯）」「新华网（来源：中国载人航天）」",
         "B 先不改，等统一核对 38 条「新华网」记录的来源栏时一起改"
       ],
-      "recommend": "B"
+      "recommend": "B",
+      "resolved": {
+        "date": "2026-11-28",
+        "by": "用户",
+        "choice": "B",
+        "done": "不改数据，等统一核对「新华网」记录的来源栏时一起改",
+        "round": 5
+      }
     },
     {
       "id": 5,
@@ -2401,7 +2713,14 @@
         "A 保持网址路径日期",
         "B 改成 pubDate"
       ],
-      "recommend": "A"
+      "recommend": "A",
+      "resolved": {
+        "date": "2026-11-28",
+        "by": "用户",
+        "choice": "A",
+        "done": "日期保持网址路径；3 条记录备注里的「待确认」改成已定，并写明 pubDate 不可靠",
+        "round": 5
+      }
     },
     {
       "id": 6,
@@ -2411,7 +2730,14 @@
         "A 采用 13:59（多数原文和按流程叙述的时刻），上页面（要重跑门禁）",
         "B 维持 conflict，不上页面"
       ],
-      "recommend": "A，放到下一版"
+      "recommend": "A，放到下一版",
+      "resolved": {
+        "date": "2026-11-28",
+        "by": "用户",
+        "choice": "A",
+        "done": "sz11.landing_bjt 取 2016-11-18 13:59，改成 verified，上页面；注释留着两个时刻的出处",
+        "round": 5
+      }
     },
     {
       "id": 7,
@@ -2421,7 +2747,38 @@
         "A 改成引用各任务自己的详情页",
         "B 保持现状，每次上线前复查"
       ],
-      "recommend": "A，放到下一版"
+      "recommend": "A，放到下一版",
+      "resolved": {
+        "date": "2026-11-28",
+        "by": "用户",
+        "choice": "改选",
+        "done": "原建议 A 做不了：各任务的详情页正文没有发射时刻，神五、神六的详情页火箭也只写「长征二号F」。用户改选撤下 8 条列表页记录（3 个网址）；长征五号B首飞的时刻补引国家航天局《长征五号B运载火箭首飞成功》（ms0916.M18），其余 13 条事实留下的出处当天复读过或第 4 轮读过",
+        "round": 5
+      }
     }
-  ]
+  ],
+  "schema_note": "1.3 在 1.2 上加了：support_checks 的 action 可取 cited（这一轮新加的引用）；labels 每项的 removed；open_decisions 每项的 resolved；support_check_counts.round_5",
+  "open_decisions_after_round_5": [
+    {
+      "id": 1,
+      "item": "统一核对 38 条「新华网」记录的来源栏（决策 4 留下的）",
+      "why": "别的网站的转载记录都写成「主站（来源：原发方）」，只有新华网这 38 条没这样核对过",
+      "options": [
+        "A 下一轮做：主线程逐页读来源栏，转载的统一写成「新华网（来源：原发方）」",
+        "B 不做，保持现状"
+      ],
+      "recommend": "A"
+    }
+  ],
+  "font_subset": {
+    "new_chars": [
+      "众 U+4F17"
+    ],
+    "from": "ms0916.M18 的来源栏「国家航天局（来源：中国航天日微信公众号）」",
+    "action": "按现在的 src/ 重新生成 public/fonts/sz-sans-sc.woff2（1174 → 1175 字），其余字体文件不变",
+    "evidence": [
+      "docs/verification/deploy/evidence/glyphs.log",
+      "docs/verification/deploy/evidence/fonts.log"
+    ]
+  }
 }
